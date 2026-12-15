@@ -71,3 +71,72 @@
 | 25 | Vähim ohutu külgvahe jalgratturist möödumisel/möödasõidul? | C – 1,5 m | Siis ei satu kukkuv jalgrattur rataste alla. |
 
 Kõik 25 õiged esimese korraga.
+
+## 4.2 Asukoht teel
+
+### 4.2.1 Üldreeglid
+- Parempoolne liiklus: kahesuunalisel teel hoia paremale; ohutussaarest/takistusest (mis eraldab suundi) möödu **paremalt**.
+- Pärisuunaliste radade arv: teemärgistus või märk „Sõidurajad ja -suunad“. Kui pole kumbagi -> jaga tee mõtteliselt pooleks, hoia paremale poolele (kitsad teed, lumi).
+- Kui tee kogulaiuses **≥ 4 rada** -> vastassuunavööndisse sõitmine (ka möödasõiduks) **keelatud**; kasuta pärisuunalisi radu.
+- Märgistatud radadel sõida oma raja piires (mitte joonte peal). Kontrolli küljepeeglitest.
+- Kaherattalised mootorrattad ja mopeedid võivad sõita ühel rajal **kahes reas kõrvuti** (ohutu külgvahega). Radade vahel sõitmine neile keelatud.
+- **Asulas** võib sõita ükskõik millisel pärisuunalisel rajal (aeglasemal viisakas esimesel – soovitus).
+- **Väljaspool asulat** sõida **esimesel (parempoolseimal) rajal**; vasakpoolsemaid ainult möödasõiduks, möödumiseks, vasak- ja tagasipöördeks. 3 rada: kui 1. ja 2. hõivatud aeglasematega, võib 3-le.
+- Vasak- ja tagasipöördeks alati vasakpoolsele rajale (asulas ja väljas).
+- Kui ei saa sõita **kiiremini kui 40 km/h** -> sõida esimesel rajal (asulas ja väljas), v.a vasak-/tagasipöördeks valmistudes või möödasõitu sooritades.
+
+### 4.2.2 Erirajad
+- Erirajad = **jalgrattarada** ja **ühissõidukirada**; EI kuulu pärisuunavööndisse.
+- Jalgrattarada: lai katkendjoon + märk, jalgratta kujutis, võib olla punane. Sõita võivad jalgrattad, kergliikurid, kaherattalised mopeedid. Autojuhile = pärisuunavööndi äär (nagu kõnnitee): **ei tohi sõita ka pöördeks ega peatumiseks**.
+- Ühissõidukirada (bussirada): märk, lai joon, „BUS“. Lõpeb märgistuse/märgiga ja ka **ristmikul**.
+- Lubatud lisaks ühistranspordile: sõitjaid vedav buss (kooli-, ekskursioonibuss), tööülesandeid täitev eritalituse sõiduk (kiirabi), **sõitjat vedav takso** (ametlik plafooniga; kliendi juurde sõites mitte; Uber/Bolt mitte), **täiselektrilised** sõidukid (hübriid EI).
+- Autojuhi 4 erandit: 1) reastuda vahetult enne pööret (kui rada on tee ääres); 2) peatuda sõitja peale-/mahaminekuks; 3) sõita pöörde lõpetamisel, siis kohe välja; 4) ümberpõikeks takistusest, kui pärisuunas teisi radu pole. Alati: ei tohi takistada ühissõidukeid.
+
+### 4.2.3 Sõit trammiteel
+- Märk **„Sõidurajad ja -suunad“ olemas -> trammiteel sõit keelatud**.
+- Märgi puudumisel võib sõita **pärisuunalisel** trammiteel, kui ei takista trammi; takistades vabasta viivitamatult. **Vastassuunaline trammitee alati keelatud.**
+- Vasakpööre trammiteega teel: märgiga -> pööra märgil näidatud rajalt; märgita -> sõida pärisuunalisele trammiteele ja pööra sealt.
+- Kui vasakpööret oodates takistad trammi, peavad vastutulevad juhid andma võimaluse trammitee vabastada (sisuliselt teed andma). Veendu ohutuses – paljud ei tea.
+
+### 4.2.4 Sõit väljaspool sõiduteed
+- **Teepeenar** pole liikluseks, aga lubatud: peatumiseks/parkimiseks; vastutulijast möödumiseks kitsal teel; **vasakpöörajast või tagasipöörajast möödasõiduks** (läbilaskevõime); taha kogunenud sõidukite möödalaskmiseks (nt traktor); pöördeks/tagasipöördeks, kui sõiduteelt ei saa (suur pöörderaadius, lagunenud tee) – ära kuritarvita, otsi ristmik/bussitasku.
+- **Kõnnitee ja eraldusriba**: sõit lubatud ainult eritalituse sõidukil tööülesandel; tavajuht ainult kõnniteel korraldatud parkimiskohale peatumiseks/parkimiseks.
+- **Haljasala**: ainult omaniku/valdaja loal.
+
+### 4.2 Küsimused (32)
+| # | Küsimus | Õige vastus | Selgitus |
+|---|---|---|---|
+| 1 ❗ | Märgistuseta tee pildil nooled a (väike, tee keskelt parema serva poole), b (teine pool teest), c (kogu laius) – milline näitab pärisuunavööndi piire? | A – nool a | Märgistuse puudumisel pärisuunavööndi äär läheb tee keskelt (silma järgi). b = vastassuunavöönd (sõit keelatud). Minu esimene vastus b oli vale – vaata pildil, milline pool on paremal sõidusuunas. |
+| 2 | Pärisuunaline trammitee kuulub pärisuunavööndisse? | A – Õige | Pärisuunaline kuulub, vastassuunaline mitte. |
+| 3 | Asulaväliselt 2 pärisuunarada – millal tohib vasakpoolsel? | A – möödasõidul/möödumisel | Sõida parempoolsel; vasakpoolset ainult kui parem hõivatud ja sooritad möödasõitu/möödumist, ka vasak-/tagasipöördeks valmistudes. |
+| 4 ❗ | Asulaväline ühesuunaline tee, 3 rada; parempoolsel üksikud aeglasemad suurte vahedega – millisel rajal tohid? | B – parempoolsel ja keskmisel | Parem = „aeglaseim“. Aeglasest möödumiseks keskmine; kui ka keskmisel aeglasemad – vasakpoolne. Siin: parem (voo kiirusega) ja keskmine (möödasõiduks). Minu esimene vastus „ainult parempoolsel“ oli vale. |
+| 5 | Punane auto vasakul rajal pärast „50“ + „Asula lõpp“, parem rada vaba (teine auto ka vasakul) | B – Ei | Asulaväline tee: vasakpoolne ainult kui parem hõivatud; kiiruspiirang ei mängi rolli. Rikkujatest ära eeskuju võta. |
+| 6 | Tehnilistel põhjustel ei saa sõita üle 40 km/h – millisel rajal? | A – esimesel | Radade numeratsioon paremalt vasakule. Enne vasakpööret siiski äärmisele vasakpoolsele rajale. |
+| 7 | Punane auto, kõrval bussirajal tagant läheneb elektriauto – milleks tohib bussirada kasutada? | A – sõitjate mahaminekuks, andes teed tagant lähenevale elektriautole | Bussirajale tohib: peatuda sõitjate peale-/mahaminekuks; pöörde sooritamiseks; pöörde lõpetamisel (lahku esimesel võimalusel); ümberpõikeks, kui teisi radu pole. Ühistransporti ei tohi takistada. Bussirajal võib olla ka täiselektrilisi autosid; ümberreastudes annab teed rada vahetav juht -> lase elektriauto mööda, siis vaheta rada ja peatu. Veose laadimiseks/parkimiseks EI. |
+| 8 ❗ | Parempööre põhirajalt (nool a) ühissõidukiraja kõrvalt – kas võib? | A – Jah, kui tagan ohutuse | Reeglid ei käsi pöörata bussirajalt; võid valida. Bussirajalt pööramine on ohutum (ei põrka bussirajal sõitjaga) – soovitatav. Minu esimene vastus B oli vale. |
+| 9 | Kas võib parempöörde lõpetada ühissõidukirajale? | A – jah, kui lahkud sealt esimesel võimalusel | Lubatud, aga mõtet pole – pead kohe ümber reastuma. |
+| 10 | Sisepõlemismootoriga auto: bussirajale sõitja mahaminekuks + tema asjade mahalaadimiseks pakiruumist? | B – Ei | Peatuda tohib ainult sõitja peale-/mahaminekuks; **veose (asjade) laadimiseks peatumine bussirajal keelatud**. |
+| 11 | Pöördeks ühissõidukirajalt peab sisepõlemismootoriga auto reastuma bussirajale … | B – vahetult enne pööret | Kui bussirada on sõidutee ääres. |
+| 12 | Parempööre tanklasse; parem rada = bussirada eraldussaarega, märk „Sissesõidukeeld – välja arvatud ühissõidukid“ rajal, „Sõidurajad ja -suunad“: keskmiselt otse+paremale | B – pööran keskmiselt rajalt | Bussirajale enne pööret siin ei saa (eraldussaar + märgid ainult ühissõidukitele). Lähtu „Sõidurajad ja -suunad“; kui paremal buss – anna talle teed. |
+| 13 | Õnnetus ees, pärisuunas ainult üks rada + bussirada – ümberpõige bussiraja kaudu? | A – Jah | Kui pärisuunas pole teisi radu, võib bussirada kasutada ümberpõikeks. |
+| 14 ❗ | Õnnetus ees, pärisuunas on vasakpoolne rada + bussirada paremal – kummalt poolt ümber põigata? | B – ainult vasakult | Pärisuunas on teine rada -> bussiraja kaudu ümberpõige keelatud. Minu esimene vastus C oli vale (vaata hoolikalt, kas vasakpoolne rada on pärisuunaline). |
+| 15 | Ühesuunaline tee + vastassuunaline ühissõidukirada vasakul (märk: buss alla, nool üles); nooled a (tagasipööre), b (vasakpööre kõrvalteele), c | B – nool b | Bussirajast võib **risti üle sõita**, kus märk/teemärgis lubab. a -> peaks sõitma bussirajal (keelatud); c -> vastassuuna rajal (keelatud). |
+| 16 | Täiselektriline auto rajal märgiga „Ühissõidukirada“? | A – Jah | Täiselektrilistel õigus sõita bussirajal (ökoloogiline privileeg). |
+| 17 | Hübriidauto – kas tohib sõita parempoolsel (buss)rajal? | B – Ei | Hübriidil kaks mootorit (sisepõlemis- + elektri) -> mitte. |
+| 18 ❗ | Ristmiku ees märk: ülemine rida nool vasakule, alumine rida buss + nool paremale – kuhu tohib sisepõlemismootoriga auto? | B – vasakule ja otse | Paremale läheb ainult üks rada ja see on bussirada – sinna pöörata ei tohi. Muud suunad lubatud (otse ka!). Täiselektriline tohiks ka paremale. Minu esimene vastus „ainult vasakule“ oli vale. |
+| 19 | Kas tohib sõita vastassuunalisel trammiteel? | B – Ei | Vasak-/tagasipöördel võib seda ületada, sõita mitte. |
+| 20 | Trammiteega tee (2 rööpapaari keskel), nooled a (servast 1. rööpani), b (servast keskele, k.a lähim trammitee), c (üle kesktee) | B – nool b | Pärisuunavööndi äär läheb tee keskelt; pärisuunaline trammitee kuulub pärisuunavööndisse. |
+| 21 | Punane auto, trammiteega tee, märki pole – kas tohib sõita pärisuunalisel trammiteel? | A – Jah | Kui märk „Sõidurajad ja -suunad“ radade arvu ei määra – tohib. |
+| 22 | Sama, aga märk „Sõidurajad ja -suunad“ (2 rada) | B – Ei | Märgiga määratud radade arv -> trammiteel sõita ei tohi. |
+| 23 | Märk „Sõidurajad ja -suunad“ ristmiku EES; kas pärast ristmikku tohib trammiteel? | A – Jah | Ristmiku ette pandud märk näitab kohustuslikku sõidusuunda igalt rajalt ja **kehtib ainult ristmikul**. Pärast ristmikku märki pole -> tohib. |
+| 24 | Märgita trammiteega tee – kas enne vasakpööret pead sõitma pärisuunalisele trammiteele? | A – Jah, pean | Enne vasakpööret suundu pärisuunavööndi vasaku ääre lähedale = pärisuunaline trammitee. |
+| 25 | Märk „Sõidurajad ja -suunad“ (2 rada: otse; vasakule+otse) – enne vasakpööret trammiteele? | C – Ei, keelatud | Märgiga määratud radade arv -> trammiteel ei tohi; vasakpööre teiselt (vasakpoolselt) rajalt. |
+| 26 | Trammitee betoonkattel paar cm kõrgem; märk „Kohustuslik sõidusuund otse või vasakule“; vasakpööre | A – enne vasakpööret sõida pärisuunalisele trammiteele | Kohustusmärk ei määra radade arvu. Betoon/kõrgus ei oma tähtsust. |
+| 27 | Märk „Sõidurajad ja -suunad“ (↑↑) ristmiku ees; soovid vasakule | C – vasakpööre siin keelatud | Ristmiku ees näitab märk kohustuslikku suunda igalt rajalt – ainult otse. |
+| 28 | Sinine auto ootab trammiteel vasakpööret, tagant läheneb tramm; punane tuleb vastu – anda sinisele teed? | A – Jah | Trammi takistamine keelatud. Kui vasakpöörde ootaja takistab trammi, peavad vastutulijad andma talle võimaluse trammitee vabastada (eesõigus muutub). Kehtib alates 2011; paljud ei tea – sinise auto roolis veendu, et sulle antakse teed. Tavaolukorras annab teed vasakpöörde tegija. |
+| 29 | Kas autoga tohib sõita kõnniteel, kui pole tööülesanne? | B – Ei | Kõnnitee = jalakäija tsoon. Üle kõnnitee tohib sõita teega külgnevale alale pöörates. |
+| 30 | Mis eesmärgil tohib kasutada parempoolset teepeenart? | C – mõlemal: peatumiseks/parkimiseks JA vasakpöörajast möödasõiduks | Peatumiseks alati (asulas ja väljas). Teepeenra kaudu tohib mööda sõita vasakpööret/tagasipööret tegevast sõidukist (läbilaskevõime). |
+| 31 | Millise sõidukiga tohib haljasalal sõita ilma omaniku loata? | C – mitte ühegagi | Kehtib kõigile, ka jalgratastele ja mopeedidele. |
+| 32 | Kas tohib sõita eraldusribale? | B – eraldusribal asuvate objektide hooldustöid tegeva sõidukiga | Eraldusriba = füüsiline tõke tee keskel (piire/haljasriba); ainult spetsiaalse tööülesande täitmiseks. |
+
+Kõik 32 rohelised (vead 1, 4, 8, 14, 18 parandatud).
