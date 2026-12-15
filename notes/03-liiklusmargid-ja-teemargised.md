@@ -212,3 +212,71 @@ Eesõigusmärkide küsimused: 11, 1 viga (nr 6) parandatud.
 Tähistavad ala (teevõrku), kus kehtivad märgil kujutatud märgid → ei pea iga ristmiku järel kordama. Alumisel osal võib olla tekst/sümbolid. **Kui mõjuala sees on vastuolus märk → täida seda märki** (konkreetne märk on ülimuslik).
 - **381 Üks mõjuala / 391 Ühe mõjuala lõpp**. **388 Kaks mõjuala / 398 Kahe mõjuala lõpp**. **389 Mõjuala ja mõjuala lõpp** – ühe algus + teise lõpp.
 - Ka: kiiruspiirangu ala (+lõpp), parkimisala (+lõpp).
+
+### Küsimused 3.1.4 Keelumärgid (õiged vastused + selgitus)
+| # | Küsimus | Õige | Selgitus |
+|---|---|---|---|
+| 1 | Tühi valge ring punase äärega – kas jalgrattur võib sõita? | B: ei | Keelab kõik sõidukid; jalgratas on sõiduk. |
+| 2 | Sama märk – mida keelab? | B: mistahes sõidukiga liikumise | Jalgsi liikumisele ei laiene. |
+| 3 | Punane auto, ristmikul otse „Eratee“ (külalised) | B: jah, kui omaniku luba või sõidan külla | 311c „Erateel sõidu keeld“ – omaniku loal või märgil näidatud isikutel (külalised). |
+| 4 | „ERATEE – Sõit omal vastutusel“ | C: tingimusi ohutuks liiklemiseks pole, võib sõita loata omal vastutusel | 311d – kahjusid (puu kukub, auk) keegi ei hüvita. |
+| 5 | Märk sõiduautoga | C: mootorsõidukiga liikumise | Keelab KÕIK mootorsõidukid (ka mootorratas, veoauto, **mopeed**). Jalgratas lubatud. |
+| 6 | Veoauto pildiga märk – kas keelab B-kat? | C: ei | Keelab C-kat. B-kat (ka B-kat veoauto, nt kaubik) ei kehti. |
+| 7 | Mootorratta märk (juhiga) – kas mopeediga võib? | A: jah | Mopeed ei ole mootorratas. Mopeedi keelu märgil **pole juhti** joonistatud. |
+| 8 | Märk 315: mootorratas + traktor – B-kat kerghaagisega? | A: jah | Keelab A ja T kategooria; B-le ei laiene (haagisega või ilma). |
+| 9 | Haagise märk (317) – B-kat auto haagisega? | B: jah, kerghaagisega | Kerghaagis = täismass ≤ 750 kg. Masinrong = haagise/pukseeritava seadmega traktor või liikurmasin. Liikurmasin = rataste/roomikutega mootorsõiduk valmistajakiirusega 6–40 km/h (nt kombain). Pukseeritav seade – nt platvormtõstuk. |
+| 10 | Oranž ristkülik veokiga ringis | C: ohtliku veosega sõiduk | Oranž värv märkidel = ohtlik veos. |
+| 11 | Käigukeeld tee vasakul pool – kummal pool keelatud jalgsi liikuda? | B: ainult vasakul (märgi poolel) | 5 märki kehtivad ainult oma teepoolel: Käigukeeld + peatumis-/parkimiskeelud. |
+| 12 | Sissesõidu keeld + lisatahvel „200 m“ | B: 200 m kaugusel algab edasisõidu keeld | Noolteta tahvel = kaugus objektini. Mõjupiirkonna tahvel on nooltega. |
+| 13 | Eraldusribaga tee, sissesõidu keeld saare otsas | A: nooled a ja c (mitte b) | Sissesõidu keeld kehtib sõiduteel, mis jääb **märgist vasemale**; eraldusribaga teel keelab vastassuunda sõitmise. |
+| 14 | Vasakpöörde keeld enne eraldusribaga teed; a=tagasipööre, b=vasak 1. lõikumisalal, c=vasak 2. lõikumisalal | A: a ja c | „Miinus üks“ keelab ainult läbikriipsutatud suuna (otse ja tagasipööre lubatud) ja kehtib ainult selle lõikumisala kohta, mille ette pandud (kuni eraldusribani). |
+| 15 | Tagasipöörde keeld – kas vasakule tohib? | A: jah | Keelab ainult tagasipöörde; otse, paremale, vasakule lubatud. |
+| 16 | Laiuspiirang 1,8 m, B-auto laius 1,9 m | B: ei | Gabariidipiirangud kehtivad KÕIGILE sõidukitele, sh sõiduautodele. |
+| 17 | Kõrguspiirang 2,3 m, auto+rattad katusel 2,5 m | B: ei | Nt maa-aluse parkla sissesõit; gabariidimärgid kehtivad kõigile, ka sõiduautodele. |
+| 18 | „7t“ ilma sõidukita | B: sõiduki/autorongi **tegelik** mass | Ilma sõidukita = tegelik mass; sõiduki joonise sees = registrimass. |
+| 19 | „2,5t“, auto 2000 kg + kerghaagis 700 kg | B: ei | Tegelik mass 2700 kg > 2500. Massipiirang kehtib ka kerghaagisega autorongile (nt sild piiratud kandevõimega). |
+| 20 | 5 t + telg | A: tegelik koormus ükskõik millisele teljele | Kaitseb teekatet ja sildu. |
+| 21 | Möödasõidu keeld (punane+must auto) – kellele? | A: kõigile sõidukitele | |
+| 22 | Sama – kas mootorrattur võib mööduda? | B: ei | Kõik kategooriad. |
+| 23 | Mõjualas millistest võib mööda sõita? | B: üksikust sõidukist ≤30 km/h | Kaks järjestikku 20 km/h → ei. |
+| 24 | Veoauto möödub sõiduautost (353) | B: C-kategooria sõidukile | Veoautodel kiirusepiirajad, möödasõit keerulisem → eraldi keeld. |
+| 25 | „70 m“ kahe auto vahel | A: sõita näidatust väiksema pikivahega | „Vähim pikivahe“ – tunnelisse sissesõidul, jääteel. |
+| 26 | Helisignaali keeld – kas tohib anda? | C: jah, ohu vältimiseks | Asulaväline tee. Väljaspool asulat võib signaali anda ohu vältimiseks ja tähelepanu äratamiseks (nt tervitus); märk keelab tähelepanu äratamise eesmärgil. |
+| 27 | Sinine, punane rist (361) | C: peatumise ja parkimise | Peatumine = sõidu lõpetamine sõitjate peale/maha või veose laadimiseks. Parkimine = sõidu lõpetamine, mis pole seotud sõitjate ega veosega. |
+| 28 | 361 – mida keelab? | C: peatumise nii sõitjate pealeminekuks kui veose laadimiseks | Peatumise eesmärk ei loe. |
+| 29 | 361 paremal pool teed – kus keelatud? | A: ainult paremal | Kehtib ainult oma teepoolel. |
+| 30 | Sinine, üks kaldjoon (362) | B: parkimise | |
+| 31 | 362 alas – peatus veose mahalaadimiseks? | A: jah | Keelab ainult parkimise. |
+| 32 | 21. kuupäeva hommik; vasakul märk I, paremal II | A: paremale | I = paaritu kuupäeval keelatud, II = paaris. 19–21 tuleb ümber parkida; 21. kuupäeval pärast kl 21 juba vasakule. |
+| 33 | 4. kuupäev kell 20:00, punane auto pargitud (I/II märgid) | A: jah, õigesti | **Kell 19–21 võib auto olla mõlemal pool teed.** Pärast kl 21 kehtib juba järgmise päeva reegel (kuupäev „vahetub“ kl 21). |
+| 34 | 361 paremal, edasi „P“ märgiga parkla taskus (a) ja sõidutee (b) | A: ainult kohas a | 361 ei kehti parkla kohta, mis on märgistatud märgiga „Parkla“. |
+| 35 | Kelle kohta 361 (peatumiskeeld) ei kehti? | A: ühissõiduki | Nt bussipeatus võib olla 361 mõjualas. |
+| 36 | Kelle kohta 362 (parkimiskeeld) ei kehti? | C: nii takso (≤15 min, taksomeeter sees) kui punase risti sõiduauto tööülesandel | 361 → erand ühissõidukile; 362 → takso + punane rist. |
+| 37 | Kas 361 mõjuala lõpeb asulasse sisenedes? | B: ei | Asulasse sisenedes keelumärgid ei lõpe; **erand – kiiruspiirang** („Asula“ = linnareeglid, 50 km/h). Asulast väljas kehtivad kuni „Piirangute lõpp“ või samale teele ristmiku ette pandud „Anna teed“/„Peatu ja anna teed“. Asulast väljudes lõpevad kõik. |
+| 38 ❗ | Möödasõidu keeld; a = „70“ + „Asula“ märk (asula ALGUS), b = „Piirangute lõpp“ | **B: kohas b** (vastasin A – VALE, parandatud) | Asula algus („Asula“ märk, linna siluett) EI lõpeta keelumärke. Ära aja segi „Asula“ (algus) ja „Asula lõpp“ (läbikriipsutatud)! |
+| 39 | Möödasõidu keeld, siis „Asula“ märk, ees lõikumine üherajalise kõrvalteega | B: ei tohi möödasõitu alustada | Asulasse sisenedes keeld ei lõpe; asulas kehtib lähima ristmikuni, aga lõikumist **üherajalise teega** ei loeta ristmikuks. |
+| 40 | „30“ märk – millele viitab? | C: nii suurimale kiirusele kui ohtlikule teelõigule | Võib olla piiratud nähtavus, löökauk, künnis, samaliigiliste teede ristmik ilma märgi/märgistuseta. |
+| 41 | „70“ asulavälisel teel – kuhuni kehtib? | B: kuni ristmiku ette teie teele pandud „Anna teed“/„Peatu ja anna teed“ märgini | Asulaväliselt kehtib kuni: teist kiirust kehtestava märgini, „Piirangute lõpp“, või vahetult ristmiku ette pandud „Anna teed“/STOP. Asulas – lähima ristmikuni. |
+| 42 | Muutuva teabe märgid: hoiatus kõrvalteega ristmik + „70“ | A: kõrvalteelt läheneb teine sõiduk, seepärast 70 km/h | Andurid tuvastavad kõrvalteel auto; muidu näitab 90. Kõrvaltee juhil lihtsam kaugust hinnata, õnnetus leebem. Eesõigus on teil, aga veendu; ära alusta seal möödasõitu. |
+| 43 | „Libe tee“ + tahvel „↑800m↑“, kõrval „70“ | A: 800 m ulatuses libe teelõik | Tahvel kuulub ainult märgi juurde, mille all ta on. Kui kiirus ka 800 m, oleks tahvel ka 70 all. |
+| 44 | Asulas „40“ + „↑800m↑“, ristmikuni 2 km | A: 800 m | Tahvel lühendab mõjupiirkonda, kui ristmikuni on pikk maa. |
+| 45 | Asulas „40“, pöörasite ristmikult vasakule | B: 50 km/h | Asulas kehtib keelumärk lähima ristmikuni → asula standard 50 km/h. |
+| 46 | „70“ + „Asula lõpp“, punane sõidab otse üle ristmiku (Anna teed on kõrvalteel) | B: 70 km/h | Asulaväliselt ristmik ei lõpeta (v.a kui „Anna teed“/STOP on **sinu** teel ristmiku ees). |
+| 47 | Pärast „70“ tuli tee vasakul pool „Piirangute lõpp“ | B: 90 km/h | Asulavälise tee standard 90. Lõpumärk sageli vasakul (sama post: vastutulijale algus, sulle lõpp) – tähendus sama. |
+| 48 | „70“ asulaväliselt, pöörasite ristmikult paremale | C: 90 km/h | Keelumärk kehtib ainult oma teel; teisele teele pöörates kaotab kehtivuse. |
+| 49 | „70“ + tahvel „700 m“, siis ristmik ja asula lõpp – millal kiirendada 90-ni? | B: kui olen läbinud 700 m pärast märki | Mõjuala pikkust näitab lisatahvel; asulaväliselt ristmik ei lõpeta. |
+| 50 ❗ | Asulas „40“, siis „30“; ees **väljasõit õuealalt** („Õueala lõpp“ märk kõrvalteel) | **A: 30 km/h** (vastasin C 50 – VALE, parandatud) | **Väljasõit õuealalt ei ole ristmik** → 30 kehtib edasi. Ristmik ei ole ka väljasõit parklast, tanklast, teega külgnevalt alalt. Vaata, kas kõrval on „Õueala“ märgid! |
+| 51 | Ajutised teetöömärgid (70→50→30), töölisi pole näha | A: 30 km/h | Märke tuleb täita kogu lõigul, ka kui töölisi/tehnikat pole. Eiramine – oht/karistus; sõidueksamil läbikukkumine. |
+| 52 ❗ | „70“ + **„Asula“ (algus)**, ajutised 50, 40, siis kollane ajutine „Piirangute lõpp“ | **B: 50 km/h** (vastasin C 70 – VALE, parandatud) | Oled asulas; „Piirangute lõpp“ lõpetab kõik (ka alalise 70) → asula standard 50. Vaata hoolega, kas asulamärk on algus või lõpp! |
+| 53 | „70“ + **„Asula lõpp“** (punane joon), ajutised 50, siis „Piirangute lõpp“ | C: 90 km/h | „Piirangute lõpp“ lõpetab kõik varasemad → standard (asulas 50, väljas 90). Iga uus kiirusmärk lõpetab eelmise. |
+| 54 | Asulas „30“, ees väljasõit õuealalt (a) ja parklast/tanklast (b) | C: ei lõpegi (ristmikke pole) | Väljasõit õuealalt/tanklast/parklast ei moodusta ristmikku. |
+| 55 | „30“, a = lõikumine üherajalise teega, b = kaherajalise teega | B: kohas b | Mitmerajalise tee lõikumine üherajalisega ei ole ristmik. |
+| 56 | Mõjualamärk „ALA 30“ | B: kus on „Kiiruspiirangu ala lõpp“ | Kehtib kogu alal, kuni lahkud. |
+| 57 | Mõjualamärk „ALA“ parkimiskeeld; a, b, c erinevad teed | C: kohtades a, b ja c | Keeld kehtib igal pool alas, kuni ala lõpumärgini. |
+| 58 | „ALA“ peatumiskeeld – kus tohib peatuda asulateel? | C: kõnniteeäärses parklas, mis on tähistatud märgiga „Parkla“ | Ristmik ei lõpeta mõjuala. Teepeenar on teeosa → keeld kehtib. |
+| 59 | „ALA 40“ alas, pärast ristmikku „50“ märk | B: 50 km/h | Mõjualas vastuolus märk → täida seda märki; kehtib selle tee lõpuni. |
+| 60 | „ALA 30“ – mis lõpetab? | A: ainult vastava mõjuala lõpumärk | (mitte „Piirangute lõpp“, mitte ristmik) |
+| 61 | Mõjualamärk: 30 + veoauto keeld | C: ala, kus 30 km/h (kõigile) ja C-kat sõidukeeld | Mõjualamärgi märgid ei ole omavahel seotud – käsitle eraldi. |
+| 62 | Märk 389: „ALA 30“ ülal + läbikriipsutatud parkimiskeelu ala all | A: ainult see, et parkimiskeelu ala lõppes | Algas 30 km/h ala – kiirendada alles ala lõpumärgist; ristmik ei lõpeta. |
+
+Keelumärkide küsimused: 62, vigu 3 (nr 38, 50, 52), kõik parandatud. Punaseid palle ei jäänud.
