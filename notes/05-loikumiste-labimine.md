@@ -82,3 +82,41 @@ Teekond ristub teiste liiklejatega: ristmik, ülekäigurada, jalgrattatee, raudt
 | 32 | Pöörad maanteelt paremale kõrvalteele (aeglustusrada olemas) | A – õigeaegselt suunatuli, sõida aeglustusrajale ja vähenda seal kiirust | Gaasipedaali vabastamine põhirajal = aeglustamine, aga kiirust tohib vähendada ainult aeglustusrajal. Mahasõit läheb alati pöördega – maantee kiirusega ei tohi. |
 | 33 | Millega arvestada, kui teel on kiirendusrada? | A – teele sõites peab kiirendusrada kasutama | Lõpuni sõitma ei pea (mõni on väga pikk). Kiirendusrajalt põhirajale sõites annad teed põhirajal sõitjatele. |
 | 34 | Sinine kiirendusrajal vasaku suunatulega; kas punane peab vasakule rajale minema? | B – ei, aga võib viisakusest | Suunatuli ei anna eesõigust; kiirendusrajalt lahkuja annab teed. Raja vahetamise kohustust pole. |
+
+## 5.2 Ristmik
+- **Ristmik** = teede lõikumine **ühel tasandil**; igal ristmikul sõiduteede lõikumisala (eraldusribaga teel kaks sõiduteed -> kaks lõikumisala).
+- Ristmik **ei ole**: väljasõit õuealalt, parklast, teega külgnevalt alalt (ka juurdesõiduteega); metsa-/põlluteega lõikumine ja nende omavaheline lõikumine.
+- Tähtsus: kiiruspiirang/keelumärgid asulas kehtivad **kuni ristmikuni** – parklast väljasõit neid ei lõpeta. Teele sõites väljaspool ristmikku anna teed **kõigile** (juhid ja jalakäijad), ka ilma „Anna teed“ märgita.
+- Tüübid: X (täisnurk, kõige parem), T (otse kulgev tavaliselt eesõigusega, aga vaata märke), Y (pead pöörama; vaata varakult), ringristmik (märk).
+- Reguleeritav = foor või reguleerija; muidu reguleerimata.
+
+### 5.2.1 Ristmiku läbimise üldreeglid
+- Määra: kas ristmik, kellel eesõigus, omapärad; vali kiirus, et jõuaksid aru saada.
+- Suunad: paremale, otse, vasakule, tagasi – kõik lubatud, kui märk/foor ei keela.
+- Vasak-/tagasipöördel veendu, et keegi ei sõida mööda (möödasõitjale anna teed). Anna teed **vastutulijale**; kui vastutulija pöörab paremale mitmerajalisele teele, lase tal valida rada. Nihkes ristmik – ikka anna vastutulijale teed.
+- **Pöörde/tagasipöörde lõpetamisel anna teed sõiduteed ületavale jalakäijale ja kergele sõidukile** (jalgrattur, kergliikur, mopeed, robotliikur) – ka ilma ülekäigurajata. Näited: vasakpööre + jalakäija -> anna teed; parempööre + kõrval rattarajal tõukeratas -> anna teed; **otse sõites** robotliikur ületab -> **eesõigus sinul**.
+- Ära sõida ristmikule (lõikumisalale), kui võid seal seisma jääda (ummik).
+- Ristmikul **rajavahetus lubatud** (ringristmikul vahel vajalik), aga ohtlikum.
+- „Anna teed“ / „Peatu ja anna teed“ kohustab andma teed **lõikuval teel olevatele juhtidele**, mitte jalakäijatele.
+- Kahtluse korral eelda, et eesõigus on teistel.
+
+### 5.2.1 Küsimused (17)
+| # | Küsimus (lühidalt) | Õige vastus | Selgitus |
+|---|---|---|---|
+| 1 | Mis on ristmik (asulas lõpetab keelumärgid)? | C – kattega tee ja kruusatee ühel tasandil lõikumise koht | Teed võivad olla laiad/kitsad, kõvakattega või ilma – lõikumiskoht on ristmik. Mitte ristmik: väljasõit parklast, õuealalt, teega külgnevalt alalt jms. |
+| 2 | Kus tekib sõiduteede lõikumisala? | A – teise teega lõikumisel ühel tasandil | Sillal (kaks tasandit) teed füüsiliselt ei lõiku -> lõikumisala pole. |
+| 3 | Kas ristmikul võib olla mitu sõiduteede lõikumisala? | B – jah, kui ühel teel on eraldusriba | Eraldusribaga teel kaks sõiduteed -> teine tee lõikub kummagagi. (Teekattemärgisega suunavööndid ei tee kahte sõiduteed.) |
+| 4 | Kas ristmikul on rajavahetus lubatud? | A – jah, kui ei eirata liikluskorraldusvahendeid | Müüt, et keelatud. Lubatud ka ülekäigurajal (pidevjoont ületada ei tohi). Ringristmikku tihti ei saagi ilma rajavahetuseta läbida. |
+| 5 | Punane pöörab vasakule (reguleerimata ristmik); vastu tuleb sinine, jalakäija ületab teed, kuhu pöörad | C – annan teed nii jalakäijale kui autojuhile | Vasakpöördel anna teed: a) vastutulijale (v.a kui ka tema pöörab vasakule – teed ei lõiku); b) jalakäijale, kes ületab teed, kuhu pöörad; c) sinust möödasõitjale. |
+| 6 | Punane pöörab paremale kõrvalteele, jalakäija ületab seda (ülekäigurajata) | A – teie annate teed | Pöörad sõiduteele, mida jalakäija ületab -> jalakäijal alati eesõigus (ka ilma ülekäigurajata). Ristmikule lähenedes või otse sõites ei pea jalakäijale teed andma. |
+| 7 | Punane läheneb kõrvalteelt ristmikule (pöörab vasakule); jalakäija ületab punase teed tema ees (ülekäigurajata) | B – jalakäija annab teed | Ülekäigurada puudub -> jalakäijal eesõigust pole. Teed annad ainult siis, kui pöörad sõiduteele, mida ta ületab; ristmikule lähenedes/otse sõites mitte. |
+| 8 | Punane sõidab ristmikult otse, jalakäija ületab teed (ülekäigurajata) | B – jalakäija annab teed | Otse sõites jalakäijale (ilma ülekäigurajata) teed ei anna. |
+| 9 | Punane pöörab paremale; ülekäigurajal/ülesõidul jalakäija, jalgrattur ja elektritõukeratas | C – kõigile | Pööret lõpetades anna teed kõigile, kes ületavad sõiduteed, millele pöörad. |
+| 10 | Punane pöörab paremale üle punase jalgrattatee (rajal), jalgrattur sõidab otse | A – annan teed jalgratturile | Jalgrattur jalgrattateerajal ületab sõiduteed, millele pöörad -> anna teed. |
+| 11 | Punane pöörab paremale kõrvalteele; jalgrattur jalgratta- ja jalgteel liigub samas suunas (hakkab kõrvalteed ületama) | B – jalgratturil | Dünaamikas: rattur hakkab ületama sõiduteed, millele pöörad -> anna teed. Otse sõites jalgrattateega lõikumisel teed andma ei pea. |
+| 12 | Punane kõrvalteel „Anna teed“ märgi ees; peatee ääres jalgrattatee, jalgrattur ületab kõrvalteed punase ees | B – jalgratturil | „Anna teed“ kohustab andma teed eesõigusega sõidukijuhtidele; jalgrattur on sõidukijuht ja tal on eesõigus. (Jalakäijale märk ei laiene.) |
+| 13 | Nihkes ristmik; punane (Anna teed) pöörab vasakule, vastas sinine (Anna teed) pöörab paremale samale teele | A – vähendan kiirust, vajadusel seisan, annan teed sinisele | Nihkes (ebatavaline geomeetria) ristmikul samad reeglid: vasakpöördel anna teed vastutulijale. Näide: Mooni ja Endla ristmik Tallinnas. |
+| 14 | Tahad pöörata vasakule, tagant hakkab sinine möödasõitu tegema | A – ära takista möödasõitu, anna sinisele teed | Möödasõidu takistamine keelatud; möödasõitu ei saa silmapilkselt lõpetada -> enne vasakpööret anna möödasõitjale teed. |
+| 15 | Fooriga ristmik kinni sõidetud, punasel roheline | B – jään seisma lõikuva sõidutee ääre ees | Lõikumisalale sõites jääd tõenäoliselt sinna, kui teistele süttib roheline. Oota; kui ees vabaneb ja tuli on endiselt roheline, sõida; muidu järgmine tsükkel. Suurendab läbilaskevõimet. Helisignaal pole lahendus. |
+| 16 | Ummikus mida jätta vabaks? | C – nii sõiduteede lõikumisala kui ülekäigurada | Muidu blokeerid lõikuval teel sõitjad ja jalakäijad. |
+| 17 | Ei tea, kellel on eesõigus, teine sõiduk läheneb | A – annan teed | Eelda, et eesõigus on teisel (ohutus + seadus). Sõidueksamil, kui ei oska öelda kellel eesõigus – eksam läbi. |
