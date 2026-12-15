@@ -148,3 +148,57 @@
 - **Lamellrehvidel piirangut pole** – võib paigaldada igal ajal.
 - **1. detsember – 1. märts** peavad B-kategooria autol olema **talverehvid** (lamell või naast), olenemata ilmast.
 
+#### 12.1.13.6 Rehvide märgistus
+- Näide (nt **195/55 R16 87V**): 1) **laius 195 mm**; 2) **kõrgus 55% laiusest**; 3) **velje läbimõõt 16 tolli**; 4) **koormusindeks** (87 → suurim lubatud koormus rattale **545 kg**); 5) **kiirusindeks** (V → suurim lubatud kiirus **240 km/h**).
+- **EL rehvimärgis** (Eestis müüdavatel): **kütusesäästlikkus, märjal teel pidurdamise tõhusus, müratase**. Kompromiss – kõigi A-indeksitega rehvi pole keegi loonud.
+
+#### 12.1.13.7 Varuratas
+- Varuratas või **rehviparanduskomplekt**. Varuratas pagasiruumis, põhja all või (maasturil) tagauksel; standard- või vähendatud suurus.
+- **Vähendatud mõõdus** (pagasiruumi säästmiseks): halvem haare, **oma kiirusepiirang (rattal märgitud)**; soovitatav paigaldada **ainult tagateljele** (pidurdus/juhitavus halveneb vähem).
+- Paranduskomplekt: **hermeetikuga balloon + kompressor**; parandab ratast eemaldamata, taastab tiheduse; aitab vaid **väikeste** läbitorkamiste korral.
+
+### Küsimused 12.1 (39)
+| # | Küsimus | Õige | Selgitus |
+|---|---|---|---|
+| 12.1.1 | Õlitaseme kontroll õlivardaga – millega arvestada? | **B** kontrollitakse väljalülitatud mootoriga | Õlivarras läheb karterisse (mootori all). Seisatud mootoril voolab õli karterisse; töötaval mootoril on õli mootoris, mõõta ei õnnestu. |
+| 12.1.2 | Diiselmootor – käivita pärast seda, kui kustub märgutuli (a punane hüüumärk ringis, b kollane spiraal, c mootor)? | **B** märgutuli b (spiraal) | Diislikütus tuleb enne käivitamist soojendada; soojenemise ajal põleb b. a = seisupidur sees või pidurivedelik madal. c = mootori või heitgaasisüsteemi rike. |
+| 12.1.3 | Mitte mingil juhul ei soovitata tankida 98, kui paagis on veel 95? | **B** ei (väär) | Oktaanarv = bensiini plahvatuskindlus suurel koormusel. Erineva oktaanarvuga bensiine **võib segada**; diislit ja bensiini mitte. Mõned mudelid vajavad ainult 98. |
+| 12.1.4 | Automaat: edaspidi liikumiseks hoob asendisse… | **B** D | P parkimine, R tagurpidi, N vabakäik, D edasi (vahetab käike automaatselt). |
+| 12.1.5 | Automaat: tagurpidi liikumiseks hoob asendisse… | **C** R | Sama selgitus. |
+| 12.1.6 | Automaat: sõidu lõpetades hoob asendisse… | **A** P | Sama selgitus (P = parkimisrežiim). |
+| 12.1.7 | Kumma jalaga vajutatakse automaatkäigukastiga autos piduripedaali? | **A** parema jalaga | Gaas ja pidur parema jalaga; vasakut ei kasutata, et välistada mõlema korraga vajutamist. |
+| 12.1.8 | Mootor üle kuumenenud (punane termomeetri märgutuli) – kas ohutu avada paisupaagi kork rõhu väljalaskmiseks? | **B** ei | Jahutusvedelik aurustub, aurud suure rõhu all; korgi avamine kohe pärast seiskamist → tõsised näo ja käte põletused mürgise auru ja pritsmetega. |
+| 12.1.9 | Sõidu ajal süttib aku märgutuli (akut ei laeta) – tagajärjed eiramisel? | **A** elektriseadmed ei pruugi töötada (tuled võivad kustuda), järgmine kord mootor tõenäoliselt ei käivitu | Aku laeb generaator (rihmaga mootori küljes). Rihm kahjustatud või juhtmestik vigane → aku tühjeneb kiiresti. B vale: sõidupidur töötab pidurivedelikuga, elektrit ei vaja. |
+| 12.1.10 | Rooliratta suurenenud vabakäik … | **A** halvendab juhitavust, auto reageerib rooli pöördele viivitusega | Vabakäik = mõnekraadine pööre ei muuda suunda; suurenenud → juhtimine raskendatud. |
+| 12.1.11 | Kuidas aru saada, kas rooliluk on aktiveeritud? | **A** rool blokeeritud ja võtit ei saa süütelukus keerata | Rooliluk = efektiivne vargavastane seade (igas sõiduautos). Aktiveerimine: võti välja, pööra rooli kuni lukustub (olenevalt margist paremale või vasakule). Vabastamine: võti sisse, keera rooli ja võtit üheaegselt. |
+| 12.1.12 | Ees künnis (märk) – kuidas õigem ja ohutum üle sõita? | **A** aeglustada ja vabastada piduripedaal enne, kui esirattad jõuavad künnisele | Pidurdades liigub raskus ette, esivedrud kokku surutud, ei neela lööki. |
+| 12.1.13 | Mis põhjustab ülemäärast õõtsumist konarlikul teel? | **B** amortisaatori rike | Vedru võngub inertsist; amortisaator (asub vedru sees) peatab võnkumise. Rikkis amortisaator → auto liigub nagu lainetel, võib kaotada juhitavuse. |
+| 12.1.14 | Mis vihjab pidurivõimendi rikkele? | **A** piduripedaal muutub "raskemaks", vajutamiseks kulub rohkem jõudu | Pidurivõimendi teeb pedaali "pehmemaks"; ilma selleta tuleb vajutada palju suurema jõuga → pidurdamise efektiivsus väheneb. |
+| 12.1.15 | Sõiduautol lekib pidurivedelikku – sõit on… | **A** keelatud | Tehnilise rikkega, mis teeb sõidu ohtlikuks, ei tohi auto omal jõul liikuda; sõidupidur töötab kehvasti/üldse mitte. Töökotta puksiiriga. B (seisupidur korras) ja C (sõidan töökotta) valed. |
+| 12.1.16 | Kas sõidupidur töötab, kui ABS lakkab töötamast? | **A** jah | ABS töötab elektriga, sõidupidur pidurivedelikuga → pidurid töötavad edasi. Ole ettevaatlik, et pidurdusel rattad ei blokeeruks ega kaoks juhitavus. ABS märgutuli näitab riket. |
+| 12.1.17 | Pildil (P-tähega nupp) on seisupiduri sisse-/väljalülitamise nupp? | **A** jah | Vanasti kang; uuematel **elektriline seisupidur** nupuga. Paljud autod aktiveerivad seisupiduri mootori väljalülitamisel automaatselt. B (kõigil autodel kang) vale. |
+| 12.1.18 | "AUTO HOLD" nupu funktsioon? | **C** hoida autot paigal ilma piduripedaali vajutamata | Automaat: foori ees ka asendis D hoiab pidurid sees; gaas → vabastab. Manuaal: kallakult liikumise alustamine (**mägipidur**). |
+| 12.1.19 | Hädapeatus kallakul (ohtliku languse märk, auto paremas servas), seisupidur ega käigukast ei toimi (vabakäik) – kuidas fikseerida? | **A** keeran rooli paremale, esiratas vastu äärekivi, ja tõkiskingad ratta alla | Seisupidurit ega käiku kasutada ei saa → ainus võimalus suruda esiratas vastu äärekivi. Vasakule keerates hakkaks auto äärekivist eemale sõitma. |
+| 12.1.20 | Mootor ei käivitu, tahate painduva ühenduslüliga töökotta pukseerida – millega arvestada? | **A** ei tööta piduri- ega roolivõimendi | Võimendid töötavad mootori arvel; mootori seistes roolimiseks ja pidurdamiseks vaja palju jõudu. |
+| 12.1.21 | Suunatulelambi läbipõlemisel vilgub näidikulaua indikaator kiiremini? | **A** jah | Nt parem ei põle → parem suunatuli vilgub näidikus kiiremini, vasak tavarežiimis. |
+| 12.1.22 | Tagurpidikäigu tuli on … | **A** valget värvi | Kõik tagatuled punased, v.a tagurdustuli (valge) – teised saavad kohe aru, et tagurdad. |
+| 12.1.23 | Kas sõiduauto tagaosas on ka helkurid? | **A** jah, kaks punast helkurit | Parem nähtavus pimedas; pargitud auto märgatav teise sõiduki tulede valguses. |
+| 12.1.24 | Kas CO ja teiste kahjulike komponentide sisaldus heitgaasis on normeeritud? | **A** jah | Normidele vastavust kontrollitakse tehnoülevaatusel. |
+| 12.1.25 | Mis eesmärgil kasutatakse katalüsaatorit? | **A** kahjulike ainete vähendamiseks heitgaasides | Katalüsaator (katalüüsmuundur) = filter väljalaskesüsteemis, puhastab heitgaase. B (kütuse kokkuhoid) vale. |
+| 12.1.26 | Külmaga väljalasketorust tilkuv läbipaistev vedelik = rikke tunnus? | **B** ei | Heitgaaside veeaur kondenseerub külmas ja tilgub – normaalne (näha foori eest liikuma hakkavatel autodel). |
+| 12.1.27 | AdBlue otsas → auto võib minna avariirežiimi, sõidu jätkamine väga keeruline? | **A** tõene | AdBlue = reaktiiv heitgaaside puhastamiseks (pole kütuselisand), sinise kaanega mahuti. Otsa saades võimsus väheneb, kiirus piiratakse 20 km/h; paljud ei käivitu. |
+| 12.1.28 | Sisse lülitatud konditsioneer ei lase akendel uduseks muutuda? | **A** jah | Konditsioneer ka kuivatab õhku. Paljudes autodes lülitub automaatselt sisse, kui suunad õhuvoolu esiklaasile; udune klaas puhastub mõne sekundiga. |
+| 12.1.29 | Kuuma ilmaga auto all läbipaistev vedelik – kas rike? | **B** kui see on konditsioneeri kondensaat, pole rike | Konditsioneer muudab õhuniiskuse veeks; kui kindel, et on kondensaat (**lõhnatu, värvitu**, läbipaistev), võid sõitu alustada. A vale. |
+| 12.1.30 | Milline tegur mõjutab auto juhitavust? | **C** nii rehvide liik kui ka rehvirõhk | Rehvitüübid sobivad eri olukordadeks (maanteerehv ei sobi maastikule ja vastupidi). Vale rõhk deformeerib rehvi, kontakt teega halveneb. |
+| 12.1.31 | Kas rehvirõhk mõjutab haardumist teega? | **A** jah | Õige rõhk = õige vorm = parim haare; kõrvalekalle mis tahes suunas vähendab kontaktpinda. |
+| 12.1.32 | Rehvi kiiremat kulumist soodustab… | **C** nii normist suurem kui väiksem rõhk | Vale rõhk → kiirem ja ebaühtlane kulumine: madal rõhk kulutab külgi, kõrge rõhk keskosa. |
+| 12.1.33 | Mis kaasneb, kui rehvirõhk erineb normist? | **B** kiirem kulumine ja ohtlikum sõit | C vale: madala rõhuga (nagu tühjade jalgrattarehvidega) kulub mootoril rohkem energiat → **kütusekulu suureneb**, mitte ei vähene. |
+| 12.1.34 | Suvel lubatud rehvi mustri jääksügavus vähemalt … | **B** 1,6 mm | Turvisesooned suruvad vee ratta alt välja; kulunud muster → veekiht, juhitavus kaob. Suverehv ≥1,6 mm, talverehv ≥3 mm. |
+| 12.1.35 | Talvel lubatud rehvi mustri jääksügavus vähemalt … | **C** 3,0 mm | Talverehv ≥3 mm, suverehv ≥1,6 mm. |
+| 12.1.36 | Talviste ilma-/teeolude puudumisel lubatud naastrehvid ajavahemikul … | **B** 15. oktoobrist 31. märtsini | 1.12–1.03 kohustuslikud mis tahes talverehvid. Naastrehvid rikuvad teekatet → alla kõige varem 15.10, kasutada kuni 31.03; talviste olude korral erandina 1.10–30.04. Lamellrehvidel piiranguid pole. |
+| 12.1.37 | Talverehvide kasutamine kohustuslik ajavahemikul … | **A** 1. detsembrist 1. märtsini | Sama selgitus mis 12.1.36. |
+| 12.1.38 | Kas Eestis kalendritalvel võib kasutada lamellrehve ilma kolme mäetipu (lumehelbega) märgiseta? | **B** ei | Kesk-Euroopa lamellrehvide kummisegu muutub Põhjamaades jäigaks, rehvid ei hoia teel. Eestis lubatud vaid kolme mäetipu märgistusega (sobivad miinuskraadidega). |
+| 12.1.39 | Näidikul kollane rehvi ristlõige hüüumärgiga – mida tähendab? | **A** võimalik, et rehvirõhk on normist madalam | Rehvirõhu jälgimissüsteem tuvastas madalama rõhu ühes või mitmes rehvis. B (muster 3 mm) ja C (ESP) valed. |
+
+All 39/39 green (first try).
+
