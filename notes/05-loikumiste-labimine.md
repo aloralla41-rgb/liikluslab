@@ -208,3 +208,29 @@ Teekond ristub teiste liiklejatega: ristmik, ülekäigurada, jalgrattatee, raudt
 | 31 ❗ | Punase ees „Anna teed“ + „Sõit ühesuunalisele teele“; mopeed tuleb ühesuunalisel teel vastu sõidusuunda | A – jah, olen kohustatud (esialgu vastasin B) | Märgid pole omavahel seotud. „Anna teed“ kohustab andma teed lõikuval teel sõitjale **igal juhul** – ka kui ta sõidab vales suunas. |
 | 32 | Foto (sama kui 5.2.2.1 Q22), aga mustal parempöörajal on „Anna teed“ (+ haikalahambad) | B – ei | Mustal „Anna teed“ -> punasel eesõigus. Ilma märgita kehtiks parema käe reegel (anna teed). |
 | 33 | Punane kõrvalteel „Anna teed“ + ajutised märgid (umbtee 300 m, ümbersõidu suund); peateel sinine ja kollane | C – annan teed sinisele ja kollasele | Ajutine märk tühistab alalise märgi nõuded **ainult vastuolu korral**; siin vastuolu pole -> kehtivad kõik märgid. |
+
+#### 5.2.2.3 Ringliiklusega ristmik
+- Ringristmik = kõige ohutum ristmikutüüp. Üherajaline lihtne, mitmerajaline keerulisem. Vanad ringid (ringtee teest kõrval) võivad eksitada.
+- Tavaliselt 4 väljasõitu: 1. = paremale, 2. = otse, 3. = vasakule, 4. = tagasi. Kolme väljasõiduga sõltub suund geomeetriast.
+- Tähistus: märk „Ringliiklusega ristmik“. **Kui ringi ees on teeandmismärk („Anna teed“) -> eesõigus ringil olijal.** Eesõigusmärkideta -> **parema käe reegel** (Eestis haruldane, nt Tallinnas erand; mujal Euroopas tavaline).
+- Ring = ühesuunaline tee ringiratast. Ringile sõit ja mööda ringi sõit = otseliikumine, **suunatuld ei näita**. **Ringilt väljasõit = parempööre -> parem suunatuli.**
+- Raja valik: läbisõiduskeemi järgi; skeemita: **1. või 2. väljasõit -> 1. (parem) rada; 3. või 4. väljasõit -> 2. (vasak) rada.**
+- Väljasõit: paremale pöörata parempoolselt rajalt -> enne väljasõitu reastu paremale. **Vasakult rajalt välja ainult siis, kui märk „Sõidurajad ja -suunad“ seda lubab.** Märgita – välja alati 1. rajalt.
+- Nipid: vaata pool ringi ette; märgil vaata ainult vasakut noolt (kas vasak rada läheb välja). Rajavahetus lõpeta umbes väljasõidu-eelse ohutussaare keskel; suunatuli sisse eelmise ohutussaare keskel (sisenejad näevad, et lahkud/vahetad rada).
+- Ei jõua õigel ajal rada vahetada -> tee ring peale (eksamil ühekordne pole viga; korduvad mitu ringi pole vastuvõetav).
+
+#### Turboring
+- Rajad eraldatud füüsiliste tõketega – koridor viib õigesse väljasõitu; **rada vahetama ei pea** (nt vasak rada muutub enne 3. väljasõitu parempoolseks).
+- Ees alati läbisõiduskeem. Väljasõidul näita paremat suunatuld.
+- Tagasipööre (kõige ebapopulaarsem manööver) võib olla ebamugav: mõnest suunast viib vasak rada otse tagasi, teisest suunast peab ringil reastuma **vasakpoolsele** rajale. Kui maha magad – sõida sinna, kuhu rada viib, ära tee läbimõtlemata manöövreid.
+
+##### 5.2.2.3 Küsimused (7)
+| # | Küsimus (lühidalt) | Õige vastus | Selgitus |
+|---|---|---|---|
+| 1 | Ringile sisenemine, ees ainult märk „Ringliiklus“ (pole „Anna teed“); sinine ringil vasakult | B – teil | „Ringliiklus“ näitab suunda, kuid **ei anna eesõigust**. Eesõigusmärkideta -> parema käe reegel (Eestis haruldane). |
+| 2 | Ringile sisenemine, ees „Anna teed“ + „Ringliiklus“; sinine ringil | A – sinisel | Eesti tüüpiline ring: sissesõidul „Anna teed“ -> ringil olijal eesõigus. |
+| 3 | Punane ringi vasakpoolsel rajal lahkub otse väljasõitu (märki pole) | B – ei | Väljasõit = parempööre -> parempoolselt rajalt. Vasakult ainult märgi „Sõidurajad ja -suunad“ loal. Muidu reastu ümber. |
+| 4 ❗ | Punane siseneb ringile, lahkub järgmisel väljasõidul: a (mööda parempoolset rada välja), b (läbi vasakpoolse raja välja) | A – noole a suunas (esialgu vastasin B) | Väljasõit = parempööre -> ainult parempoolselt rajalt (vasakult vaid märgi „Sõidurajad ja -suunad“ loal). |
+| 5 ❗ | Punane ringi vasakpoolsel rajal; enne 1. väljasõitu märk „Sõidurajad ja -suunad“; a (jätka mööda ringi), b (välja vasakult rajalt) | A – ainult a (esialgu vastasin C) | Lähtu märgist: siin vasak rada ainult mööda ringi edasi; 1. väljasõidul lahkuda ainult parempoolselt rajalt. Vaata märgil täpselt vasakut noolt! |
+| 6 | Sama, kuid märgil vasakpoolse raja nool hargneb (edasi + paremale), väljasõit kaherajaline | C – mõlemad | Märk lubab vasakult rajalt nii jätkata ringil kui lahkuda 1. väljasõitu. |
+| 7 | Punane ringi parempoolsel rajal; märk: parem rada läheb 1. väljasõidul välja; a (jätka ringil), b (välja) | B – ainult b | Parempoolne rada suundub märgi järgi ringilt ära 1. väljasõidul. |
