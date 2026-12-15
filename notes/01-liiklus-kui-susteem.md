@@ -213,3 +213,58 @@
 | 27 | Asulas järsu kurvi taga hädapeatus — ohukolmnurk? | Vähemalt 25 m (nähtav ≥ 50 m) | väljaspool asulat ≥ 50 m, nähtav ≥ 100 m |
 | 28 | Asulaväliselt järsul langusel hädapeatus | Vähemalt 50 m | |
 | 29 | Asulaväliselt 50 m kaugusel, aga nähtav vaid 60 m — õige? | Ei, peab olema nähtav ≥ 100 m | kurvi taga → pane kolmnurk kurvi ette |
+
+## 1.4 Sõitjate ja veose vedu
+
+**Sõitjate vedu — üldist**
+- Juht vastutab sõitjate ohutuse eest. Sõitjaid ainult ettenähtud istekohtadel (arv registreerimistunnistusel; 4-kohalisel autol taga ainult 2, ka lapse puhul).
+- **Süles sõidutamine sõiduautos keelatud** (erand: takso).
+- Sisenemine/väljumine võimalusel kõnnitee poolt; ava uksed alles täielikult seisvas autos (kiirusehüpnoos: tundub seisvat, aga 15–20 km/h). Kui väljumine sõiduteele → juht jälgib peeglitest ja annab loa. Uks kohe kinni (eriti sõidutee pool). Kontrolli kõnnitee/jalgrattatee liiklejaid enne ukse avamist.
+- Juht **kohustatud** veenduma, et sõitjate turvavööd on kinnitatud ja peatoed reguleeritud (trahv sõitjale ja juhile). Kinnitamata tagaistuja vigastab ka eesistujat.
+- Sõitja turvavööta: töö peatustega iga ≤ 100 m; kirjalik arstitõend. Jääteel turvavöö keelatud kõigile.
+
+**Laste vedu sõiduautos**
+- Võib nii ees kui taga; **süles keelatud**. Kuni turvavöö ei sobi → turvatool/häll/istmekõrgendus (reeglina kuni **150 cm**).
+- Turvavöö sobib, kui: selg vastu seljatuge, põlved istme ääreni, mugav, vööosa üle reite (mitte kõhu), õlaosa õla ja kaela vahel.
+- Turvatool **seljaga sõidusuunas** turvapadjaga istmel → **turvapadi välja** (muidu sõit keelatud); pärast sisse tagasi.
+- Isofix kohustuslik Euroopa autodes alates 2007 (roheline indikaator).
+- 3 last taga, ruumi 2 toolile: kaks tooli äärtesse, keskele **vanem kui 3 a** laps ainult turvavöö **vööosaga** (lubatud, kuid mitte soovitatav).
+- Turvavööta istmel **kuni 3-aastast** last vedada keelatud.
+- **Takso** (ka Bolt/Uber): ≤ 3 a laps tagaistmel ilma toolita **turvavööga kinnitatud täiskasvanu süles** (ainult 1 laps sülle). > 3 a: istmekõrgendus + turvavöö; kui kasv ei võimalda → ainult vööosa. Üks tool hõivatud → teised turvavööga/vööosaga.
+- **Jalgrattal** kuni **16 a** laps → kinnitatud jalgrattakiiver. **Mootorrattal/mopeedil** sõitjal alati motokiiver; **kuni 12 a** tagaistmel keelatud.
+
+**Veose vedu**
+- Kõige ohutum pagasiruumis (raskemad vastu tagaistmeid); salongis põrandale esiistmete taha; mitte istmele/tagariiulile (kokkupõrkel lendavad).
+- Katusel: ei tohi varjata vaadet ega takistada juhtimist; kontrolli kinnitusi. Katuseboksi kerged, pagasiruumi rasked. Madalad objektid (garaažiuks)!
+- **Väljaulatuv veos**: ette/taha kuni < **2 m** lubatud. Üle **1 m** → tunnusmärk "Väljaulatuv veos" (ees valged kaldvöödid + valge/kollane tuli; taga punased + punane tuli). Punane lipp enam ei kehti.
+- **Lai veos** (laiem kui sõiduk): tunnusmärgid "Lai veos" (ees valge, taga punane) + tuled äärtes. Max laius **3 m**.
+
+**Mass**: tühimass (ilma juhi/sõitjate/veoseta); tegelik mass (hetkel); **kandevõime** = sõitjate+veose max mass; **täismass** = tühimass + kandevõime. Kandevõimet, täismassi ja registrimassi ületada ei tohi (5 × 80 kg võib sõiduauto kandevõime ületada).
+
+### Küsimused 1.4 (õiged vastused + selgitus)
+| # | Küsimus | Õige vastus | Selgitus |
+|---|---|---|---|
+| 1 | Kas juht vastutab kinnitamata sõitjate eest? | Jah | trahv mõlemale, suurem vastutus juhil |
+| 2 | Auto ukse avamisel arvesta | Uks ei tohi ohustada ega takistada teisi | mõlemalt poolt korraga avamise keeldu pole |
+| 3 | Väikelast tohib sõidutada | Mistahes istmel sobiva turvaistmega | ohutuim: tagumine keskmine iste (mitte juhi taga) |
+| 4 | Väikelast esiistmel ainult seljaga sõidusuunas? | Vale | seadus ei nõua suunda, seljaga on vaid soovitus |
+| 5 | Turvavöö üle lapse kaela ja kõhu — tohib? | Ei | vaja sobivat turvatooli |
+| 6 | Täiskasvanu tagaistmel turvavööga, laps süles — tohib? | Ei | sõiduautos süles keelatud (v.a takso ≤3 a) |
+| 7 | Aastane laps esiistmel, turvapadi väljas — kuidas ohutum? | Turvaiste seljaga sõidusuunas | pea raske, kael nõrk; seljaga kaitseb kaela |
+| 8 | Laps esiistmel seljaga sõidusuunas | Turvapadi välja lülitada | padi purustaks istme; kinnitamata iste ei kaitse |
+| 9 | Kuni 3 a last turvavööta istmel keelatud? | Jah | vanad autod, keskmine iste |
+| 10 | Isofix olemas → kohustuslik? | Ei | mugav, mitte kohustuslik; võib kinnitada turvavööga |
+| 11 | 3 last taga, keskmine ilma toolita | Jah, kui keskmine ≥ 3 a ja vööosaga kinnitatud | lubatud, kuid mitte ohutu |
+| 12 | Taksos ≤ 3 a laps ilma turvatoolita tagaistmel lubatud? | Õige | turvavööga täiskasvanu süles, ainult 1 laps |
+| 13 | Lapselukuga ust ei saa avada | Seest | väljast saab; lüliti ukse serval |
+| 14 | Katuseboksiga — rasked esemed | Pagasiruumi | raske katusel halvendab püsivust, külgtuul |
+| 15 | Raskeid esemeid ohutum pagasiruumis võrgu/rihmadega kinnitatult? | Jah | |
+| 16 | Tagariiulil asjade vedu ohutu? | Ei | kerge kott 50 km/h → raske vigastus |
+| 17 | Jalgrattad katuseraamil | Kontrolli regulaarselt kinnitusi | 70 km/h piirangut ega ohutulede nõuet pole |
+| 18 | Katuseboks, registreerimistunnistuses märget pole — tohib? | Jah, sobivate kinnitustega | tunnistuses pole selliseid andmeid |
+| 19 | Veos ulatub autost > 2 m ette/taha — tohib? | Ei | lubatud < 2 m; 1–2 m → tunnusmärk "Väljaulatuv veos" (+ tuled) |
+| 20 | Pikk veos katusel | Üle 1 m → tähista "Väljaulatuv veos" märgiga | ≤ 1 m ei pea tähistama; ohutulesid pole vaja |
+| 21 | Punane lipuke tunnusmärgi asemel? | Ei | lipp ei helgi |
+| 22 | Sõitjate + veose mass ei tohi ületada kandevõimet? | Jah | |
+| 23 | Tegelik mass ei tohi ületada täismassi? | Jah | |
+| 24 | Täismass = ? | Tühimass + kandevõime | |

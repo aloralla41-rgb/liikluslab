@@ -4,4 +4,4 @@ Own summaries of the theory course + correct answers to the in-section practice 
 
 | Fail | Peatükk | Staatus |
 |---|---|---|
-| [01-liiklus-kui-susteem.md](01-liiklus-kui-susteem.md) | 1. Liiklus kui süsteem | 1.1–1.3 done |
+| [01-liiklus-kui-susteem.md](01-liiklus-kui-susteem.md) | 1. Liiklus kui süsteem | 1.1–1.4 done |
