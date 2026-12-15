@@ -4,4 +4,5 @@ Own summaries of the theory course + correct answers to the in-section practice 
 
 | Fail | Peatükk | Staatus |
 |---|---|---|
-| [01-liiklus-kui-susteem.md](01-liiklus-kui-susteem.md) | 1. Liiklus kui süsteem | 1.1–1.5 done (Kontrolltöö not done) |
+| [01-liiklus-kui-susteem.md](01-liiklus-kui-susteem.md) | 1. Liiklus kui süsteem | 1.1–1.5 done (Kontrolltöö skipped per user) |
+| [02-foorid-ja-reguleerija.md](02-foorid-ja-reguleerija.md) | 2. Foorid ja reguleerija | 2.1–2.2 done, 2.3 in progress |
