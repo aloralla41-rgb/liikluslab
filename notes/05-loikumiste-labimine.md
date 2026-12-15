@@ -324,3 +324,24 @@ Teekond ristub teiste liiklejatega: ristmik, ülekäigurada, jalgrattatee, raudt
 | 21 | Ringristmikult lahkumine (parempööre), väljasõidul ülekäigukoht jalakäijaga | B – jalakäijal | ✅ Ringilt lahkumine = parempööre teele, mida jalakäija ületab → anna teed. |
 | 22 | Ringile sisenemine, ülekäigukoht enne ringi | A – autojuhil | ✅ Ülekäigukohal jalakäijal eesõigust pole (sõidad otse). |
 | 23 | Kus on lubatud tagasipööre (ülekäigukoha juures)? | C – enne, pärast ja ka ülekäigukohal | ✅ Reeglid ei keela tagasipööret ülekäigukohal (erinevalt ülekäigurajast), kui ohutus tagatud. |
+
+## 5.4 Jalgrattatee (lõikumine sõiduteega)
+- Tunneb ära **ruutudest koosneva teekattemärgise** järgi; tihti ees hoiatusmärk.
+- Jalgrattateel: jalgratturid, kergliikurid (nt el-tõukeratas), pisimopeedid; kui jalgrattatee on jalgteest eraldatud, ka kaherattaline mopeed.
+- Otse sõites ristumisel jalgrattateega **eesõigus sinul** (nagu ülekäigukohas).
+- Pööret lõpetades ületad jalgrattateed → **anna teed** ratturile, kes ületab teed, millele pöörad.
+- Erand: kui lõikumisel on ratturile märk „Anna teed“ + lisatahvel „Jalgratas“ → rattur annab sulle teed alati, ka pöörde lõpus.
+
+#### 5.4 Küsimused (10)
+| # | Küsimus (lühidalt) | Õige | Selgitus |
+|---|---|---|---|
+| 1 | Auto otse, jalgrattur ületab jalgrattateel (ruudud, ohutussaar) | A – autojuhil | ✅ Lõikumisel jalgrattateega ratturil eesõigust pole. Pöörates teele, mida ta ületab → anna teed. |
+| 2 | Parempööre, ratturi ees „Anna teed“ + tahvel „Jalgratas“ | A – teil | ✅ Üldreegel (pöörde lõpus anna teed) kehtib vaid siis, kui liikluskorraldus ei määra teisiti; märk kohustab ratturit. |
+| 3 | Sama, tahvlil kergliikur (tõukeratas) | A – teil | ✅ Märk kehtib kergliikurijuhile. |
+| 4 | Sama, aga tõukerattur lükkab ratast käekõrval üle ülekäiguraja | B – tõukerattaga liiklejal | ✅ Maha astunud ja lükkab → jalakäija; ülekäigurajal eesõigus. |
+| 5 | Ratturil „Anna teed“, aga ta ei vähenda kiirust | A – olen valmis loobuma eesõigusest | ✅ Ole valmis pidurdama; vähekaitstud liiklejate suhtes eriti tähelepanelik. |
+| 6 ❗ | Otse sõites jalgrattatee lõikumine, **sinu ees** „Anna teed“ märk | A – jah, annan teed | Esimene vastus B oli vale (arvasin, et märk on ratturile). Kontrolli, kelle poole märk on suunatud; märk sinu ees → anna ratturile teed. |
+| 7 | Jalgrattatee lõikumine, „Anna teed“ märk on ristmiku ees (lõikumise taga) | B – ei | ✅ Lõikumisel jalgrattateega eesõigus autol; „Anna teed“ kehtib ristmikul, mitte lõikumisel. |
+| 8 | Jalgrattatee lõikumine, märke pole, otse | B – ei | ✅ Eesõigus autojuhil. |
+| 9 | Jalgratta- ja jalgtee lõikumine (sebra + ruudud), rattur sõidab üle | A – jah, mul on eesõigus | ✅ Rattur jalgrattateel → autol eesõigus. Teeandmiskohustus tekib alles, kui ta tuleb maha (jalakäija) ja ületab ülekäigurajal. |
+| 10 | Lõikumise ees sinu suunas „Peatu ja anna teed“ (STOP) | A – jah | ✅ STOP-märk → jää märgi ees seisma ja anna ratturile teed. |
