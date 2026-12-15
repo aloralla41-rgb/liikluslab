@@ -289,3 +289,77 @@
 | 5 | Pildil auto "põletab rehve"/driftib – lubatud avalikel teedel? | B: Ei | Tekitab müra, suitsu, kahjustab teekatet; keelatud kahjustada keskkonda liigse müra, tolmu, suitsu, heitgaasiga, kui on võimalik vältida. |
 | 6 | Pargitud, istud autos, mitte õuealal ega elamu lähedal – võib mootor töötada ilma otsese vajaduseta? | B: Ei | Ei tohi kahjustada keskkonda liigsete heitgaasidega, kui saab vältida; vajaduseta (nt kütmine) mootor välja. |
 | 7 | Juhil ja sõitjatel keelatud visata prügi autost välja? | A: Jah, alati | Keelatud kahjustada, risustada, saastata teed ja teega külgnevat ala – igasugune prügi, ka biolagunev. |
+
+## Lisa: peidetud „Loe lähemalt“ tekstid (peatükk 1)
+
+### 1.1 Sissejuhatus
+- Põhimõte „mis ei ole keelatud, on lubatud“. Näide: kanalisatsiooniluugil peatumist reeglid ei keela → võib peatuda luugi peal ja kõrval.
+
+### 1.1.4 Mootorsõidukid (kategooriate detailid)
+- Mootori maht: mopeed ~50 cm³, mootorratas ~600 cm³ (0,6 l), sõiduauto ~2000 cm³ (2 l).
+- A: 2 või 3 ratast, võib olla külghaagis, mahu/võimsuse piirang puudub. **A1**: ≤125 cm³, ≤11 kW (kolmerattaline ≤15 kW). **A2**: ≤35 kW.
+- B: ≤8 sõitjakohta, täismass ≤3500 kg; haagisega autorong ≤3500 kg. Autorong 3500–4250 kg on ka B, aga ainult pärast eraldi eksamit Transpordiametis. **B1**: 4 ratast, tühimass ≤400 kg (veoautol ≤550 kg).
+- BE: B-auto + haagis täismassiga ≤3500 kg.
+- C: veoauto täismass >3500 kg, ≤8 sõitjakohta, võib olla kerghaagis. CE: C + haagis/poolhaagis >750 kg.
+- D: >8 sõitjakohta (buss, troll, ka liigendbuss), võib kerghaagis. **D1**: 9–16 sõitjakohta, pikkus ≤8 m, võib kerghaagis. DE: D + haagis >750 kg.
+- T: traktor, greider, teraviljakombain jms.
+
+### 1.1.9 Mõisted #3
+- Seaduse sõnastus: mitterööbassõiduki juht annab teed jalakäijale, jalgratturile, kergliikurijuhile, robotliikurile, mopeedi- ja pisimopeedijuhile, kes ületab sõiduteed, millele juht pöörab. Kursuse lühend: pöörde lõpetamisel anna teed jalakäijale ja kergele sõidukile.
+
+### 1.2.1 Sõidukijuhi seisund
+- Müüt, et politsei ei tuvasta narkojoovet, on vale: tunnused on teada, kahtlusel viiakse juht meditsiiniasutusse, arst tuvastab vereanalüüsiga.
+- Rooli ei tohi ka siis, kui terviseseisund ei võimalda: halvenenud nägemine, raske psüühikahäire, raske/sügav liikumispuue (jäseme kaotus või moone, liigesejäikus, halvatus).
+
+### 1.2.2 Dokumendid
+- Juhiluba antakse ka 16–17-aastastele, aga piiratud: juhtida tohib ainult kogenud juhi juuresolekul, kes istub eesistmel (tavaliselt vanem); juhiluba peab kaasas olema mõlemal.
+- Omaniku volitust enam ei nõuta: sõbra autoga piisab tehnilisest passist (registreerimistunnistusest) – nii võib sõita ainult Eestis.
+- Enne 2022. a lõppu väljastatud registreerimistunnistused rohelised, uuemad helesinised; mõned väljad erinevad, kuid on võrdväärsed – vahetama ei pea.
+
+### 1.2.7.3 Ühistransport
+- Peatusest väljuv ühissõiduk sõidab äärmisele parempoolsele rajale; teeandmiskohustus kehtib ainult parempoolsel rajal. Kui bussijuht reastub edasi vasakule, peab tema teistele teed andma. Viisakus: võid bussijuhti aidata.
+
+### 1.3.1 Suunatuli
+- Suunamärguanne alati ja igal juhul, ka siis kui tundub, et oled teel üksi (reeglid: olenemata teiste liiklejate olemasolust).
+
+### 1.3.3 Helisignaal
+- Helisignaal ehmatab jalakäijaid – kasuta mõistlikult.
+
+### 1.3.4 Kaugtulede vilgutamine
+- Politsei eest hoiatamiseks vilgutamine pole keelatud, kuid ei tasu: rikkuja võib olla joobes/juhtimisõiguseta. Kihutavast/kahtlasest juhist teata 112.
+
+### 1.3.5 Ohutuled
+- (Ohutuled tuleb suunamärguandeks välja lülitada) – ei kehti autodele, kus ohutuled suunamärguande ajaks automaatselt välja lülituvad.
+
+### 1.3.6 Ohukolmnurk
+- Ohukolmnurgaga koos võib soovi korral kasutada vilkuvat kollast tuld.
+- Ohukolmnurk on mootorsõiduki kohustuslik varustus; erand mopeedid ja kaherattalised mootorrattad (pole ruumi kolmnurgale, tulekustutile jm).
+- Kaugus: asulas ≥25 m, asulaväliselt ≥50 m sõidukist. Nähtav: asulas ≥50 m, asulaväliselt ≥100 m kauguselt (kaugused erinevad kaks korda).
+
+### 1.4.1.1 Sõitjate vedu – üldised reeglid
+- Turvavöö istmeandurid võivad anda valehäiret raske eseme (nt spordikott) korral; raskeid esemeid ära pane istmele.
+- Rase naine PEAB kasutama turvavööd; vööosa peab olema kõhu all puusaliigese lähedal, mitte üle kõhu.
+
+### 1.4.1.2.1 Laste vedu sõiduautos
+- Katse: täiskasvanu ei suuda 24 km/h kokkupõrkel hoida isegi 1-aastast last.
+- Turvatoolide rühmad: 0 – kuni 10 kg, kuni 1 a; 0+ – kuni 13 kg, kuni 1 a (0 ja 0+ = turvahällid); I – 9–18 kg, 1–4 a; II – 15–25 kg, 4–6 a; III – 22–36 kg, 6–11 a (istmekõrgendus).
+- Turvahäll: poollamav asend, enamasti seljaga sõidusuunas (kaitseb kaela, väikelapse pea raske, selgroog arenemata). Seljaga sõidusuunas võimalikult kaua; häll kuni välja kasvab, tavaliselt ~15 elukuuni.
+- Istmel Isofix, aga turvavööd pole – ebarealistlik olukord (Isofixiga istmel on alati turvavöö).
+- Lapselukk: ust ei saa seest avada, väljast saab. Asub ukse serval; tavaliselt võti avasse – vasakule sisse, paremale välja (vt kasutusjuhend). Juht saab blokeerida ka akende avamise nupuga juhiuksel.
+
+### 1.4.1.2.2 Takso
+- Soovitus: tänapäeval saab tellida lapsele sobiva turvavarustusega takso.
+
+### 1.4.2.1 Veose vedu – üldreeglid
+- Pagasiruumis võivad olla kinnituskohad (sõltub mudelist). Kokkuklapitavate tagaistmetega veos (mööbel) paiguta nii, et pidurdusel/kurvis ei liiguks; kasuta kinnitusi.
+- Käetoe taga luuk pikkade esemete (suusad) jaoks – kinnita kindlasti, et ei lendaks vastu esiklaasi.
+
+### 1.4.2.2 Sõiduki mass
+- Registrimass: Eestis registreerimisel määratav lubatud mass, et rasked sõidukid ei lõhuks teid. Nt eriveok täismassiga 60 t → Eestis registrimass 44 t (Eesti teed arvestatud kuni 44 t). Registrimassi ületada on keelatud; riigiti erinev.
+- B-kategooria auto täismass ≤3,5 t ei kahjusta teid → registreerimistunnistusel registrimass = täismass.
+
+### 1.5.1 Keskkonnakaitsenõuded
+- Parim koht auto pesuks on pesula (iseteenindus- või käsipesula).
+- Talvel erandit pole: mootor töötab seisval autol (õueala / <10 m elamust) max 2 min – piisab lume/jää puhastamiseks; kaasaegset autot ei pea tühikäigul soojendama, soojeneb sõites.
+- Sooja salongi jaoks Webasto (eelsoojendus, kaugjuhtimisega, mootor ei tööta) – ka lisavarustusena, kallis.
+- Mootoriõli/vedelike vahetus ainult selleks ettenähtud kohas.
