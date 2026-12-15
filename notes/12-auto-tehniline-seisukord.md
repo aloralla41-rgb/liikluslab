@@ -252,3 +252,25 @@ All 39/39 green (first try).
 | 12.2.9 | Mis eesmärgil kasutatakse autoistme peatuge? | **A** kaela kaitseks tagant otsasõidu korral | Tagant otsasõidul paiskuvad pead inertsist järsult taha; kaelalihased ei pea vastu. Õigesti reguleeritud peatugi hoiab pead; vale reguleering võib viia kaelalülide murruni. (Mitte „ainult mugavuseks“.) |
 
 Kõik 9 roheliseks (12.2.1 ja 12.2.2 parandatud). **Õppetund:** „Kas turvavöö on kinnitatud õigesti?“ pildiküsimustes otsi viga: paks riietus vöö all, keerdus vöö, vöö üle õlavarre (kinnitus liiga madal) – vastus on enamasti **Ei**.
+
+## 12.3 Juhiabisüsteemid
+- Kättesaadavus sõltub varustusest. **NB!** Süsteemid lülituvad sisse ja töötavad autoti erinevalt → vaata kasutusjuhendit.
+
+### 12.3.1 Püsikiirushoidja
+- Hoiab ise valitud kiirust (mugav pikalt ühtlase kiirusega, nt maanteel). Sisse rooli kõrval oleva nupu/hoovaga, käsi jääb roolile.
+- Kiirenda soovitud kiiruseni → aktiveeri → jalg gaasilt. Kiirust saab korrigeerida nupu/hoova või **gaasipedaaliga**.
+- **Pidurile vajutades lülitub automaatselt välja.** Pärast pidurdamist taastamiseks vajuta spetsiaalset nuppu.
+- **Adaptiivne püsikiirushoidja (ACC)**: tuvastab pikivahe eessõitjani, suurendab/vähendab kiirust ise (mugav muutuva kiirusega voos).
+
+### 12.3.2 Vihmaandur
+- Aktiveerub, kui klaasipuhasti hoob viia **esimesse asendisse** (kõige aeglasem režiim); vee sattumisel klaasile lülituvad puhastid ise sisse. Juht võib automaatikast loobuda ja kiirust käsitsi muuta.
+- Tolmune klaas + vihm → puhastid määrivad pori laiali (kõigil autodel) → pritsi klaasipesuvedelikku: **tõmba roolist paremal olev hoob enda poole**.
+
+### 12.3.3 Parkimisandur
+- Kaitserauas andurid, heliga teada kaugus takistuseni: mida sagedam piiks, seda lähemal. **Katkendlik signaal muutub püsivaks → peatu: alla 30 cm.** Sageli ka ekraanil vahemaa indikaator.
+- Ees ja taga andurid annavad **erineva tonaalsusega** heli.
+- Töötab peegelduva signaaliga → ei pruugi „näha“ **kõrgel** (tõkkepuu), **kitsast** (üksik post), **madalat** (äärekivi) või **kaldus** takistust.
+
+### 12.3.4 Tahavaatekaamera
+- Auto taga pimeala (pagasiruumist allpool). Kaamera aktiveerub **tagurpidikäigu sisselülitamisel** automaatselt, pilt ekraanile.
+- Abijooned näitavad rooli keerates trajektoori. **Punane joon = takistuseni alla 0,5 m.**
