@@ -120,3 +120,44 @@ Teekond ristub teiste liiklejatega: ristmik, ülekäigurada, jalgrattatee, raudt
 | 15 | Fooriga ristmik kinni sõidetud, punasel roheline | B – jään seisma lõikuva sõidutee ääre ees | Lõikumisalale sõites jääd tõenäoliselt sinna, kui teistele süttib roheline. Oota; kui ees vabaneb ja tuli on endiselt roheline, sõida; muidu järgmine tsükkel. Suurendab läbilaskevõimet. Helisignaal pole lahendus. |
 | 16 | Ummikus mida jätta vabaks? | C – nii sõiduteede lõikumisala kui ülekäigurada | Muidu blokeerid lõikuval teel sõitjad ja jalakäijad. |
 | 17 | Ei tea, kellel on eesõigus, teine sõiduk läheneb | A – annan teed | Eelda, et eesõigus on teisel (ohutus + seadus). Sõidueksamil, kui ei oska öelda kellel eesõigus – eksam läbi. |
+
+### 5.2.2 Reguleerimata ristmik
+- Reguleerimata = pole foori ega reguleerijat; ka **vilkuv kollane** foor.
+- Sõidujärjekord: **eesõigusmärgid** või **teekatte tüüp**; märkideta ja sama kattega -> **parema käe reegel**.
+- Kattega tee = kõvakate (asfalt, **munakivisillutis**). Kruusatee; pinnastee (katteta).
+- **Kattega tee vs kruusa-/pinnastee -> kattega tee on peatee. Kruusatee vs pinnastee -> kruusatee peatee.** Kaks kattega teed (ka asfalt + munakivi) -> samaliigilised, parema käe reegel.
+- Sõidueesõigusega tee läbib ristmikku -> **eriliigiliste teede ristmik**; muidu **samaliigiliste teede ristmik**.
+
+#### 5.2.2.1 Samaliigiliste teede ristmik
+- Eesõigusmärke pole, sama kate; tihti teekattel **valged ristid** = parema käe reegel. Anna teed paremalt tulijale.
+- Vasakpööre: anna teed paremalt tulijale **ja** vastutulijale.
+- Vahel igal harul „Peatu ja anna teed“ (+ hoiatusmärgid ristmiku ees).
+- Tagasipööre: annad teed paremalt tulevale tagasipöörajale; kui ta on ristmikul pöörde keskel, oled sina tema suhtes paremal -> tema annab sulle teed.
+- Kõik 4 suunda korraga: tupikolukord, reeglid ei lahenda; ära ole „julge“ – sõida, kui olukord ettearvatav (esimene lahkunud).
+- **Tramm**: võrdsetes tingimustes trammil alati eesõigus, **parema käe reegel trammile ei kehti**. Tramm annab teed ainult siis, kui tema ees on „Anna teed“ ja sinu ees pole.
+
+##### 5.2.2.1 Küsimused (22)
+| # | Küsimus (lühidalt) | Õige vastus | Selgitus |
+|---|---|---|---|
+| 1 | Samaliigiliste ristmik, punane otse, jalgrattur läheneb paremalt | A – annan jalgratturile teed | Parema käe reegel; jalgrattur on sõidukijuht. |
+| 2 | Igal harul „Peatu ja anna teed“ (STOP), ees hoiatusmärk „Samaliigiliste teede ristmik“; sinine paremalt | B – sinisel | STOP igal harul teeb juhid tähelepanelikumaks; kehtib parema käe reegel. |
+| 3 | Igal harul STOP, jalgrattur paremalt | B – jalgratturil | Parema käe reegel; jalgrattur on sõidukijuht. |
+| 4 | STOP igal harul; punane asfaldil pöörab vasakule pinnasteele; sinine paremalt kruusateelt, kollane pinnasteelt (vasakult) | A – parema käe reegel, annan teed sinisele | STOP igas suunas -> samaliigiliste ristmik, **teekate ei loe**. Sinine paremal -> anna teed; kollane vasakul -> sinul eesõigus. |
+| 5 | Samaliigiliste ristmik, punane pöörab vasakule; vastu tuleb sinine, paremalt jalgrattur | A – annan teed vastutulijale ja jalgratturile | Vasakpöördel vastutulijale; parema käe reegel -> jalgratturile (sõidukijuht). |
+| 6 | Punasel kohustuslik sõidusuund vasakule; vastas „Sissesõidu keeld“ (ühesuunaline tee), sealt tuleb mopeed; vasakult sinine | A – mopeedile | Eesõigusmärke pole -> parema käe reegel. Vasakpöördel anna teed vastutulijale – ka kui ta tuleb ühesuunaliselt teelt. Sinine vasakul -> sulle teed ei pea andma. |
+| 7 | Asfalttee ja kivisillutisega tee ristmik, jalgrattur paremalt kivisillutiselt | B – parema käe reegel, annan jalgratturile teed | Asfalt ja kivisillutis = sama tüüp (kõvakate) -> samaliigilised. Kruus/pinnas teeks eriliigiliseks. |
+| 8 | Lai valgustatud märgistusega tee ja kitsam kõrvaltee (mõlemad kõvakate, märke pole); sinine paremalt | A – annan sinisele teed | Laius, valgustus, teekattemärgistus eesõigust ei määra. Märke pole + kõvakate mõlemal -> parema käe reegel. |
+| 9 | Samaliigiliste ristmik: punane pöörab vasakule; sinine vasakult, kollane paremalt | B – ainult kollasele | Parema käe reegel. |
+| 10 | Punane pöörab vasakule; mopeed vastu, jalgrattur paremalt | C – mõlemale | Vasakpöördel vastutulijale; parema käe reegel jalgratturile. |
+| 11 | Punane pöörab vasakule; sinine vasakult, mopeed paremalt | B – ainult mopeedile | Parema käe reegel. |
+| 12 | Kõverate harudega 3-haruline ristmik (märke pole); punane pöörab vasakule, sinine vasakpoolselt harult, kollane paremalt/vastu | A – ainult kollasele | Eesõigusmärke pole, kõvakate -> samaliigiliste ristmik, parema käe reegel. |
+| 13 | Punane otse; vastutulev sinine pöörab vasakule; veoauto vasakult | A – mitte kellelegi | Otse sõitjal eesõigus vasakpöörajast vastutulija ees; veok vasakul. |
+| 14 | Punane eraldusribaga teel pöörab vasakule (märke pole); vastu veoauto, paremalt kollane | C – annan teed mõlemale | Samaliigiliste ristmik (pole „Anna teed“/„Peatee“). Vasakpöördel vastutulijale; parema käe reegli järgi kollasele. |
+| 15 | Lõikuv tee eraldusribaga, osutusmärgid „Ühesuunaline tee“; punane pöörab vasakule; sinine vasakult, kollane vastu | C – sinisele teed ei anna, sõidan eraldusriba katkestusse ja annan teed vastutulijale | Samaliigiliste ristmik; parema käe reegel (sinine vasakul), vasakpöördel anna teed vastutulijale. Eraldusriba nii lai, et katkestuses seistes ei takista liiklust. |
+| 16 | Samaliigiliste ristmik; punane pöörab vasakule; tramm vasakult, kollane paremalt | A – mõlemale | Parema käe reegel trammile ei kehti; tramm annab teed ainult „Anna teed“ märgi korral, muidu trammil eesõigus. Kollane paremal. |
+| 17 | Punane otse; vastutulev kollane pöörab vasakule; tramm vasakult | C – ainult trammile | Trammil eesõigus (parema käe reegel trammile ei kehti); kollane vasakpöörajana annab sulle teed. |
+| 18 | Punane teeb tagasipöörde; sinine vasakult | A – ristmikule sõites eesõigus sinul, tagasipööret lõpetades annad sinisele teed | Algul oled sinise suhtes paremal. Pöörde lõpus on sinine sinust paremal -> jää seisma, anna teed. |
+| 19 ❗ | Punane asfaltteel, märk „ALA“ (mõjualamärk „Samaliigiliste teede ristmikud“ + 30); paremalt lai kruusatee, sealt jalgrattur | B – jalgratturil (esialgu vastasin A) | **Mõjualamärk „Samaliigiliste teede ristmikud“** muudab kõik ala ristmikud samaliigilisteks -> parema käe reegel; teekate (asfalt vs kruus) ei loe enam. |
+| 20 | Punane möödus reguleeritud ülekäigurajast (roheline), ees ristmik ilma foori/märkideta; kollane paremalt | C – ei | Foor kehtis ainult ülekäigurajal. Ristmikul parema käe reegel -> anna kollasele teed. |
+| 21 | Neli autot korraga igast suunast samaliigiliste ristmikul – kuidas ohutum? | B – ootan, kuni esimene auto lahkub | Juriidiliselt tupikolukord (punane annab teed sinisele, sinine kollasele, kollane rohelisele...). Ära ole „julge“; sõida, kui olukord ettearvatav. |
+| 22 | Foto: punane teeb vasakpöörde mööda eraldi haru; vastutulija (must) pöörab paremale ohutussaarega eraldatud harule, harud ühinevad | A – jah | Vasakpöördel anna teed vastutulijale, kes sõidab otse/pöörab paremale. Liikumisteed ristuvad ristmikult väljudes -> parema käe reegel, must paremal. Kui mustal oleks „Anna teed“, eesõigus muutuks. |
