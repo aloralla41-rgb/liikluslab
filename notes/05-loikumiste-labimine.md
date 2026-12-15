@@ -234,3 +234,35 @@ Teekond ristub teiste liiklejatega: ristmik, ülekäigurada, jalgrattatee, raudt
 | 5 ❗ | Punane ringi vasakpoolsel rajal; enne 1. väljasõitu märk „Sõidurajad ja -suunad“; a (jätka mööda ringi), b (välja vasakult rajalt) | A – ainult a (esialgu vastasin C) | Lähtu märgist: siin vasak rada ainult mööda ringi edasi; 1. väljasõidul lahkuda ainult parempoolselt rajalt. Vaata märgil täpselt vasakut noolt! |
 | 6 | Sama, kuid märgil vasakpoolse raja nool hargneb (edasi + paremale), väljasõit kaherajaline | C – mõlemad | Märk lubab vasakult rajalt nii jätkata ringil kui lahkuda 1. väljasõitu. |
 | 7 | Punane ringi parempoolsel rajal; märk: parem rada läheb 1. väljasõidul välja; a (jätka ringil), b (välja) | B – ainult b | Parempoolne rada suundub märgi järgi ringilt ära 1. väljasõidul. |
+
+### 5.2.3 Reguleeritav ristmik
+- Reguleerib foor või reguleerija.
+- Keelav tuli (kollane/punane): seisma **stoppjoone** või märgi „Stoppjoon“ ees (märki kasutatakse, kui joon kulunud/lume all). Kui kumbagi pole – vali ise koht: mitte lõikumisalal, mitte ülekäigurajal, ja nii, et **foor jääb nähtavaks**.
+- Roheline: enne veendu, et ristmik on vabanenud (lõikumisalale alles siis, kui vaba).
+- **Vasak-/tagasipööre ümartuledega fooriga:** anna teed vastutulijatele; sõida ristmikule ja vajadusel jää seisma **ristmiku tingliku keskpunkti** ees. Kui pööre õnnestub alles kollase/punasega – lahku ristmikult keelava tulega; teised ei tohi lõikumisalale sõita enne, kui oled selle vabastanud.
+- **Parempööre ohutussaarega + „Anna teed“** (foori asemel): parempööret foor ei reguleeri – pööra fooritulest sõltumata, andes teed teistele (võivad tulla eri suundadest).
+- Pöörates satud lõikuva tee punase foori ette: **kui foori ees on stoppjoon -> see on sulle (jää seisma); stoppjooneta -> foor lõikuva tee juhtidele, jätka**.
+
+#### 5.2.3 Küsimused (18)
+| # | Küsimus (lühidalt) | Õige vastus | Selgitus |
+|---|---|---|---|
+| 1 | Töötav foor (roheline) + „Anna teed“ märk; punane pöörab vasakule; vastu sinine, jalakäija ületab teed, kuhu pöörad | C – mõlemale | **Töötava foori puhul „Anna teed“ ei kehti** – juhindu foorist. Roheline lubab sõita, eesõigus ainult otse sõites. Pöördel anna teed jalakäijale/kergsõidukile; vasak-/tagasipöördel ka vastutulijale ja möödasõitjale. |
+| 2 | Roheline, punane tahab vasakule, vastu sinine | A – sõidan ristmikule, annan teed, lõpetan pöörde | Rohelisega sõida ristmikule ja vajadusel oota seal (mitte stoppjoone ees) – samas suunas sõitjad saavad mööduda. |
+| 3 | Ootad ristmikul vasakpööret, vastuvool tihe, süttis kollane | C – kui tekib võimalus, lõpeta pööre ja lahku ristmikult foorist sõltumata | Pead ristmikult lahkuma, muidu takistad liiklust; teised ei tohi lõikumisalale enne, kui oled selle vabastanud. Vahel tuleb lõpetada isegi punasega – see pole rikkumine (sõitsid sisse lubava tulega). |
+| 4 | Punasel süttis roheline, sinine lõpetab veel ristmikul pööret | B – annan ristmikult lahkuvale sinisele teed | Roheline, kuid teine pole ristmikult lahkunud -> anna teed. |
+| 5 ❗ | Fooriga ristmik; punane (roheline) pöörab vasakule; vastu roheline auto õuealalt (samuti foor) | A – jah, annan teed (esialgu vastasin B) | Õuealalt sõitja annab teed, **kui liikluskorraldus ei näe ette teisiti**. Siin reguleerib foor -> vasakpöördel anna teed vastutulijale. |
+| 6 | Punase ees „Peatee“ märk ja foor punane | A – jään stoppjoone ees seisma | Töötava foori korral eesõigusmärgid ei kehti. |
+| 7 | Millal on rohelisega keelatud sõita lõikumisalale? | C – kui ummiku tõttu jääksid lõikumisalale seisma | Vasakpöördel (B) peadki sõitma ristmikule ja ootama lõikumisalal – stoppjoone ees seistes blokeerid taga tulijad. |
+| 8 | Roheline foor (+ „Anna teed“ märk), punane otse; vastu sinine pöörab vasakule | A – ületan, ei anna teed | Töötava foori korral eesõigusmärgid ei kehti; otse sõitjal eesõigus vasakpöörde tegija ees. |
+| 9 | Parempööre, ohutussaar + „Anna teed“, foor vasakul | A | ✅ Märgid/signaalid kehtivad, kui on paremal; vasakul olev foor ei kehti parempööraja kohta → järgi „Anna teed“. |
+| 10 | Roheline nool vasakule – kas tagasipööre lubatud? | A – jah | ✅ Kui foor lubab vasakule, on lubatud ka tagasipööre. |
+| 11 ❗ | Põhifoor roheline, lisasektsiooni (vasak-)nool ei põle – kas vasakpööre? | B – ei | Esimene vastus A oli vale. Lisasektsioon reguleerib vasak- ja tagasipööret, põhifoor paremale. Kui lisasektsiooni nool ei põle, on noole suunas liikumine keelatud → vasakule/tagasi alles noole süttides. |
+| 12 | Põhifoor roheline, lisasektsioon (parem-nool) paremal kustunud – kas vasakpööre? | A – jah | ✅ Lisasektsioon reguleerib parempööret; otse, vasakule ja tagasi reguleerib põhifoor → roheline lubab. Reegel: vaata, mis suunda lisasektsioon reguleerib; selle suund on keelatud, kui nool ei põle. |
+| 13 | Põhifoor punane + lisasektsiooni roheline nool paremale – parempööre? | B – jah, andes teed teistele | ✅ Keelav põhituli + roheline lisanool → võib noole suunas, kuid anna teed teistele (siin ristuval teel sõitjatele). |
+| 14 ❗ | Põhifoor ROHELINE + lisasektsiooni roheline nool vasakule; vastu auto ja tramm | A – pööran vasakule teed andmata | Esimene vastus C oli vale (lugesin põhitule valesti). Kui nii lisanool kui põhituli on rohelised, võib noole suunas sõita vastutulijatele teed andmata – neil põleb punane. |
+| 15 | Tahan vasakule, põhifoor punane, lisasektsiooni nool paremale põleb; taga tahavad paremale | B – ootan põhifoori rohelist | ✅ Punase põhitulega stoppjoont ületada ei tohi. Ei pea ka teistele mugavuse pärast paremale pöörama (C). |
+| 16 | Põhifoor punane, lisasektsiooni roheline nool OTSE; paremalt jalgrattur | B – annan rattale teed, siis otse | ✅ Keelav põhituli (kollane/punane) + roheline lisanool → noole suunas lubatud, aga anna teed KÕIGILE liiklejatele, ükskõik mis suunast. Sõita tohib ainult noole suunas. |
+| 17 | Põhifoor roheline, VASAKUL lisasektsiooni nool ei põle; tahan vasakule | A – ootan lisanoole rohelist | ✅ Lisasektsioon reguleerib vasak- ja tagasipööret, põhifoor otse ja paremale. Kustunud lisanool → selle suunas keelatud. |
+| 18 ❗ | Elektriauto ühissõidukirajal, tahan paremale; tavafoor punane, ühissõidukifoor lubav; buss taga signaalitab | C – pööran paremale (ühissõidukifoori järgi) | Esimene vastus B oli vale. Ühissõidukirajal olev juht juhindub ühissõidukifoorist (reegel kehtib alates 9.07.2024 kõigile sellel rajal olijatele, enne ainult ühissõidukitele). Lubava tulega sõida, muidu takistad bussi. |
+
+**Lisasektsiooni kokkuvõte:** lisasektsioon reguleerib ainult oma noole suunda; kui nool ei põle → see suund keelatud (põhifoor reguleerib ülejäänud suundi). Roheline lisanool + keelav põhituli → sõida noole suunas, andes teed KÕIGILE. Roheline lisanool + roheline põhituli → vastutulijatele teed ei pea andma.
