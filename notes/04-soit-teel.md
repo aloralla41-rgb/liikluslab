@@ -252,3 +252,36 @@ Kõik 13 õiged esimese korraga.
 | 21 | Millal tohib kasutada töötulesid? | B – ainult tööülesannet täites | (Mitte tööle sõites.) Töötuled nt auto katusel. |
 
 Kõik 21 õiged esimese korraga.
+
+## 4.5 Tunnusmärgid
+Tunnusmärk annab teistele infot sõiduki kohta.
+
+### 4.5.1 Juht ja sõitjad
+- **Algaja juht** (vahtraleht): staaž < 2 a; max **90 km/h**; ka 16–17-aastane piiratud juhtimisõigusega.
+- **Õppesõit**: roolis autokooli õpilane; teine juht = sõiduõpetaja või juhendaja. Võib käituda ettearvamatult; tüüpiline õnnetus – tagant otsasõit (õpilane pidurdab järsult).
+- **Lasterühm**: ainult bussidel (mitte sõiduautodel). Seisab ohutuledega -> lapsed võivad olla kõrval: vähenda kiirust, ole tähelepanelik.
+
+### 4.5.2 Sõiduk ja veos
+- **Aeglane sõiduk** (kolmnurk): ei saa sõita üle **40 km/h**.
+- **Autorong** (kabiini katusel, kui pole ülemisi ääretulesid): vastu tuleb haagisega veok.
+- **Kiiruspiirang** (ring numbriga, sõiduki tagaosal): suurim kiirus selle sõidukiga.
+- **Suur sõiduk / suur veok / suur autorong**: taga (1 pikk või 2/4 lühikest). Arvesta möödasõidul; pöörates võib kalduda kõrvalrajale – kõrval sõita ohtlik.
+- **Ohtlik veos**: sees veose kood.
+- **Lai veos**: veos laiem kui sõiduk või sõiduk laiem kui **2,55 m**. Ees **valged**, taga **punased** kaldvöödid. Kasutatakse ka sõiduautodel. Arvesta möödasõidul ja kitsal teel vastutulija puhul.
+- **Väljaulatuv veos**: ulatub gabariidist välja **> 1 m**. Ees valged, taga punased kaldvöödid. Arvesta selle järel sõites/seistes või samale rajale sõites.
+- **Riiklik tunnusmärk** (nt EST): vana mudeli numbrimärgiga välismaale sõites; taga; loetav päevavalguses ≥ 40 m.
+
+### 4.5 Küsimused (9)
+| # | Küsimus | Õige vastus | Selgitus |
+|---|---|---|---|
+| 1 | Punane kolmnurk punaste servadega (tunnusmärk) | B – aeglane sõiduk | Ei suuda üle 40 km/h. (Liiklusõnnetuse koht – teine märk; telklaager – märk „Kämping“.) |
+| 2 | Veoki kabiini katusel 1 suur või 3 väikest kollast tuld | B – autorong | Ohtlik veos = oranž tahvel numbritega (ohukood + veose kood). Lasterühm – kollane ruut lastega. |
+| 3 | B-kat auto + kerghaagis – peab olema autorongi tunnusmärk? | B – Ei | Autorongi märki (1 suur / 3 väikest kollast tuld) sõiduautodel ei kasutata. |
+| 4 | Punavalgete kaldvöötidega vertikaalsed tahvlid – millal kasutatakse? | C – mõlemal juhul (veos laiem kui sõiduk; sõiduk laiem kui 2,55 m) | Laia sõiduki / laia veose tunnusmärk. |
+| 5 | Veoki tagaosal kollased tahvlid **punase äärisega** | B – autorong | Kollane + punane ääris = **haagise** (autorongi) tunnusmärk. Arvesta möödasõidul. |
+| 6 | Veoki tagaosal **punakollaste kaldtriipudega** tahvlid | A – veoauto | Kaldtriibud = suure (mootor)veoauto tunnusmärk; ääris = haagis. |
+| 7 | Kollane ruut jooksvate lastega | B – lasterühma vedava bussi tähistamiseks | Ainult bussidel. Koolide/lasteaedade juures – hoiatusmärk „Lapsed“. |
+| 8 | Ruudukujuline punavalgete kaldtriipudega tahvel | B – väljaulatuv veos | Lai veos = kitsad vertikaalsed tahvlid. Pikk/raske veos – kollased (punase äärisega haagisel, kaldtriibud mootorsõidukil). |
+| 9 | „Väljaulatuv veos“ taga – punased triibud helkivad? | A – Jah | Ees valged, taga punased (nagu esi- ja stopptuled). |
+
+Kõik 9 õiged esimese korraga.
