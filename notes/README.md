@@ -14,3 +14,4 @@ Own summaries of the theory course + correct answers to the in-section practice 
 | [08-eri-liikluskord.md](08-eri-liikluskord.md) | 8. Eri liikluskord | done (Kontrolltöö skipped) |
 | [09-erilised-olukorrad.md](09-erilised-olukorrad.md) | 9. Erilised olukorrad ja teised liiklejad | done (Kontrolltöö skipped) |
 | [10-liiklusohutus.md](10-liiklusohutus.md) | 10. Liiklusohutus | done (Kontrolltöö skipped) |
+| [11-inimene-soidukijuhina.md](11-inimene-soidukijuhina.md) | 11. Inimene sõidukijuhina | in progress |
