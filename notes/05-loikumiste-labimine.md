@@ -345,3 +345,30 @@ Teekond ristub teiste liiklejatega: ristmik, ülekäigurada, jalgrattatee, raudt
 | 8 | Jalgrattatee lõikumine, märke pole, otse | B – ei | ✅ Eesõigus autojuhil. |
 | 9 | Jalgratta- ja jalgtee lõikumine (sebra + ruudud), rattur sõidab üle | A – jah, mul on eesõigus | ✅ Rattur jalgrattateel → autol eesõigus. Teeandmiskohustus tekib alles, kui ta tuleb maha (jalakäija) ja ületab ülekäigurajal. |
 | 10 | Lõikumise ees sinu suunas „Peatu ja anna teed“ (STOP) | A – jah | ✅ STOP-märk → jää märgi ees seisma ja anna ratturile teed. |
+
+## 5.5 Raudteeülesõit
+- Rongil eesõigus igal pool (pidurdusteekond 100 m … 1 km).
+- **Ülesõidukoha piirid:** tõkkepuud; tõkkepuude puudumisel märgid „Üherööpmeline raudtee“ / „Mitmerööpmeline raudtee“. Ülesõidukohal keelatud nt **tagasipööre ja peatumine**.
+- Lähenedes: eriti tähelepanelik, pööra pead paremale-vasakule; kiirus, mis võimaldab sujuvalt seisma jääda. Kui rongi pole → ületa viivitamata.
+- Tihe liiklus, võiksid ülesõidul seisma jääda → sõit ülesõidule **keelatud**; jätka, kui taga on piisavalt ruumi.
+- **Kus seisma jääda:** 1) „Peatu ja anna teed“ märgi ees; 2) märgita → **tõkkepuu ees** (kaugus pole oluline, peaasi et tõkkepuu ei langeks autole); 3) tõkkepuuta → **vähemalt 5 m enne esimest rööbast**.
+- **Automaatika:** andur tuvastab rongi → raudteefoor vilgub (punane) → kõik seisma → tõkkepuu sulgub → rong → tõkkepuu avaneb, aga punane vilgub edasi. **Sõita tohib alles, kui punased tuled kustuvad**; punane keelab sõltumata tõkkepuu asendist. Rongi tagant võib tulla teine rong. Automaatikat ei saa alati usaldada → vaata ise.
+- **Hädapeatus ülesõidul:** 1) kõik sõitjad autost välja; 2) lükka/vii auto ülesõidult ära; 3) ei õnnestu → helista 112; 4) rong läheneb → mine **rongile vastu** ja anna **käe ringliigutustega** peatumismärguanne (pimedas valgusallikas/helkur, ohutusvest).
+- Raudteed on keelatud ületada väljaspool ülesõidukohta (nt ATV-ga suvalises kohas).
+
+#### 5.5 Küsimused (13) — kõik esimesel korral õiged
+| # | Küsimus (lühidalt) | Õige | Selgitus |
+|---|---|---|---|
+| 1 | Tõkkepuuta ülesõidukoha piir? | C – märk „Ühe-/Mitmerööpmeline raudtee“ | ✅ Piiri määrab tõkkepuu; selle puudumisel need märgid. |
+| 2 | Tõkkepuuga ülesõit, taga ummik – kus seisma jääda? | B – enne tõkkepuud | ✅ Rööbaste ees seistes võib tõkkepuu langeda autole/taha ja takistada lahkumist. |
+| 3 | Tõkkepuu avanes, taga signaalitatakse – kas võin minna? | B – ei | ✅ Punased tuled vilguvad → keelatud sõltumata tõkkepuust; oota, kuni kustuvad. |
+| 4 | Punane hakkab vilkuma, tõkkepuu veel avatud | A – jään tõkkepuu ees seisma | ✅ Foori märguanded kehtivad sõltumata tõkkepuu asendist. |
+| 5 | Reguleerija seljaga teie poole ülesõidu ees | A – pean seisma jääma | ✅ Selg/rind poole = keelav (nagu punane). |
+| 6 | Tõkkepuuta ülesõit – kus anda rongile teed? | A – vähemalt 5 m lähimast rööpast | ✅ 5 m ≈ auto pikkus; ka peatumiskeeld 5 m enne ülekäigurada ja ristmiku lõikumisala. |
+| 7 | Punased vilguvad, tõkkepuu lahti – kus seisma? | C – tõkkepuu ees | ✅ Tõkkepuu ees (avatud või suletud); kaugust pole määratud. |
+| 8 | Avatud tõkkepuuga ülesõit | A – mõõdukas kiirus, veendun, et rongi pole | ✅ Automaatika võib olla rikkis; kiirus peab võimaldama seisma jääda. |
+| 9 | Raudtee ületamine väljaspool ülesõidukohta? | B – ei | ✅ Ainult raudteeülesõidukohtades. |
+| 10 | Kohe pärast ülesõitu ummik | B – sõidan alles siis, kui taha tekib vaba koht | ✅ Rööbastel seistes pole kuhugi minna. |
+| 11 | Raudteed ei tohi ületada viivitades | A – õige | ✅ Rongi peatumisteekond sadu meetreid; kõrgendatud ohuga koht. |
+| 12 | Ülesõidu ees „Peatu ja anna teed“, stoppjoont pole | A – märgi ees | ✅ Raudtee: märgi ees. Võrdluseks ristmikul: lõikuva sõidutee ääre ees. |
+| 13 | Hädapeatus ülesõidul – esmajärjekorras? | B – sõitjad lahkuvad autost | ✅ Kohe, rongi ootamata. |
