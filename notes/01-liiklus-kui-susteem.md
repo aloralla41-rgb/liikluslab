@@ -166,3 +166,50 @@
 | 46 | Sinise vilkuriga operatiivsõiduk — millal anda teed? | Igal juhul (ka ilma sireenita) | sireen on vaid tähelepanuks |
 | 47 | Kollase vilkuriga teepesumasin — anda teed? | Jah | võib eirata osa reegleid (nt vastassuunavöönd) |
 | 48 | Millistel sõidukitel kollased vilkurid? | Teehooldussõidukid (traktor, lumesahk, teepesur, teeehitus); ka eriveo sõiduk ja saateautod | mitte kuller/takso |
+
+## 1.3 Sõidukijuhi märguanded
+
+- Märguanne õigel ajal (reageerimiseks kulub ~1 s). Märguanne **ei anna eesõigust**.
+- **Suunamärguanne**: enne manöövrit, peatumist/parkimist, liikumise alustamist; **vähemalt 3 s enne**. Lõpeta kohe pärast manöövrit; käega antud märguande võib lõpetada vahetult enne manöövrit. Suunatuled kollased, 3 per külg.
+- **Käemärguanded**: vasak = vasak käsi välja VÕI parem käsi üles küünarnukist kõverdatud. Parem = parem käsi välja VÕI vasak käsi üles kõverdatud (autojuht, mootorrattur kasutavad seda). **Pidurdamine** = käsi küljele, kõigutada üles-alla.
+- Pidurituled: mootorrattal 1, autol 3, veokil kuni 4.
+- **Helisignaal**: asulas **ainult ohu ennetamiseks**; väljaspool asulat ka tähelepanu äratamiseks. Muuta (sireenitaoliseks) ei tohi.
+- **Kaugtulede vilgutamine** (tavaliselt ≤ 2 korda) ainult tähelepanu äratamiseks: ohu hoiatus, vastutulija pimestab, loobun eesõigusest (lasen läbi), hoiatan eessõitjat möödasõidust.
+- **Ohutuled — seisval sõidukil**: liiklusõnnetus; hädapeatamine; kui **kas või üks ääretuli ei põle** ja sõiduk seisab **pimedas/halva nähtavusega asulavälise tee sõiduteel või peenral** (ka valgustatud teel).
+- **Ohutuled — liikuval**: **pukseeritav** sõiduk (pukseerija mitte); pimedas/halva nähtavusega **ei põle lähituli või tagumine ääretuli** (igal teel, ka asulas). Ohutuledega → suunamärguanded käega (pimedas hoia helkurit/vesti).
+- Ohutuled ei luba reegleid rikkuda (keelatud kohas parkimine on ikka rikkumine).
+- **Ohukolmnurk**: hoiatab ohust (maha kukkunud veos, õnnetus/hädapeatus sõiduteel halva/piiratud nähtavusega). Kaugus: **asulas ≥ 25 m (nähtav ≥ 50 m)**; **väljaspool ≥ 50 m (nähtav ≥ 100 m)**; **tee max > 90 km/h → ≥ 100 m**. Ristmikul → suurema ohu suunas. Kui ohutuled ei tööta → ohukolmnurk sõiduki taha (ka sõidu ajal).
+- **Mitteametlikud märguanded**: viipamine (silmside); 2× kaugtuled = "lasen läbi" (anna teisele aega); osutada sõrmega lahtisele paagiluugile/tühjale rehvile (asulaväliselt + lühike signaal). Möödasõitjale: hoia raja paremale; **vasak suunatuli = möödasõit ohtlik**, **parem suunatuli = vastassuund vaba**. Tänamine: lehvita või **ohutuled 2–3 vilget** (kui tänatav on taga). Rohelises fooris ees seisev ei liigu → vilguta kaugtulesid (asulaväliselt lühike signaal; pikk signaal = agressioon). Ära solva — kõik eksivad.
+
+### Küsimused 1.3 (õiged vastused + selgitus)
+| # | Küsimus | Õige vastus | Selgitus |
+|---|---|---|---|
+| 1 | Mis on manööver? | Pööre ristmikul mööda peateed, mis muudab suunda | iga pööre/rajavahetus/ümberpõige; sirge tagurdamine ja kurviga kaasa sõit ei ole manööver |
+| 2 | Millal anda suunamärguanne? | Enne manöövrit JA enne peatumist | |
+| 3 | Pööre paremale mööda ohutussaarega eraldatud sõiduteed — märguanne? | Jah | see on pööre |
+| 4 | Parkimiskohalt välja sõit — märguanne? | Jah | liikumise alustamine |
+| 5 | Pööre mööda peateed vasakule — märguanne? | Jah | muidu vastutulija arvab, et sõidad otse |
+| 6 | Ristmikult otse (peatee pöörab) — märguanne? | Ei | otsesõit pole manööver, peatee suunast ei sõltu |
+| 7 | Sõidu alustamine sõidutee äärest | Anna suunamärguanne ja vajadusel teed teistele | märguanne ei anna eesõigust; anna ka siis, kui kedagi pole (harjumus) |
+| 8 | Mitu s enne manöövrit märguanne? | Vähemalt 3 s | tihedas liikluses (nt tanklasse pööre) veel varem |
+| 9 | Kas märguanne jätkub manöövri ajal? | Jah, kui suunatuledega | käemärguande võib lõpetada enne manöövrit |
+| 10 | Millal suunatuled välja? | Kohe pärast manöövri lõppu | muidu eksitab (arvatakse järgmist manöövrit) |
+| 11 | Autojuht: vasak käsi üles küünarnukist kõverdatud | Parempöörde märguanne | parem käsi ei ulatu parema aknani |
+| 12 | Mootorrattur: parem käsi sirgelt paremale | Parempööre | |
+| 13 | Mootorrattur: vasak käsi üles kõverdatud | Parempööre | parem käsi gaasil, mugavam vasakuga |
+| 14 | Mootorrattur: vasak käsi sirgelt vasakule | Vasakpööre | |
+| 15 | Mootorrattur: parem käsi üles kõverdatud | Vasakpööre | teine viis vasakpöördeks |
+| 16 | Autojuht: käsi väljas, liigub üles-alla | Pidurdamismärguanne | sarnane reguleerija aeglustusmärguandele |
+| 17 | Sõit sisselülitatud ohutuledega | Suunamärguanne käega | mõnel autol lülituvad ohutuled suunatule ajaks välja → siis võib suunatulega |
+| 18 | Asulas, roheline tuli, eesolev ei liigu | Vilguta kaugtulesid | asulas signaal vaid ohu korral; ümberpõige ohtlik |
+| 19 | Valgel ajal käänulisel teel vastutulija vilgutab tulesid | Kurvi taga võib olla oht | vilgutamisega hoiatatakse ohust või pimestavatest kaugtuledest |
+| 20 | Ummikus aitad õuealalt väljujat | Vilguta kollasele autole tulesid, lase ta ette, jätka | tavaks lasta ette üks auto; autost väljuma ei pea |
+| 21 | Asulateel helisignaal millal? | Ainult ohu korral | |
+| 22 | Asulavälisel teel helisignaal? | Nii ohu korral kui tähelepanu äratamiseks | |
+| 23 | Tagant vilgutatakse kaugtulesid — pead raja vabastama? | Ei | märguanne ei anna eesõigust; võid viisakusest |
+| 24 | Millal ohutuled sisse? | Hädapeatamisel kohas, kus peatuda/parkida ei tohi | parkimiskeelu all ohutuled ei aita; laadimisel pole nõutud |
+| 25 | Ees sõidab ohutuledega auto — mida võib tähendada? | Nii pukseerimist kui tehnilist riket | |
+| 26 | Pimedas maanteel hädapeatus, ohutuled ei tööta | Pane teele ohukolmnurk | helkiv, pimedas kaugelt näha |
+| 27 | Asulas järsu kurvi taga hädapeatus — ohukolmnurk? | Vähemalt 25 m (nähtav ≥ 50 m) | väljaspool asulat ≥ 50 m, nähtav ≥ 100 m |
+| 28 | Asulaväliselt järsul langusel hädapeatus | Vähemalt 50 m | |
+| 29 | Asulaväliselt 50 m kaugusel, aga nähtav vaid 60 m — õige? | Ei, peab olema nähtav ≥ 100 m | kurvi taga → pane kolmnurk kurvi ette |
