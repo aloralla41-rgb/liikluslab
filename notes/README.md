@@ -8,3 +8,4 @@ Own summaries of the theory course + correct answers to the in-section practice 
 | [02-foorid-ja-reguleerija.md](02-foorid-ja-reguleerija.md) | 2. Foorid ja reguleerija | 2.1–2.3 done (Kontrolltöö skipped per user) |
 | [03-liiklusmargid-ja-teemargised.md](03-liiklusmargid-ja-teemargised.md) | 3. Liiklusmärgid ja teemärgised | done (Kontrolltöö skipped) |
 | [04-soit-teel.md](04-soit-teel.md) | 4. Sõit teel | done (Kontrolltöö skipped) |
+| [05-loikumiste-labimine.md](05-loikumiste-labimine.md) | 5. Lõikumiste läbimine | in progress |
