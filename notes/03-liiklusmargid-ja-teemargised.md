@@ -417,3 +417,174 @@ Erineva kuju ja värviga; kehtestavad liikluskorra ja osutavad objektidele.
 | 31 ❗ | Sinine märk: pistik + auto („Elektrisõiduki parkimiskoht“) – kellele? | **A: ainult täiselektrilisele autole** (vastasin C – VALE, parandatud) | Hübriidid (ka pistikhübriid/plug-in) **ei ole elektrisõidukid**. Eelised (ühissõidukirada, eriparkimiskohad) ainult täiselektrilistel (Tesla, Nissan Leaf). |
 | 32 | Oranž ruut: kallur kallab hunnikusse | B: läheduses ohtlike ainete hoidla | 584b. Oranž värv liiklus-/tunnusmärgil = ohtlik veos/aine. |
 | 33 | 598 „Sõiduradade liitumiskoht“ (valged/mustad autod vaheldumisi) | C: vasak rada lõpeb, soovitatakse reastuda kordamööda | Kasutatakse koos raja lõppemise märgiga. Teed annab **alati** rada vahetav juht (B vale). |
+
+## 3.1.7 Juhatusmärgid (6. rühm, numbrid algavad 6-ga)
+Info sõiduvõimaluste ja -suundade ning liikluse eripära kohta.
+
+### Eelviidad, suunaviidad
+- **611 Sõiduskeem** – lubatud sõidusuunad keerulisel ristmikul või sõiduvõimalus, kui mõni pööre on keelatud.
+- **62 Eelviidad** – suunad asula/sihtpunktini; **arv märgi allosas = kaugus ristmikuni**. Nooltel võivad olla teede numbrid, märkide tähised, sümbolid. **Täht C = suund asula keskuse poole.**
+- **63 Suunaviidad**; 631–633 suund + kaugus asula/sihtpunktini. **Punase taustaga = suund ja kaugus tuletõrje veevõtukohani.**
+- 634 turismiobjekt (pruun); 635 avalikult kasutatavat erateed mööda eravalduse juurde; 636 juriidilise isiku (asutuse) juurde; 637 kergliikuri/jalakäija teekonna suund ja kaugus.
+- 641 Kohanime tähis (haldus-/asustusüksus, jõgi, järv). 642 Turismiobjekti tähis.
+- 643/643a Eravaldus (algus, võib olla nimi), 643b Eravalduse lõpp, 643c Eraparkla, 643d Eraparkla lõpp.
+- 644 Tee nimi (+ majanumbrid). 645 Kaugusviit (km asulateni/sihtpunktideni).
+
+### Tee number, sõidusuund
+- **652–655 Tee number – värv: punane = põhimaantee, kollane = tugimaantee, valge = kõrvalmaantee, roheline + E = Euroopa teedevõrk.** 652 tee number; 653 number + suund; 654 ees ristumine selle numbriga teega; 655 suund, kuhu sõita, et jõuda selle numbriga teeni.
+- **651 Kilomeetritähis** – kaugus tee alguseni.
+- **661 Veoauto sõidusuund** – soovitatav suund C-kat. sõidukitele, traktoritele, liikurmasinatele; kui märgil registrimass (t), siis sõidukitele/autorongidele, mille registrimass on **suurem** näidatust.
+- **662 Ohtliku aine veo tee** – soovitatav suund ohtlikku veost vedavale sõidukile/autorongile/masinrongile.
+- **667 Bussi sõidusuund** – soovitatav suund D-kat. sõidukitele.
+- **656–658 Jalgrattamarsruudi number** – punane = rahvusvaheline/üleriigiline, helesinine = regionaalne, valge = kohalik. 656 number, 657 number + suund, 658 suund marsruudile.
+
+### Ümbersõit, avalik üritus
+- 663–666 Avalik üritus – suund ürituse kohta (666-l võivad olla teised märgid/sümbolid).
+- **674–677 Ümbersõit** – ajutiselt suletud teelõigust ümbersõidu suund (677-l teiste märkide kujutised, kaugus). **671–673 Ümbersõidu skeem** – teekond ja suund (671-l ümbersõiduteede nimed, pikkus).
+- **678 Reguleerija** – liiklust suunab reguleerija. **679 Ümberkäik** – jalakäijate ümberkäigu suund.
+
+### Kurvid ja ohud
+- **685 Hargnemiskoht** – teeharude suund. **685b punaste-valgete vöötidega → teeharule sobiv kiirus kuni 50 km/h.**
+- **688 Künnis** – tähistab künnist ja selle laiust, vöödid langevad sõidutee poole. **Võivad puududa, kus lubatud kiirus ≤ 30 km/h.**
+- **681, 682 Kurvisuund** – järsu/ohtliku kurvi suund (võivad olla üksikud elemendid).
+- **683 Teede hargnemine** – hargnemiskoht või tee lõpp T-ristmikul; ajutise liikluskorralduse puhul võib valge taust olla **kollane**.
+- **684 Hoiatustara** – ajutise liikluskorraldusega teelõik või takistus.
+- **686 Ohtlik koht või teeäär** – vöödid langevad sõidutee poole; teetöödel raja eraldamiseks/suuna muutmiseks (märgid raja mõlemas ääres).
+- **687 Märgiposti tähis** – postil või eraldi kohas, kus raske orienteeruda (ristmik, hargnemiskoht, ohutussaar).
+
+### Küsimused 3.1.7 Juhatusmärgid
+| # | Küsimus | Õige | Selgitus |
+|---|---|---|---|
+| 1 | Eelviit „200 m“: otse = sõiduauto keeld, vasakule = veoauto keeld, paremale = bussi keeld. B-kat veoautoga? | B: paremale või vasakule | Otse keelatud kõigile mootorsõidukitele; vasak keelatud C-kat; parem keelatud D-kat. B-kat (sõidu- või veoauto) – keelatud ainult otse. |
+| 2 | Roheline „E 263“ – Euroopa teedevõrgu maantee? | A: õige | Tallinn–Tartu–Võru–Luhamaa: Eestis nr **2**, Euroopa võrgus **E263** – ühel teel kaks numbrit. |
+| 3 | Ringristmiku eelviit: Tartu/Kose (2, E263) vasakule, Paldiski/Keila/Pärnu otse – rada maanteele nr 2? | B: ainult vasakpoolne | Vasakule viib märgi järgi ainult vasakpoolne rada. |
+| 4 | Sama eelviit: „11“ ja „8“ (8 katkendjoonega raamis) – kuidas maanteele 8? | B: välja sõites jõuad teele 11, sealt ristmikult pöörad teele 8 | **Pidevjoonega raam = tee number (sellel teel oled/jõuad). Katkendjoonega raam = ees ristumine selle numbriga teega.** |
+| 5 | **Must taust**, valge tekst „↑ REINU 3“ | C: eravalduse juurde | 635 – suund ja kaugus eravalduseni (nt talu) mööda ühiskasutuses erateed. Turismiobjekt = pruun märk. |
+| 6 | Must suunaviit „Reinu“ – kas tohib erateel sõita ilma omaniku loata? | A: jah | Tee eravalduseni on ühiskasutuses eratee → luba pole vaja. |
+| 7 | Pruun turismiobjekti viit otse (pinnasteele) – kuhu sõidad? | A: otse | Pruun märk sisaldab vaid turismiobjekti nime/suunda; ei keela kellelgi sinna sõita (pole vaja teevaldaja luba). |
+| 8 | B-kat veoauto (kaubik); ristmikul 661 „Veoauto sõidusuund“ paremale + ristmiku taga „Veoauto sõidu keeld“ | A: otse, paremale või vasakule | Mõlemad märgid puudutavad ainult C-kategooriat. |
+| 9 | Sama ristmik, **C-kat** veoauto | B: paremale või vasakule | Ristmiku taga veoauto keeld → otse ei tohi. 661 „Veoauto sõidusuund“ on ainult **soovitus** → võib ka vasakule. |
+| 10 | Valge märk **rohelise** noolega paremale | C: suund avaliku ürituse toimumiskohta | „Avalik üritus“ (roheline). Ümbersõit = kollane/must noolemärk. |
+| 11 | a = kollane „Ümbersõit“ nool, b = roheline „Avalik üritus“ – kumb kohustuslik suund? | C: mitte kumbki | Juhatusmärgid annavad infot, ei kohusta. Ümbersõit = info ümbersõiduks suletud lõigust. |
+| 12 | Kollane „Ümbersõit“ nool paremale; kõrval reguleerija, ees eraldusribaga tee, buss | C: paremale, otse ja tagasi | Kaks ristmikku lähestikku; reguleerija on **kõrvalristmikul** → tema märguanded sulle ei kehti. Ümbersõit ei kohusta. (Kui oleks lai eraldusriba ja vastassuuna sõidutee, oleks eraldusribal „Sissesõidukeeld“.) |
+| 13 | Kollane märk „REGULEERIJA“ (reguleerija kepiga) | B: teel olevast reguleerijast | Märk 678 „Reguleerija“. |
+| 14 | Kitsas vertikaalne valge märk siniste allanoolte/nurkadega | A: hargnemiskoht | 685 – äärmine rada läheb üle iseseisvaks sõiduteeks (terava nurga all, lauge haru). **Sinine taust = hargnemine ohutu**, kiirust oluliselt vähendamata; punane-valge (685b) = kuni 50 km/h. Y-ristmik on hoiatusmärk kolmnurgas. |
+| 15 | Kitsas vertikaalne märk **punaste** nurkadega (685b) | A: harutee suund, ohutu kuni 50 km/h | Punane = väga järsk hargnemine (harul järsk kurv), sobiv kiirus ≤ 50 km/h. |
+| 16 | Kaks sinivalge kaldtriipudega posti (peegelpildis) | A: künnise asukoht | 688 – künnis ja selle laius (posti künnise alguses ja lõpus sõidutee servades), vöödid langevad sõidutee poole. Võivad puududa, kus lubatud ≤ 30 km/h. Künnis võib olla ka teekattemärgisega. |
+
+## 3.1.8 Teeninduskohamärgid (7. rühm) – info tee ääres asuvate objektide kohta
+- **717 Raadiojaam** – edastab perioodiliselt liiklusteavet/teede sõidetavust; arv = sagedus MHz.
+- **721a Tankla**; **721b** tankla + vedelgaas (LPG) ka; **721c** vedelgaasitankla (LPG); **721d** surugaasitankla (CNG); **721e elektrisõidukite laadimispunkt**.
+- 724 Parkimismaja (võib näidata vabade kohtade arvu). 732 Kämping/telklaager. 752 Spordihoone (võimla, siseujula).
+- Abi ja info: **711 Esmaabi = haigla, kus ööpäev läbi erakorraline meditsiiniabi**; 712 Politsei (ja piirivalve); 713 Info (liiklusteabekaardid, infopunktid); 714 Telefon; 715 Post; 716a Internetipunkt (eelregistreerimiseta); 716b Wifi; 718 Vaatamisväärsus; 719 Toll.
+- **722 Autohooldus** – teeäärne töökoda/teenindusjaam, kus **ilma broneerimiseta** parandatakse teekonnal tekkinud väiksemaid rikkeid. 723a Autopesula. **729b Tehnoülevaatus.** 729a Riigiasutuse teenindusbüroo.
+- Toitlustus/puhkamine: 723b Pesemisvõimalus (juht ja sõitjad saavad end pesta); 725 Restoran; 726 Kohvik/kiirsöögikoht; 727 Hotell/motell; 728a Tualett; 728b Käimla (kuivkäimla); 731 Puhkemaja (hostel, turismibaas); 733 Majutuskoht; **734 Sõidukelamulaager** (auto-/haagiselamute parkla elektri, vee, kanalisatsiooniga); 741 Puhkekoht.
+- Vaba aeg: 742/742a Matkaraja algus, 742b Jalgrattamatkaraja algus, 742c Suusaraja algus; 743 Ujumiskoht; 744 Vaatekoht; 745 Kalastamiskoht; 751 Spordiväljak (vabaõhu: staadion, kardirada, suusakeskus); 753 Golfiväljak; 754 Ratsabaas.
+- Muu: 761 Maaettevõtlus; 762 Kauplus; 771 Kaks teenust; 772 Kolm teenust; 773 Teenus ja liikluskorraldus.
+
+### Küsimused 3.1.8 Teeninduskohamärgid
+| # | Küsimus | Õige | Selgitus |
+|---|---|---|---|
+| 1 | Sinine raam, valgel P katuse all | C: parkimismaja | 724 „Parkimismaja“. |
+| 2 | Kolm inimest (sportlast) katuse all | B: spordihoone | 752. (Spordiväljak = vabaõhu, ilma katuseta.) |
+| 3 ❗ | Tankla märk kirjaga „**LPG**“ (ilma plussita) – bensiiniauto saab tankida? | **B: ei** (vastasin A – VALE, parandatud) | „LPG“ = ainult vedelgaasitankla (721c). Bensiin + diisel + LPG tanklal on kirjas **„+LPG“** (721b). Vaata plussmärki! |
+| 4 | „Raadio ABC 000,0“ | C: raadiojaam, mis edastab perioodiliselt liiklusteavet ja teede sõidetavust | Arv = kandesagedus MHz. Teadete saamiseks lülita raadios sisse **TA (Traffic Announcement)**. |
+| 5 | Parkimismaja märk + elektrooniline „123“ + suunatahvel | B: parkimismajas hetkel 123 **vaba** kohta | Märgi alumine elektrooniline osa näitab vabade kohtade arvu. |
+
+## 3.1.9 Lisateatetahvlid (8. rühm)
+- Sümbolid/tekst, paigaldatakse märgi alla või kõrvale; **täpsustavad märgi tähendust või piiravad selle mõju** (nt sissesõidukeeld ainult õppeautodele). Foori all – punase tule kestus.
+- Kaugus objektini (ilma nooleta) vs mõju ulatus (nooled mõlemal pool arvu).
+- Suund ja kaugus objektini, mis on paremal/vasakul: **kaarega nool = ärapööramiskoht on veel ees; sirge nool = ärapööramine kohe märgi taga.**
+- Peatumis-/parkimiskeelu tahvlid (vertikaalne nool):
+  - **Nool alla** = keeld kehtib **kuni** selle postini; **nool alla + kaugus** = keeld kehtib selle kauguse ulatuses **enne** märki (nt 10 m enne).
+  - **Nool üles + kaugus** = keeld kehtib selle kauguse ulatuses **pärast** märki (nt 15 m).
+  - **Kahepoolne nool (üles-alla)** = meeldetuletus, et oled keelu mõjualas.
+- **Horisontaalne nool** ristmiku ees = märgi mõjusuund (nt sõidukeeld kehtib paremale).
+- Ala piirjoonega tahvel = keeld kogu märgitud ala ulatuses (nt maja ees/väljaku ääres).
+- **Sõiduki kujutis** = millistele sõidukitele märgi mõju laieneb (nt parkla ainult autorongidele). **Autorongi tahvel EI kehti kerghaagisega autole** (sama nagu haagisega sõidu keelumärk).
+
+### Lisatahvlid #2 – parkimine
+- **Tasuline parkimine ≠ ajaline piirang** – käsitle eraldi.
+- Tasulise teenuse tahvel (mündid) – teenus tasuline (parkimine, sissesõit üritusele). Tasulise parkimise ajavahemik (nt 8–18 = tasuline 8–18; ööpäevaringselt), võib olla tasu suurus.
+- Ajaline piirang: nt „30 min, 8–18“ → 8–18 kuni 30 min; **pärast 18 võib parkida kasvõi hommikuni**. Piirang ööpäevaringselt, kui kellaaega pole.
+- Parkimiskella kujutis = parkimise algus fikseeri parkimiskellaga (muidu trahv). Parkimiskell **esiklaasil või armatuurlaual hästi nähtaval**; elektroonilised fikseerivad automaatselt; kella puudumisel võib kirjutada alguse **paberile** armatuurlauale.
+- Tasuline + „2 h“ → parkida kuni 2 h **ja maksta** (ajaline piirang ei vabasta tasust!).
+- Erandid: sõiduk + „välja arvatud“ / läbikriipsutatud → märk ei kehti sellele (nt D-kat bussid); tekst nt „linnavalitsuse lubadega“.
+- **Sõiduk ilma eranditeta = märk kehtib AINULT sellele sõidukile** (nt sissesõidukeeld C-kat). Ülemine tahvel „100 m“ = keeld algab 100 m pärast.
+- **Märgile kantud lisatahvlitel jäetakse „välja arvatud“ ära!** Nt mõjualamärk: peatumise-parkimise keeld + „10–18, parkimiskell 30 min“ → üldiselt keelatud, **erand**: 10–18 võib parkida kuni 30 min parkimiskellaga.
+
+### 81 Kaugus objektini
+- **811** – kaugus objektini, ohtliku kohani või **keelu alguseni**.
+- 812–815 – suund ja kaugus objektini/ohtliku kohani. **813, 815** koos peatumis-/parkimiskeelu märkidega (36) – keelu suund ja ala märgist paremal/vasakul (nt hoone ees).
+- **816** – kaugus kohani, kus on **222 „Peatu ja anna teed“ (STOP)**; kasutatakse koos 221 „Anna teed“ ja 112 „Tõkkepuuta raudteeülesõidukoht“.
+- **817** – kaugus sõidutee keskel asuva ohutussaare/rajatiseni ja ümberpõike suund.
+
+### 82 Mõjupiirkond
+- **821** – märgi mõjupiirkond (pikkus).
+- 822–825 koos peatumis-/parkimiskeelu märkidega (36):
+  - **822 (nool üles + kaugus)** – keeld kehtib näidatud kauguseni **märgi taga**.
+  - **823 (nool alla + kaugus)** – keeld kehtib näidatud kauguseni **märgi ees**.
+  - **824 (nool alla)** – mõjupiirkonna lõpp (keeld kehtib ainult märgi ees).
+  - **825 (kahepoolne nool)** – oled mõjupiirkonnas (keeld enne ja pärast märki).
+  - **Kui 824/825-ga märk on pärast ristmikku, algab keeld sellest ristmikust.** 824/825 täpsustavad ka 575 „Parkla“ piire.
+
+### 83 Suund
+- **831–833 Mõjusuund** – ristmiku ees märgi mõjusuund või suund objektini; koos 36-ga keelu suund (väljaku ääres, hoone ees, ala piiridega).
+- **834 Sõidueesõigusega tee (peatee) suund** – koos 211 „Peatee“, 221 „Anna teed“, 222 STOP, 186 „Muud ohud“; näitab peatee suunda ristmikul. (Peatee = sõidueesõigusega tee, millel märk 211.)
+- **836 Jalgratturite vastassuunaliiklus ühesuunalisel teel** – koos 521; jalgratturid ja kergliikurijuhid liiguvad sõiduteel/oma rajal vastu üldist voolu.
+- **837 Jalgratturite kahesuunaline liiklus** – koos 431 „Jalgrattatee“ ja 433–435 „Jalgratta- ja jalgtee“.
+
+### 84 Sõidukiliik, 85 Kehtivusaeg
+- 841 B-kat; 842 C-kat; **843 autorongid (v.a kerghaagisega autorongid)**; 844 D-kat; 845 traktor ja liikurmasin; 846 A-kat; 847a jalgratas ja pisimopeed; 847b mopeed ja pisimopeed; 847c kergliikur; **848 täiselektriline elektrisõiduk**; 849 mootorsaan.
+- **851, 855 – laupäeviti, pühapäeviti ja riigipühadel; 852, 856 – tööpäeviti.**
+
+### 86–87 Parkimine
+- **86 Parkimisviis** (koos 575 „Parkla“) – 862–864 parkida kõnnitee suhtes **täisnurga** all; 865 **teravnurga** all. Nii võib parkida ainult **alla 6 m** mootorrattaid ning haagisteta sõiduautosid ja kaubikuid.
+- **871 Parkimine ainult seisatud mootoriga.**
+- 872a Tasulised teenused; **872b Tasuline parkimine** (kogu ööpäev või näidatud aeg, võib olla tasu suurus).
+- **873 Parkimisaja piirang** – pikim lubatud parkimise kestus; algusaeg kontrollijale selgelt nähtavaks. **873c/873d olemasolul parkimiskell kohustuslik.**
+- **874 Puudega inimese sõiduk** – ainult liikumispuudega või pimedat inimest teenindava sõiduki parkimiskaardiga.
+- **875 Autovaatluskoht** – vaatlussild või -kanal.
+
+### 88–89 Liiklusolud ja muu
+- **881 Registrimassi piirang** – märk kehtib sõidukile/autorongile/masinrongile, mille registrimass **ületab** näidatu (t).
+- **882 Kehtivusrada** – rada, mille kohta märk kehtib.
+- 883 Pimedad – ülekäigurada/teelõiku kasutavad sageli pimedad.
+- **884 Märg tee** – märk kehtib **ainult märja sõidutee** korral.
+- 885 Jäätumine – lõigul tekib tihti jäätumine.
+- 886 Ohutu kõrgus elektriliini all. 887 Vaba laius (sõidutee laius teekitsendis).
+- **888 Õnnetusoht** – hoiatusmärgiga lõigul tunduvalt suurem õnnetuste sagedus.
+- **889 Ooteaeg** – punase tule **võimalik pikim** kestus (hetkel võib olla lühem, programm muutub).
+- **891 Välja arvatud** – märgi mõju ei laiene kujutatud/nimetatud sõidukile, isikule või tingimustel.
+- 892 Bussi-/trolliliinide numbrid peatuses: **A või B = buss, T = troll**.
+- 893 Tekstiline teave.
+
+### Küsimused 3.1.9 Lisateatetahvlid
+| # | Küsimus | Õige | Selgitus |
+|---|---|---|---|
+| 1 | „Parkla“ + tahvel „100 m →“ | A: parklani (teest paremal) on 100 m | „Kaugus objektini“ – pööra paremale ja sõida pärast pööret veel 100 m. |
+| 2 | Ajutine: „Umbtee“ + „300 m“, kollane ümbersõidunool vasakule, reguleerija märk; sihtkoht kohe ees vasakul – kas otse? | A: jah | 300 m pärast läbisõiduvõimaluseta tee + reguleerija; ümbersõit ei kohusta. Sihtkoht enne takistusi. |
+| 3 | Peatumise ja parkimise keeld + „15 m →“ | A: 15 m ulatuses märgist paremal peatumine keelatud | Koos peatumis-/parkimiskeeluga näitab tahvel mõjupiirkonda (nt märk maja seinal, keeld paralleelselt seinaga). Koos teiste märkidega = kaugus objektini. |
+| 4 | „Peatumiskeeld“ + kahepoolne nool ↕ | B: nii märgi ees kui taga | 825 – meeldetuletus, et oled keelu mõjupiirkonnas (nt tanklast väljasõitnud juhile). |
+| 5 | „Parkimiskeeld“ + nool alla ↓ | A: keelab parkimise märgi ees | Nool alla = mõjupiirkond lõpeb; märgist edasi võib parkida. |
+| 6 | Peatumise ja parkimise keeld + „8.00–17.00“ | A: keelatud 8–17 | Lisatahvel täpsustab märgi kehtivusaega. |
+| 7 | Mõjualamärk „ALA“: parkimiskeeld + parkimiskell, ⚒ 4 h, „7.00–23.00“; esmaspäev kl 7 | A: jah, kuni 11.00 | Parkimine keelatud 23–07; 07–23 võib parkimiskellaga parkida kuni 4 h (kaubanduskeskuste parklad). Kujuta ette eraldi märke („välja arvatud“). ⚒ = tööpäevad. |
+| 8 | Ristmikul „Sõidukeeld“ + tahvel nool ← | A: otse ja paremale | Nool näitab mõjusuunda: vasakule kulgev tee on suletud; teistes suundades tohib. |
+| 9 | B-kat veoauto; „Veoauto sõidu keeld“ + nool → | B: keelumärk kehtib ainult C-kat veoautodele | Keeld kehtib C-kat paremal asuvale teele; B-kat (sõidu- või veoauto) võib sõita soovitud suunas. |
+| 10 | „70“ + tahvel „↑700 m↑“ asulaväliselt – millal piirang lõpeb? | B: pean ise jälgima, millal mõjuala lõpeb | Uut märki lõpus ei tule. Vihje: vaata vasakul pool teed vastassuuna märke – kus sinu piirang lõpeb, algab nende oma (ümmargune märk + tahvel tagantki äratuntav). Asulaväliselt **ristmik ei lõpeta kiiruspiirangut**. |
+| 11 | „Parkla“ + tahvel veoautoga | C: parkimine lubatud C-kat sõidukitele | Tahvlil C-kat sõiduk (842) → parkla ainult neile. |
+| 12 | Kerghaagisega auto; „Tagasipöörde keeld“ + autorongi tahvel; d suunas „Sissesõidukeeld“ | B: a (otse), b (vasak), c (tagasi) | Autorongi tahvel (843) = autorongid **v.a kerghaagisega** → tagasipöörde keeld sulle ei kehti. d keelab sissesõidukeeld. |
+| 13 | „Parkla“ + autorongi tahvel; B-kat auto kerghaagisega | B: ei | Tahvel = ainult autorongid v.a kerghaagisega → kerghaagisega autole see parkla pole. |
+| 14 | „Sõidukeeld“ + tahvlid traktor, veoauto, buss – B-kat? | B: ei keela | Tahvlid täpsustavad: keeld kehtib T-, C- ja D-kat sõidukitele. |
+| 15 | „Sissesõidukeeld“ + tahvel **punane tärn/rist** | A: nädalavahetustel ja riigipühadel | Punane tärn = puhkepäevad ja riigipühad (851/855). Haamrid ⚒ = tööpäevad (852/856). |
+| 16 | „Parkla“ + „Südalinn“ + tasuline (4,8 €/h, 24 h) + „60 min“ | B: kuni 60 min ja tasuline | Parkimisaja piirang ei anna õigust tasuta parkida. |
+| 17 | „Parkla“ + „Parkimisviis“ (auto osaliselt kõnniteel); auto kerghaagisega | B: ei | Parkimisviisi tahvel lubab ainult **A-, B- ja D1-kat** (mootorratas, sõiduauto, väikebuss), **haagiseta, pikkus kuni 6 m**. |
+| 18 | Parkla: tavakohad (P + sõiduauto), autorongide kohad (P + veoauto + autorong), invakohad; kerghaagisega sõiduauto | C: ei | Tavakohad on haagiseta parkimiseks (haagis jääb välja, takistab). Sinised = ainult liikumispuudega inimesi teenindavad. Autorongi tahvel = v.a kerghaagisega autorongid. |
+| 19 | „Parkla“ + parkimisviisi tahvel (auto kõnniteel) | C: sõiduautodele kõnniteel tahvlil näidatud viisil | Parkida **täpselt nagu tahvlil** (siin sõidutee äärega risti, esiotsaga sõidutee suunas). Lubatud ainult A-, B-, D1-kat (mootorratas, sõiduauto, väikebuss) – mitte D. |
+| 20 | Tahvel: auto heitgaasipilvega, läbi kriipsutatud | B: keelatud parkida töötava mootoriga | 871 „Parkimine ainult seisatud mootoriga“. (Sõit suitseva mootoriga on keelatud igal juhul.) |
+| 21 | „Parkla“ + ratastooli tahvel; autol puudega inimese parkimiskaart | B: jah, kui sul on puue või teenindad puudega isikut | Parkimiskaart kehtib ainult siis, kui auto teenindab puudega inimest või juhil endal on puue. |
+| 22 | „30“ + tahvel vihmapilvega | A: kehtib, kui sõidutee on märg | 884 „Märg tee“ – kehtib igasuguse vihma ajal, kohe pärast vihma, alati kui tee märg (mitte ainult tugeva vihma ajal). |
+| 23 | „Muud ohud“ (!) + tahvel lumehelbega + „↑800 m↑“ | C: järgmise 800 m ulatuses sageli jäätumine | Lumehelves = „Jäätumine“ (885); nooltega = mõjupiirkond. (Punane tärn = puhkepäevad; ilma nooleta „800 m“ = kaugus algusesse.) |
+| 24 | Tahvel: auto sillal (pukkidel) | A: vaatlussild või -kanal | 875 „Autovaatluskoht“ – saab kontrollida sõiduki tehnilist seisukorda. |
+| 25 | „Muud ohud“ + tahvel kahe põrkuva autoga | C: teelõik, kus õnnetuste sagedus suurem kui naaberlõikudel | 888 „Õnnetusoht“. |
+| 26 | Foori all tahvel „● Kuni 3 min“ | A: punase tule võimalik pikim kestus | 889 „Ooteaeg“ – ei nõua mootori väljalülitamist, ainult teatab ooteaja. |
