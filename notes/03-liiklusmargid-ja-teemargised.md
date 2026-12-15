@@ -588,3 +588,152 @@ Info sõiduvõimaluste ja -suundade ning liikluse eripära kohta.
 | 24 | Tahvel: auto sillal (pukkidel) | A: vaatlussild või -kanal | 875 „Autovaatluskoht“ – saab kontrollida sõiduki tehnilist seisukorda. |
 | 25 | „Muud ohud“ + tahvel kahe põrkuva autoga | C: teelõik, kus õnnetuste sagedus suurem kui naaberlõikudel | 888 „Õnnetusoht“. |
 | 26 | Foori all tahvel „● Kuni 3 min“ | A: punase tule võimalik pikim kestus | 889 „Ooteaeg“ – ei nõua mootori väljalülitamist, ainult teatab ooteaja. |
+
+# 3.2 Teemärgised
+- Teekattele kantud jooned + postidele/piiretele paigaldatud märgised. Võimaldavad orienteeruda, kehtestavad piiranguid, hoiatavad ohu eest.
+- Näited: **lai joon = rada ei vii otse** (pöörab ära või lõpeb). Maanteelt mahasõit pimedas – **tähispost sinise helkuriga**.
+- Kaks tüüpi: **teekattemärgised** (jooned) ja **püstmärgised** (postidel/piiretel).
+- Numbrid kolmekohalised, algavad **9**-ga (loogika nagu liiklusmärkidel).
+
+## 3.2.1 Teekattemärgistus
+### Pidev- ja katkendjooned
+- Teekattemärgised = jooned, nooled, kirjed, kujutised (plastik/värv).
+- **Üldreegel: katkendjoont tohib ületada, pidevjoont mitte.** Erandid:
+  1. **Teepeenart eraldavat pidevjoont tohib alati ületada** (nt peenrale parkimiseks ja tagasi).
+  2. **Parkimiskohtade pidevjooni** tohib ületada ainult parkimiskohale manööverdades; **otse sõites (teekonna lühendamiseks) üle parkimiskohtade sõita ei tohi**. Äärmise koha **kahekordne pidevjoon** = viimane koht (selle kõrvale ei parki), ületada tohib parkimiskohale manööverdades.
+  - **Parkimiskoha otsajoont tohib parkimiskohale sõites ja sealt lahkudes ületada** – ka otse sõites (läbi järgmise koha → väljasõit ohutum, pole vaja tagurdada).
+- **Kahekordne pidevjoon** – eraldab suunavööndeid **3 või enama rajaga** teedel (ohtlikes kohtades rõhutamiseks).
+- **Kahekordne katkendjoon = muutsuunaliiklusega rada** – vaata foori/elektroonilist märki, kas tohib sõita.
+- **Katkend- + pidevjoone ühend**: ületada tohib **katkendjoone poolt**. Kasutus: (1) parkla sisse-/väljasõit ühesuunaliseks; (2) möödasõidu keeld ainult ühele suunale (nt vastutulija nähtavus kurviga piiratud). **Möödasõitu lõpetades tohib ühendit ületada ka pidevjoone poolt** – võib kohe pärisuunale naasta.
+
+### Laiad jooned
+- **Lai joon = eriradade tähistus**: aeglustus- ja kiirendusrajad, ühissõidukirajad, jalgrattarajad, pöörduvad või lõppevad rajad. Otse sõites sellisele rajale ei sobi – lahku esimesel võimalusel.
+- Tunnused: ühissõidukirada – märk + „BUS“; jalgrattarada – kitsam, jalgratta märgised, vahel **punane**; aeglustus/kiirendus/pöörduv/lõppev – vaata ettepoole märki „Sõidurajad ja -suunad“, sageli nooled.
+- **Tavaliste radade katkendjoon: vahe 3× pikem kui kriips.** **Ühissõidukirada, jalgrattarada ja bussipeatus: laijoon, kriips = vahe (võrdsed).**
+- Ühissõidukiraja ja bussipeatuse lõpp – eraldi teekattemärgis.
+
+### Joonte värvus (valge, kollane, sinine, punane – värv näitab funktsiooni)
+- **Sinine parkimiskoha märgis = parkimine tasuline või ajaliselt piiratud.**
+- **Kollane** = (1) ajutine teekattemärgistus või (2) peatumis-/parkimiskeeld:
+  - **Kollane pidevjoon = „Peatumise ja parkimise keeld“.**
+  - **Kollane katkendjoon = „Parkimise keeld“** (peatuda tohib).
+  - Täpsustavad keelu ulatust (pärast joone lõppu võib parkida); võivad olla ka ilma märgita (lühike keeluala).
+- **Lai sinine joon üle kogu sõidutee = parkimisala piir** (märgi vastas).
+- **Lai punane joon üle sõidutee = kiiruspiirangu ala piir** (mis tahes piirang). **Kaks punast joont = sisse-/väljasõit õuealalt.**
+
+### Teised teekattemärgised
+- **Stoppjoon** – seismajäämise koht ristmike/ristumiste ees (STOP-märk või keelav foorituli).
+- **Teeandekoht** – valged kolmnurgad („Anna teed“ kuju), kasutatakse koos „Anna teed“ märgiga; koht, kus vajadusel seisma jääda. Teine versioon: **katkendlik stoppjoon** – sama tähendus; samaliigiliste ristmike või reguleerimata ülekäiguraja ees, enamasti **pöörderaja lõpus** (nt pööre enne fooriga ülekäigurada → **foor sulle ei kehti**, joon näitab, kus anda teed vastutulijatele).
+- **Eraldussaared** (viirutatud) – teeala, kus sõitmine keelatud. Viirgude suund näitab eraldatavaid suundi: joonista kaldjoontele risti jooned → saad nooled. Vastassuunalised nooled = eraldab vastassuunavooge; samasuunalised = jagab ühesuunalise voo kaheks; on ka samasuunaliste voogude kokkuviimine.
+
+### Jalakäijad ja kerged sõidukid
+- **Reguleerimata ülekäigurada = sebra** (tiheda liikluse korral päri-/vastassuuna nooltega jaotus).
+- **Sõidutee lõikub jalgrattateega → valged ruudud.**
+- **Jalgratta- ja jalgtee (eraldi pooled) → sebra + valged ruudud** (ruudud jalgratturite poolel).
+- **Ühine kasutusega jalgratta- ja jalgtee → sebra „sisselõikega“** (ruute pole).
+- **Reguleeritud (fooriga) ülekäigurada** võib olla **sebra ilma keskosata** (äärtes ainult ristkülikud) – vähem värvi, vähem libedust. **Ära aja segi: jalgrattatee = ruudud; reguleeritud ülekäigurada = ristkülikud (sebra servad).**
+
+### Käsiraamat: pidevjooned
+- **911 Ühekordne pidevjoon** – eraldab radu/suundi, sõidutee äär, parkimiskohad, jalgratta-/jalgtee jaotus.
+- **912 Lai pidevjoon** – eri rajad; vahel sõidutee ja teepeenra piir.
+- **913 Kahekordne pidevjoon** – suunavööndid 3+ rajaga teel, ületada keelatud; ka viimane parkimiskoht (ületada ainult manööverdades).
+- **914 Pidev- ja katkendjoone ühend** – ületada katkendjoone poolt; **pidevjoone poolt ainult möödasõitu ja ümberpõiget lõpetades**.
+- **915–917 Eraldussaar** – sõitmine keelatud, piire ei tohi ületada; viirgude kalle → suunad.
+- **911a Kammjoon** – sõidutee äär suure kiirusega teedel; **ületada tohib mõlemalt poolt**.
+
+### Käsiraamat: katkendjooned
+- **921 Lühikeste kriipsudega** – eraldab radu/vooge (ka jalgratta-/jalgratta- ja jalgteel); **kriips 3× lühem kui vahe**.
+- **922 Pikkade kriipsudega** – **hoiatab pidevjoonele (911/913/914) lähenemisest**; kriips 3× pikem kui vahe.
+- **923d Võrdsed kriipsud/vahed (3 m / 3 m)** – eraldab ühissõidukiraja ja jalgrattaraja põhiradadest.
+- **924 Lai katkendjoon (1 m / 3 m)** – aeglustus-, kiirendus-, lõppev või kõrvale pöörav rada.
+- **925 Kahekordne katkendjoon** – muutsuunaliiklusega rada, reguleerib **suunamuutefoor**.
+- **921a (1 m / 2 m)** – sõidutee äär.
+- **923a (0,5 m / 0,5 m)** – sõidurajad ristmikul (trajektoor), ka **ülekäigukoht**.
+- **923b (1 m / 1 m)** – sõidutee äär; katkestab 911 ristmikel/mahasõitudel.
+- **923c (1 m / 1 m, lai)** – ühissõidukiraja/jalgrattaraja algus ja lõpp; katkestab 912.
+- **949g Pikivahe** – raja keskel; **vähemalt 2 märgise elementi** sinu ja eessõitja vahel = ohutu pikivahe (heades oludes max kiirusel).
+
+### Käsiraamat: peatumine ja parkimine
+- **931 Peatumiskeelu joon** – kollane pidevjoon sõidutee äärel/äärekivil; keelab peatumise ja parkimise; koos 361-ga näitab mõjuala.
+- **932 Parkimiskeelu joon** – kollane katkendjoon; keelab parkimise; koos 362-ga mõjuala.
+- **933 Ühissõidukipeatus** – kollane **siksak**; busside, trollide, **taksode** peatumiskoht; peatuda/parkida keelatud, kui takistab ühissõidukeid ja takse.
+- **934 Parkimiskeelu ala** – kollane ristkülik **lõikuvate diagonaalidega** (hoovi sissesõidu vastas, mahalaadimiskohad).
+- **936 Lühiajalise parkimise piirkond** – märk 575h ala; ületada tohib igalt poolt.
+- **935 Jalakäijate hoiatusjoon** – **punane** joon, ala piir, kus on turvaline oodata ühissõidukit.
+- **976c Kergliikuri, jalgratta ja pisimopeedi parkimiskoht** – ilma jalgratta sümbolita → ainult kergliikur; ilma kergliikuri sümbolita → ainult jalgratas ja pisimopeed.
+
+### Käsiraamat: stoppjoon ja alad
+- **941 Stoppjoon** – lai valge joon risti rajaga, **40 cm**; seisma jäämise koht STOP-märgi, keelava foori või reguleerija märguande korral.
+- **942 Stoppjoone eeltähis** – hoiatab stoppjoonele lähenemisest (koos 222-ga).
+- **943, 943a Teeandekoht** – koos 221 „Anna teed“; koht, kus vajadusel seisma jääda. **943a** (katkendlik): aeglustusraja lõpus, enne samaliigiliste teede ristmikku, enne reguleerimata ülekäigurada, enne tõkkepuuta ülesõidukohta; ka koos 231 „Vastassuuna eesõigus“ ja 555 „Ootekoht“.
+- **944 Teeandekoha eeltähis.**
+- **949a Parkimisala** – lai **sinine** joon üle sõidutee. **949b Kiiruspiirangu ala** – lai **punane** joon. **949c Õueala** – **kahekordne punane** pidevjoon üle sõidutee.
+- **979 Täristi** – 3 kõrgemat plastjoont risti rajaga, ületamisel heli → ole eriti tähelepanelik. **979a valge; 979b kollane (ajutise liikluskorralduse ees).**
+
+### Käsiraamat: lõikumised
+- **945a/945b Ülekäigurada** – reguleerimata või **foor ei reguleeri kogu ööpäeva**; 945b nooltega (jalakäijate suund).
+- **946a** jalgratta- ja jalgtee, liiguvad kogu tee laiuses (ühiskasutus); **946d** – kumbki oma poolel. (946b/c enam ei kehti.)
+- **947 Fooriga ülekäigurada** – reguleeritav ülekäigurada/lõikumine jalgratta- ja jalgteega (ka kui foor ei tööta kogu ööpäeva).
+- **948 Lõikumine jalgrattateega** (ruudud).
+- **971a Samaliigiliste teede ristmik** – lõikumisala keskel või enne; **parema käe reegel**.
+- **971b Teeületuskoha eeltähis** – lähened ülekäigurajale, ülekäigukohale või jalgratta(-ja jalg)tee lõikumisele.
+- **977 Künnise kaldpind** – künnis, tõstetud ristmik, rahustusrajatis.
+- **949d Sõiduteede lõikumisala. 949e Jalgratturite ooteala** – kergete sõidukite juhtidele raja vahetamiseks ja lubava tule ootamiseks.
+
+### Käsiraamat: nooled
+- **95 Suunanool** – kohustuslik sõidusuund rajati. **Vasakpöörde nool äärmisel vasakul rajal lubab ka tagasipööret.** **957 – nool ristkülikuga (umbtänava embleem) = lähimale sõiduteele pöörata keelatud.** 958 – kaks noolt = kaks järjestikust pööret.
+- **961, 962 Kaarnool** – aeg reastuda kõrvalrajale (paremale/vasakule); lõppeva raja lõpus või möödasõidu lõigu lõpus. Raja lõpp: 961a/962a või 961/962.
+- **963 Liikumissuuna nool** – jalgrattateel ning jalgratta- ja jalgteel.
+
+### Käsiraamat: teekattel liiklusmärgid
+- 973 Ühissõidukirada (ka peatuse tasku); 974 Jalgtee; 975 Jalgrattatee (ka jalgrattarada sõiduteel); 976a Puudega inimese parkimiskoht (parkimiskaardiga); **976b Elektrisõiduki parkimiskoht – ainult täiselektrilised**; 978 Suurim kiirus; 972 Tee number (E = Euroopa).
+- **981 Kattehelkur** – teekattemärgise esiletoomine pimedas; 981a kaks, 981b üks valge helkur.
+
+## 3.2.2 Püstmärgised (sõidutee ääres, orienteerumiseks)
+- **991, 992 Tähispost** – tee või eraldusriba äär; märgisjoon kaldu sõidutee suunas (kitsal eraldusribal võib olla horisontaalne). **Helkurid valged, ohtlikes kohtades kollased. Sõidusuunas paremal kandilised, vasakul paaris ümmargused.** **Siniste kandiliste helkuritega tähispost = mahasõit tallu/teega külgnevale alale.**
+- **993 Äärekivi** – ohutussaare, ooteplatvormi, kitseneva/pöörava lõigu äärekivi.
+- **994 Piirdehelkur** – piki sõiduteed/eraldusriba kulgev piire; helkurid vasakul ja paremal sarnased, kollased või valged.
+- **995 Markiirpost** – talvel tee äär ja lume all olevad takistused.
+- **996 Painduv püsttähis** – liiklemiseks keelatud koht; radade/vastassuunavoogude eraldamine.
+
+### Küsimused 3.2 Teemärgised
+| # | Küsimus | Õige | Selgitus |
+|---|---|---|---|
+| 1 | Kas parkimiskohti tähistavaid pidevjooni tohib ületada? | B: jah, manööverdades nii ühe- kui kahekordseid | Tohib parkimisel manööverdades ning parkimiskohale sõites/sealt lahkudes; mitte otse liikudes teekonna lühendamiseks. |
+| 2 | Punane auto sõidab läbi tühja koha otsajoone üle vastasrea kohale | A: jah, õigesti | Parkimiskohale sõiteks ja sealt lahkumiseks tohib ületada parkimiskoha otsajoont. |
+| 3 | Sinised parkimisjooned – millele viitab? | C: tasulisele parkimisele või parkimispiirangule | Hea tunnus, kui ei mäleta tsooni. Parkimisalale sisenedes ka sinine joon üle tee. |
+| 4 | Pidevjoon sõidutee ja teepeenra vahel – tohib ületada? | A: jah | Valget pidevjoont sõidutee ja teepeenra piiril tohib ületada (nt peatumiseks) ja tagasi. |
+| 5 | Kammjoon – tohib ületada, et sõita teepeenrale? | A: jah | Kammjoon = sõidutee äär kiirteedel, plastik → vibratsioon ja müra rooli kaudu (äratab uimast juhti). Ületada tohib mõlemalt poolt. |
+| 6 | Valge pidev- + katkendjoone ühend – tohib ületada? | A: katkendjoone poolt | Pidevjoone poolt ainult möödasõitu või ümberpõiget lõpetades (mitte teega külgnevale alale sõites!). |
+| 7 | Parkla väljasõit, pidev+katkend ühend (katkend parkla poolel) | B: jah, paremale või vasakule | Ületada tohib katkendjoone poolt → mõlemas suunas. (Sisse ühest otsast, välja teisest.) |
+| 8 | „Möödasõidu keeld“ + traktor 30 km/h; keskjoon pidev+katkend (pidev sinu poolel) | B: ei | Märk lubaks mööduda üksikust ≤30 km/h sõidukist, aga **teekattemärgistus keelab** (pidevjoone poolt ei tohi alustada). |
+| 9 | Buss seisab sõiduteel peatuses, vasakul eraldussaar | A: jään seisma ja ootan | Eraldussaart ületada keelatud. Liikluse rahustamise võte (suunata liiklus mujale). |
+| 10 ❗ | Kiilukujuline eraldussaar, sees chevronid „<“ (tipp vasakul, lai ots paremal) – ühendab samasuunalised vood? | **B: ei – lahutab voo kaheks** (vastasin A – VALE, parandatud) | Peegelda saare jooned sümmeetriliselt väljapoole → tekivad nooled, mis näitavad **chevroni avatud otsa suunas** (tipust eemale). Siin nooled paremale → voog lahkneb kaheks. **Reegel: chevroni tipp näitab, kust liiklus tuleb.** |
+| 11 | Eraldussaar paralleelsete kaldviirgudega (kõik samas suunas „\\“) – eraldab vastassuunavooge? | A: jah | Paralleelsed kaldjooned → peegeldades tekivad vastassuunalised nooled = vastassuunavood. (Chevronid „<“ = samasuunalised.) |
+| 12 | „Peatumise ja parkimise keeld“ + kollane pidevjoon; punane joone ääres, sinine pärast joone lõppu | B: sinine | Kollane pidevjoon näitab peatumiskeelu mõjupiirkonda; sinine on sellest väljas. (Parkimiskeelu mõjuala = kollane katkendjoon.) |
+| 13 | Kollane pidevjoon sõidutee äärel – mida keelab? | B: nii peatumise kui parkimise | Kasutatakse koos „Peatumiskeelu“ märgiga või selle asemel. |
+| 14 | Kollane katkendjoon äärekivil – mida keelab? | A: parkimise | „Parkimiskeelu joon“ (932). |
+| 15 ❗ | Mitmerajaline tee; paremal laijoon võrdsete kriipsudega (bussirada), vasakul laijoon pikkade vahedega + raja liitumise märk – kus kiirendusrada? | **B: vasakul** (vastasin A – VALE, parandatud) | Tavaliselt paremal, aga mõnikord vasakul. **Tunne ära joone järgi**: kiirendusrada = lai katkendjoon, **vahe 3× kriips**. Lai joon **kriips = vahe** → ühissõidukirada (siin paremas servas). Ära otsusta asukoha järgi – vaata joone mustrit! |
+| 16 | STOP-märk + stoppjoon (B) + eeltähis (A) + lõikuva tee äär (C) – kus seisma jääda? | B: stoppjoone ees | Kui STOP-märgiga on stoppjoon, peab seisma jääma just stoppjoone ees. |
+| 17 | Rajal piklik valge kolmnurk (tipp allapoole, kontuur) | A: ees koht, kus anda teed teistele juhtidele | 944 „Teeandekoha eeltähis“ – hoiatab „Anna teed“ märgist ja teeandekohast. Mitte jalakäijatele. |
+| 18 | „Anna teed“ + teeandekoht (kolmnurgad, B) + eeltähis (A) + tee äär (C) | B | „Teeandekoht“ – seal jää vajadusel seisma. |
+| 19 | Sebra kahe vastassuunalise noolepaariga | A: ülekäigurada | 945b – nooled: teed ületades hoia paremale (ära takista vastutulijaid). |
+| 20 | Sebra „sisselõikega“ (keskel katkestus), teedel jalgratta-/jalakäija sümbolid | C: lõikumine jalgratta- ja jalgteega | 946a – jalgratturid ja jalakäijad võivad liikuda kogu tee laiuses. |
+| 21 | Fooriga lõikumine, märgis kaks rida **ristkülikuid** | C: nii reguleeritud ülekäigurada kui reguleeritud lõikumine jalgratta(- ja jalg)teega | 947 – ristkülikukujulised elemendid = reguleeritav ülekäigurada või reguleeritav jalgratta- ja jalgtee lõikumine. |
+| 22 | Kaks rida **ruute** (reguleerimata) | B: lõikumine jalgrattateega | 948 – ruudud = jalgrattatee/-raja lõikumine sõiduteega. |
+| 23 | Kahekordne katkendjoon | B: eraldab muutsuunaliiklusega raja naaberradadest | 925. |
+| 24 | Ruut diagonaalvõrguga (rombid) | B: sõiduteede lõikumisala | 949d – kus juht ei pruugi ristmikku märgata; 3 varianti, sama tähendus. |
+| 25 ❗ | Ristmiku keskel valge romb diagonaalidega (õhukesed jooned) | **C: sõiduteede lõikumisala** (vastasin A – VALE, parandatud) | 949d lõikumisala (romb/ruut diagonaalvõrguga – 3 varianti). **971a samaliigiliste teede ristmik = suur valge „X“** (ristmiku keskel või igal teeharul enne ristmikku). **934 parkimiskeelu ala = kollane ristkülik diagonaalidega.** |
+| 26 | Kiirtoidukoht; kollane ristkülik diagonaalidega – mis eesmärgil kasutada? | C: sõitja peale-/mahaminekuks ja veose laadimiseks | 934 „Parkimiskeelu ala“ – peatumine lubatud (sõitjad, veos), parkimine (nt toidu ootamine) mitte. |
+| 27 ❗ | Ristmiku keskel õhukesed ristuvad jooned (risti „+“/„X“), **ilma raamita** | **A: samaliigiliste teede ristmik** (vastasin C – VALE, parandatud) | 971a = rist/X **ilma ümbritseva raamita**. **Lõikumisala (949d) on alati RAAMIGA**: 3 varianti – raam + diagonaalvõrk, raam + paralleelne viirutus, raam + X (ka rombina ristmiku keskel, nagu K25). Parkimiskeelu ala = **kollane** raam + X. |
+| 28 | Kühm teel, kaldpindadel valged ruudud **malekorras** | B: künnis | 977 – künnise kaldpinnal (peale- ja mahasõidul) malekorras ruudud. (Jalgrattatee = üks rida suuremaid ruute, mitte malekord.) |
+| 29 | Sebra + mõlemal pool malekorras ruudud (kaldpinnad) | A: tõstetud ülekäigurada | Künnisel asuv ülekäigurada – sunnib kiirust vähendama. |
+| 30 | „Asula“ märk → asfaldil „50“ → märk „30“ → punane auto | A: 30 km/h | Asfaldimärgis tuletab meelde kehtivat piirangut; hiljem „Suurim kiirus 30“ kehtestab uue → 30. |
+| 31 | Punane L-kujuline ala stoppjoone ees (foori juures) | A: jalgratturite ooteala | 949e – jalgratturid, kergliikuri-, pisimopeedi- **ja mopeedijuhid** ootavad lubavat tuld. (Mitte mootorratturid.) |
+| 32 | **Valge siksak** üle raja | C: ees teeületuskoht | 971b teeületuskoha eeltähis – lähedal ülekäigurada, jalgrattatee lõikumine või ülekäigukoht. (Kollane siksak = ühissõidukipeatus.) |
+| 33 | Kolm lühikest valget põikjoont rajal | B: ees teelõik, kus olla eriti tähelepanelik | 979 „Täristi“ – kõrgemad plastjooned, heli. (Kollane = ajutise liikluskorralduse ees.) |
+| 34 | **Kollane** täristi | A: ees ajutise liikluskorraldusega teelõik, olla eriti tähelepanelik | 979b. |
+| 35 | Tähispostid **kollaste** helkuritega | B: ohtlik teelõik | Valged = tavaline lõik; kollased = ohtlik lõik; sinised = mahasõit tallu/teega külgnevale alale. |
+| 36 | Pimedas otsid mahasõitu teega külgnevale alale – mille järgi? | A: sinise helkuriga tähispost | Kilomeetritähis näitab kaugust tee alguseni, ei aita. |
+| 37 | Mõlemal pool teed tähispostid siniste ristkujuliste helkuritega | B: talutee | Sinised helkurid tähistavad taluteed ja mahasõitu maanteelt taluteele/teega külgnevale alale. |
+| 38 | Peenike oranž-punane post valge triibuga | B: talvel tee äär ja lume all takistused | 995 „Markiirpost“ (abiks lumelükkajatele). Radade eraldamiseks = painduv püsttähis (laiem, 3 helkurriba). |

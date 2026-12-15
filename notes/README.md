@@ -6,4 +6,4 @@ Own summaries of the theory course + correct answers to the in-section practice 
 |---|---|---|
 | [01-liiklus-kui-susteem.md](01-liiklus-kui-susteem.md) | 1. Liiklus kui süsteem | 1.1–1.5 done (Kontrolltöö skipped per user) |
 | [02-foorid-ja-reguleerija.md](02-foorid-ja-reguleerija.md) | 2. Foorid ja reguleerija | 2.1–2.3 done (Kontrolltöö skipped per user) |
-| [03-liiklusmargid-ja-teemargised.md](03-liiklusmargid-ja-teemargised.md) | 3. Liiklusmärgid ja teemärgised | in progress (all liiklusmärgid groups + lisatahvlid done; teemärgised next) |
+| [03-liiklusmargid-ja-teemargised.md](03-liiklusmargid-ja-teemargised.md) | 3. Liiklusmärgid ja teemärgised | done (Kontrolltöö skipped) |
