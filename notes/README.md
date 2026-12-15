@@ -11,3 +11,4 @@ Own summaries of the theory course + correct answers to the in-section practice 
 | [05-loikumiste-labimine.md](05-loikumiste-labimine.md) | 5. Lõikumiste läbimine | done (Kontrolltöö skipped) |
 | [06-peatumine-ja-parkimine.md](06-peatumine-ja-parkimine.md) | 6. Peatumine ja parkimine | done (Kontrolltöö skipped) |
 | [07-moodasoit-moodumine-umberpoige.md](07-moodasoit-moodumine-umberpoige.md) | 7. Möödasõit, möödumine ja ümberpõige | done (Kontrolltöö skipped) |
+| [08-eri-liikluskord.md](08-eri-liikluskord.md) | 8. Eri liikluskord | done (Kontrolltöö skipped) |
