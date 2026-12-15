@@ -73,3 +73,96 @@
 | 18 | Mis on piiratud nähtavus? | Kurv/tõus, max kiirus ohtlik | |
 | 19 | Sõidurada = sõidurida? | Ei | |
 | 20 | Kerghaagis? | Täismass ≤ 750 kg | |
+
+## 1.2 Sõidukijuhi üldkohustused
+
+**Juhi seisund**
+- Juhtida tohib vaid tervena; keelatud: joove, väsimus/haigus, narkootikumid jms.
+- Alkohol: veres **< 0,2 ‰** (väljahingatavas õhus < 0,10 mg/l). Teisendus: mg/l × 2 = ‰ (0,5 mg/l = 1 ‰). 0,19 ‰ tohib, 0,2 ‰ ei tohi.
+- Ravimid: loe infolehte (tugevad valuvaigistid, köhavastased, krambivastased, silmaravimid).
+- Tervisetõend: kuni 65 a → 10 a; vanemad ja kutselised → 5 a. Kehtetu tõend = juhtimisõigus peatub (erand: tõend lõpeb ≤ 6 kuud enne juhiluba → võib kuni juhiloa lõpuni). Juhiloa märked (prillid) kohustuslikud.
+
+**Dokumendid**
+- Eesti juhiluba + Eestis reg. sõiduk → piisab isikut tõendavast dokumendist (ID-kaart, pass, juhiluba). Registreerimistunnistus ja kindlustuspoliis on andmebaasis.
+- Õpilane: isikutunnistus + õpingukaart (paber või e-).
+- Võõras auto, omanik pole kaasas → registreerimistunnistus (või koopia; volikirja ei nõuta). Kui oled kantud kasutajaks → ei pea.
+- Välismaa juhiluba / välismaal reg. sõiduk → dokumendid kaasa. Välismaale sõites poliis või roheline kaart.
+- Kehtiva liikluskindlustuseta sõita ei tohi.
+
+**Sõiduk ja turvavarustus**
+- Enne sõitu: aknad (ka küljeaknad!), peeglid, tuled, numbrid puhtad; reguleeri iste, peatugi (**ulatub pealaeni**), peeglid; turvavöö.
+- Juht vastutab sõiduki tehnilise seisukorra ja lisaseadmete (katuseboks) eest — mitte omanik/rendifirma/kindlustus.
+- Juht vastutab ka sõitjate turvavööde eest (trahv mõlemale). Laps: sobiv turvatool (pikkus, kaal).
+- Turvavööta lubatud: kirjalik arstitõend; töö peatustega iga ≤ 100 m (lubab, ei kohusta). **Jääteel turvavöö keelatud** (intervall ≥ 250 m).
+
+**Kohustused teiste ees**
+- Enne liikumist/manöövrit/seismajäämist veendu, et ei takista ega ohusta.
+- Pime jalakäija (valge kepp, juhtkoer): anna alati teed, ka väljaspool ülekäigurada.
+- Lapsed: ettearvamatud → kiirus, mis võimaldab peatuda. Buss ohutuledega + "Lasterühm" → ohutu kiirus. Lasterühma saatja märguanne (käsi üles) → jää seisma.
+
+**Mootorratas/mopeed** (B-loaga võib mopeedi juhtida): kõik rattad maas, mõlemad käed juhtraual (v.a märguanded), **kinnirihmatud motokiiver** (jalgrattakiiver ei sobi), tagaistmel **mitte nooremaid kui 12 a** ega kiivrita sõitjat.
+
+**Keelatud**: telefon käes (ka asulaväliselt, ka juhiabisüsteemidega); rääkida ainult vabakäega; sõnumid alles pärast parkimist. 50 km/h, 2 s pilk = 28 m pimesi. Juhtimist ei tohi üle anda õiguseta/joobes isikule (karistatakse mõlemat). Harjutada ainult sõidutunnis või kehtiva juhendajatunnistusega juhendajaga — muidu 1 a eksamikeeld.
+
+**Teeandmine**
+- = mitte takistada/ohustada; aeglusta varakult. Kui teine pidi järsult kiirust/suunda muutma → ei andnud teed.
+- Väljaspool ristmikku teele sõites anna teed **kõigile** (sõidukid + jalakäijad): õuealalt, parklast, teega külgnevalt alalt, **ühe-rajaliselt teelt mitmerajalisele**.
+- Teekatte hierarhia (kui märke pole): kattega > kruusa > pinnasetee. Madalamalt kõrgemale → anna teed kõigile.
+- Kõnniteele/peenrale sõites/ületades anna teed jalakäijale ja kergele sõidukile (esmalt vaata jalakäijaid).
+- Tagurdaja annab teed kõigile.
+- Vilkuriga sõidukid: sinine (alarmsõidukid, sireen pole vajalik) ja kollane (teehooldus, eriveod) → anna teed.
+- **Parema käe reegel**: samaliigiliste teede ristmik (pole foori ega märke) ja kõikjal, kus järjekord määramata (parkla). Kehtib ka jalgratturile.
+- **Tramm**: alati eesõigus (ka vasakult, ka rada vahetades), v.a kui trammi ees "Anna teed"/"Peatu ja anna teed". Anna teed trammi sisenejatele/väljujatele; sõitjate puudumisel võib edasi ohutu kiirusega.
+- **Peatusest väljuv D-kategooria ühissõiduk** (buss, troll, liinitakso, D1 marsruuttakso 8–16 kohta, ka **juhuvedu/ekskursioonibuss**): anna teed **ainult asulas ja max ≤ 50 km/h teel**. 70 km/h või väljaspool asulat → ei pea. Buss sõidab peatusse → jätka ohutu kiirusega.
+
+### Küsimused 1.2 (õiged vastused + selgitus)
+| # | Küsimus | Õige vastus | Selgitus |
+|---|---|---|---|
+| 1 | Oma auto, Eestis reg. — mis dokumendid? | Piisab isikut tõendavast (ID-kaart/pass/juhiluba) | kõik muu politsei andmebaasis |
+| 2 | Kas liikluskindlustuse poliis peab kaasas olema? | Ei | andmebaasis (välismaal: poliis/roheline kaart) |
+| 3 | Renditud/võõras auto, omanik pole kaasas — lisaks isikutõendile? | Ainult registreerimistunnistus (või koopia) | volikirja ei nõuta |
+| 4 | Kas tohib sõita kehtiva liikluskindlustuseta? | Ei | ka mitte "lähimasse kindlustusseltsi" — kindlustuse saab netis |
+| 5 | Valge kepiga jalakäija väljaspool ülekäigurada | Pime jalakäija — anna teed | igal pool |
+| 6 | Peatuses koolibuss (lasterühm) | Vali ohutu kiirus, laps võib tulla teele | koolibuss on ka ühissõiduk (asulas ≤50 anna teed väljasõidul) |
+| 7 | Millal anda teed koolibussist väljunud lastele? | Ainult lasterühma saatja märguandel | muidu jätka ohutu kiirusega |
+| 8 | Kas lasterühma saatjal on õigus liiklust reguleerida (anda peatumismärguanne)? | Jah |  |
+| 9 | Eesmised küljeaknad jääs — sõidu alustamine keelatud? | Jah | kõik vaatevälja aknad peavad olema puhtad |
+| 10 | Saabub oodatud sõnum sõidu ajal | Pargi ja loe | telefoni käes hoida keelatud ka vabakäega autos |
+| 11 | Kes vastutab sõiduki liiklusohutu seisukorra eest? | Juht | mitte omanik ega kindlustus |
+| 12 | Rendiauto katuseboks — kes kontrollib kinnitust? | Juht ise |  |
+| 13 | Peatugi kaela kõrgusel — õige? | Ei | peatugi peab ulatuma pealaeni |
+| 14 | Millal ei pea turvavööd kinnitama? | Kirjaliku arstitõendiga | turvapadjad ei asenda; õuealal peab |
+| 15 | Töö sagedaste peatustega, vahe ≤100 m — võib turvavöö lahti? | Jah | lubab, ei kohusta |
+| 16 | Juhiluba kehtib, tervisetõend mitte — tohib juhtida? | Ei | erand: tõend lõpeb ≤6 kuud enne juhiluba → võib kuni juhiloa lõpuni |
+| 17 | Kas juht vastutab juhtimise üleandmise eest õiguseta isikule? | Jah | trahv mõlemale (nt joobes tuttav) |
+| 18 | Asulaväliselt telefon ilma vabakäeta? | Ei | kõikidel teedel keelatud |
+| 19 | Telefon käes sõiduautot juhtides? | Ei, igal juhul keelatud | juhiabisüsteemid ei asenda juhti |
+| 20 | Kuidas teed anda õigesti? | Anna selgelt märku: aeglusta varakult/jää seisma | viimasel hetkel järsk pidurdus ≠ teeandmine |
+| 21 | Jalakäijad ülekäiguraja ääres | Aeglusta varakult, näita et annad teed |  |
+| 22 | Hilja aeglustasid, teine pidi järsult pidurdama — andsid teed? | Ei |  |
+| 23 | Jalakäijad astuvad trammile minekuks sõiduteele | Jää seisma, kui võid ohustada/takistada |  |
+| 24 | Peatuses tramm, sõitjaid pole — võib edasi? | Jah, ohutu kiirusega | ei pea ootama uste sulgumist |
+| 25 | Trammi ja auto teed lõikuvad (märke pole) | Trammijuhil eesõigus | erand: trammi ees Anna teed / Peatu ja anna teed |
+| 26 | Asulas ≤50 km/h: anda teed peatusest lahkuvale juhuvedu bussile (ekskursioonibuss)? | **Jah** (eksisin: Ei) | ühissõiduk hõlmab ka juhuvedu bussi |
+| 27 | Trammitee ületamine väljaspool ristmikku — kes annab teed? | Alati autojuht | erand: trammi ees Anna teed märk |
+| 28 | Peatusest väljuv D-kat ühissõiduk — millal anda teed? | Ainult asulateel, kus max ≤ 50 km/h | D = buss, troll, liinitakso |
+| 29 | Asulas 70 km/h tee, buss tahab peatusest lahkuda | Võid kasutada eesõigust (veendu ohutuses) | bussil eesõigus ainult ≤50 asulas |
+| 30 | D1 marsruuttakso lahkub peatusest, oled väljaspool asulat (asula lõpu märk) | **Ei** (eksisin: Jah) | väljaspool asulat ei pea, sõltumata kiiruspiirangust |
+| 31 | D1 marsruuttakso, asula algus läbitud (50) | Jah | D1 = 8–16 kohta, kuulub D alla |
+| 32 | Asulas 50, buss sõidab peatusse (parem suunatuli) | Vali ohutu kiirus, jätka | seisma jääma ei pea "igaks juhuks"; ohud: jalakäija bussi tagant |
+| 33 | Sõidad peenrale, seal jalakäija — anna teed? | Jah | ka jalgratturile, robotliikurile |
+| 34 | Peenrale, seal jalgrattur — anna teed? | Jah |  |
+| 35 | Tagurdad, tagant jalakäija — kes annab teed? | Sina | tagurdaja annab teed kõigile |
+| 36 | Teega külgnevalt alalt paremale, vasakult jalgrattur | Sina annad teed | kõigile |
+| 37 | Ületad kõnniteed, seal jalakäija — anna teed? | Jah |  |
+| 38 | Teega külgnevalt alalt üle kõnnitee — millele esmalt tähelepanu? | Kõnnitee jalakäijatele | nemad tulevad esimesena |
+| 39 | Pinnaseteelt kattega teele | Anna teed sõidukitele JA jalakäijatele |  |
+| 40 | Ühe-rajaliselt teelt mitmerajalisele, sinine auto paremal-vasakul | Anna teed sinisele | pole ristmik → parema käe reegel ei kehti |
+| 41 | Jalakäijale teed andma: teega külgnevalt alalt / pinnaseteelt kattega teele? | Mõlemal juhul |  |
+| 42 | Parklast teele | Anna teed sõidukitele ja jalakäijatele | kõigile, igast suunast |
+| 43 | Kolm autot lahkuvad samal ajal parklas | Parema käe reegel (anna teed paremalt tulevale — sinine) | kui järjekord määramata |
+| 44 | Parklas: punane otse, sinine paremalt pöörab (märke pole) | Anna teed sinisele | parema käe reegel kehtib ka parklas |
+| 45 | Sama, aga sinise ees "Anna teed" märk | Kasuta eesõigust (veendu ohutuses) | märk määrab järjekorra |
+| 46 | Sinise vilkuriga operatiivsõiduk — millal anda teed? | Igal juhul (ka ilma sireenita) | sireen on vaid tähelepanuks |
+| 47 | Kollase vilkuriga teepesumasin — anda teed? | Jah | võib eirata osa reegleid (nt vastassuunavöönd) |
+| 48 | Millistel sõidukitel kollased vilkurid? | Teehooldussõidukid (traktor, lumesahk, teepesur, teeehitus); ka eriveo sõiduk ja saateautod | mitte kuller/takso |
