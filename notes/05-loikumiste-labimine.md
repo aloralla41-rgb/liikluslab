@@ -161,3 +161,50 @@ Teekond ristub teiste liiklejatega: ristmik, ülekäigurada, jalgrattatee, raudt
 | 20 | Punane möödus reguleeritud ülekäigurajast (roheline), ees ristmik ilma foori/märkideta; kollane paremalt | C – ei | Foor kehtis ainult ülekäigurajal. Ristmikul parema käe reegel -> anna kollasele teed. |
 | 21 | Neli autot korraga igast suunast samaliigiliste ristmikul – kuidas ohutum? | B – ootan, kuni esimene auto lahkub | Juriidiliselt tupikolukord (punane annab teed sinisele, sinine kollasele, kollane rohelisele...). Ära ole „julge“; sõida, kui olukord ettearvatav. |
 | 22 | Foto: punane teeb vasakpöörde mööda eraldi haru; vastutulija (must) pöörab paremale ohutussaarega eraldatud harule, harud ühinevad | A – jah | Vasakpöördel anna teed vastutulijale, kes sõidab otse/pöörab paremale. Liikumisteed ristuvad ristmikult väljudes -> parema käe reegel, must paremal. Kui mustal oleks „Anna teed“, eesõigus muutuks. |
+
+#### 5.2.2.2 Eriliigiliste teede ristmik
+- Alati on sõidueesõigusega tee: eesõigusmärgid või erinev kattetüüp. Hoiatusmärk „Lõikumine kõrvalteega“ = lähened mööda peateed.
+- „Anna teed“ ees: anna teed lõikuval (eesõigusega) teel sõitjale – otse või pöörates. Vasak-/tagasipöördel anna teed ka vastutulijale.
+- Märk „Peatee“ -> peatee. Peatee võib muuta suunda (lisateatetahvel näitab suunda).
+- **Peateel lähenedes on sul eesõigus sõltumata edasisest suunast** (otse, parem, vasak, tagasi). Vasakpöördel peateel kõrvalteelt tulijale teed ei anna. Sama, kui peatee suund muutub.
+- Peateel sina, tramm kõrvalteel („Anna teed“) -> **sinul** eesõigus.
+- Kõrvalteel: anna teed kõigile peateel lähenejatele, nende sõidusuunast sõltumata.
+- **Võrdsetes tingimustes** (mõlemad peateel või mõlemad kõrvalteel) -> **parema käe reegel**. Nt peatee pöörab: sina ja sinine mõlemad peateel, sinine paremal -> anna teed. Järjekord: peatee auto -> paremal olev -> sina.
+- Tramm: kui sina ja tramm võrdsetes tingimustes (mõlemad „Anna teed“ või mõlemad peateel) -> trammil eesõigus ka vasakule pöörates. Tramm annab teed ainult siis, kui tema ees „Anna teed“ ja sinu ees mitte.
+
+##### 5.2.2.2 Küsimused (33)
+| # | Küsimus (lühidalt) | Õige vastus | Selgitus |
+|---|---|---|---|
+| 1 | Kattega tee lõikub kruusateega, märke pole – peatee? | A – kattega tee | Kõvakattega teel liiklus intensiivsem -> peatee kruusatee suhtes. |
+| 2 | Kruusatee lõikub pinnasteega, märke pole – peatee? | A – kruusatee | Pinnastee = katteta tee (kinnitambitud pinnas); kruusateel liiklus intensiivsem -> peatee. |
+| 3 | Asfalttee lõikub kivisillutisega teega, märke pole – peatee? | C – peateed pole, parema käe reegel | Mõlemad kõvakate -> samaliigilised. |
+| 4 | Punane kruusateel, sinine kiviparketiga teel (vasakult) | A – jah, annan teed | Kiviparkett = kattega tee = peatee kruusatee suhtes; punane kõrvalteel. |
+| 5 | Punane asfaltteel pöörab vasakule pinnasteele; paremalt kruusateelt sinine, pinnasteelt kollane | C – kasutan eesõigust, pööran | Kattega tee on peatee kruusa-/pinnastee suhtes -> punasel eesõigus. |
+| 6 | Punane munakivisillutisega teel, sinine kruusateel | B – ei pea | Munakivisillutis = kattega tee = peatee kruusatee suhtes. |
+| 7 | Millal on lõikuvad teed eriliigilised? | A – kui seda näitavad eesõigusmärgid | „Peatee“/„Anna teed“ -> peatee + kõrvaltee. Asfalt + munakivi = samaliigilised. Trammitee, valgustus, eraldusriba jms ei anna peatee staatust. |
+| 8 | Hoiatusmärk „Lõikumine kõrvalteega“ (kolmnurk, peatee + kõrvaltee) – oled peateel? | A – jah | Sinul eesõigus, kuid veendu, et kõrvaltee juhid näevad ja annavad teed. |
+| 9 | Punane „Anna teed“ ees; peateel sinine (vasakult) ja kollane (paremalt) | A – annan teed mõlemale | „Anna teed“ -> anna teed kõigile lõikuval teel sõitvatele juhtidele. |
+| 10 | Punane „Anna teed“ ees pöörab vasakule; vastu tramm, peateel sinine | C – mõlemale | Vasakpöördel vastutulijale (tramm); „Anna teed“ -> sinisel eesõigus. |
+| 11 | Punane „Anna teed“ ees otse; vastassuunast tramm pöörab (lõikab punase tee); peateel mootorratas | C – mõlemale | „Anna teed“ -> mootorratturil eesõigus. Kui sõita lubatud samaaegselt autol ja trammil (võrdsed tingimused) -> trammil eesõigus. |
+| 12 | Punane „Anna teed“ ees; peateel jalgrattur | A – annan jalgratturile teed | „Anna teed“ kehtib kõigi lõikuval teel sõitvate juhtide suhtes, ka jalgratturi (mitte ainult mootorsõidukid). |
+| 13 | Punane „Anna teed“ ees; peateel sinine teeb tagasipöörde | A – annan tagasipöörajale teed | „Anna teed“ -> anna teed sõltumata teise suunast (otse, parem, vasak, tagasi). |
+| 14 | Lõikuval teel kaks ühesuunalist sõiduteed (eraldusriba), mõlema ees „Anna teed“; sinine lähemal, kollane kaugemal | B – annan sinisele teed, sõidan eraldusriba katkestusse ja annan teed kollasele | Mõlemad on eesõigusega; lai eraldusriba – katkestuses seistes ei takista liiklust. |
+| 15 | Foor vilgub kollaselt, punase ees „Peatu ja anna teed“; punane pöörab vasakule, vastu sinine | A – jään stoppjoone ees seisma ja annan vastutulijale teed | Vilkuv kollane = foor välja lülitatud -> lähtu eesõigusmärkidest (STOP: alati peatu). Vasakpöördel anna teed vastutulijale. |
+| 16 | Punane („Anna teed“) pöörab vasakule ühesuunalisele teele; vastu sinine pöörab paremale samale teele | C – annan sinisele teed, siis võin pöörata kas parem- või vasakpoolsele rajale | Mõlemad võivad rada valida; sinisel eesõigus (vasakpööraja annab vastutulijale teed). |
+| 17 | Punase ees „Anna teed“, vastutuleva ees „Peatu ja anna teed“; punane pöörab vasakule | B – vastutulijal | Märkidel sama mõte; STOP kasutatakse piiratud nähtavusega kohtades. Vasakpöördel anna teed vastutulijale – ei sõltu märgi tüübist. |
+| 18 | Punane peateel pöörab vasakule; vastu tramm (peateel); sinine kõrvalteel („Anna teed“) | B – ainult trammile | Sinine kõrvalteel -> ei anna teed. Vasakpöördel anna teed vastutulijale = tramm. |
+| 19 | Punane peateel pöörab vasakule; tramm vasakult kõrvalteelt („Anna teed“), kollane paremalt kõrvalteelt | C – mitte kellelegi | Trammil tavaliselt eesõigus, aga mitte „Anna teed“ märgi korral. Peateel sinul eesõigus. |
+| 20 | Peatee pöörab (lisatahvel: alt paremale); punane peateel sõidab otse (lahkub peateelt), sinine peateel paremalt pöörab vasakule (jätkab peateel) | A – annan sinisele teed | Mõlemad lähenesid mööda peateed -> võrdsed -> parema käe reegel; sinine paremal. Kas lahkud peateelt või jätkad, ei loe. |
+| 21 | Peatee pöörab vasakule (tahvel); punane peateel pöörab vasakule; elektritõukeratas tuleb vasakpoolselt harult (ka peatee) | A – teil | Mõlemad peateel -> parema käe reegel; tõukeratas vasakul. |
+| 22 | Peatee pöörab alt vasakule; punane peateel sõidab otse; veoauto vasakult (peateel); sõiduauto paremalt kõrvalteelt („Anna teed“) | C – mitte kellelegi | Sõiduauto kõrvalteel. Veok ja punane mõlemad peateel -> parema käe reegel, punane veokist paremal. |
+| 23 | Peatee pöörab alt paremale; punane peateel pöörab vasakule; tramm vasakult kõrvalteelt; sinine paremalt peateel | A – ainult sinisele | Tramm kõrvalteel (seal „Anna teed“, joonisel ei näe – eelda, et kõrvalteel on märk) annab teed. Punane ja sinine mõlemad peateel -> parema käe reegel. Edasine sõidusuund ei loe. |
+| 24 | Peatee pöörab alt paremale; punane peateel pöörab vasakule; veok paremalt peateel; sinine vastu kõrvalteelt | A – ainult veoautole | Sinine kõrvalteel annab teed kõigile. Punane ja veok mõlemad peateel -> parema käe reegel, veok paremal. |
+| 25 | Punane peateel (tahvel: peatee pöörab paremale) pöörab vasakule (lahkub peateelt); vastu sinine kõrvalteelt | B – veendun ohutuses ja pööran, kasutades eesõigust | Kõrvalteel tulija annab teed peateel lähenejale, sõltumata sinu edasisest suunast. |
+| 26 | Peatee pöörab alt paremale; punane peateel otse; elektritõukeratas paremalt peateel | A – annan elektritõukerattale teed | Mõlemad peateel -> parema käe reegel; tõukeratas on sõiduk, juht on sõidukijuht. |
+| 27 | Punane kõrvalteel („Anna teed“ + tahvel), otse; veok peateel (vasakult); kollane kõrvalteel paremalt („Anna teed“) | C – mõlemale | Veok peateel. Punane ja kollane mõlemad kõrvalteel -> võrdsed -> parema käe reegel, kollane paremal. |
+| 28 | Foor ei tööta; punane kõrvalteel („Anna teed“ + tahvel) pöörab vasakule; veok peateel; kollane kõrvalteel paremalt | B – mõlemale | Foor ei tööta -> lähtu märkidest. Veok peateel; kollane võrdne ja paremal -> parema käe reegel. |
+| 29 ❗ | Punane pinnasteel (enne ristmikku asfaltlõik), „Anna teed“; asfalttee (peatee) lilla ja sinine; kollane pinnasteel vastas („Peatu ja anna teed“, paremal) | B – annan teed kõigile, sõidan viimasena (esialgu vastasin C) | Märke ainult kõrvalteedel, peatee suuna märke pole – asfalttee on peatee. Lilla ja sinine peateel -> esimesena (suunast sõltumata). Punane ja kollane: „Anna teed“ ja STOP võrdväärsed -> parema käe reegel -> kollane enne, punane viimasena. Asfaltlõik pinnasteel ei muuda staatust. |
+| 30 | Punane „Anna teed“; vasakult sinine „Peatu ja anna teed“; peateel mootorratas (paremalt) ja veok (vastas), osadel märkidel tahvel puudub | B – mootorrattale ja veoautole | Peatee ja STOP märgid tuntavad ka tagant. Veok ja moto peateel -> esimesena. Punane ja sinine võrdsed -> parema käe reegel, sinine vasakul -> punane enne sinist. |
+| 31 ❗ | Punase ees „Anna teed“ + „Sõit ühesuunalisele teele“; mopeed tuleb ühesuunalisel teel vastu sõidusuunda | A – jah, olen kohustatud (esialgu vastasin B) | Märgid pole omavahel seotud. „Anna teed“ kohustab andma teed lõikuval teel sõitjale **igal juhul** – ka kui ta sõidab vales suunas. |
+| 32 | Foto (sama kui 5.2.2.1 Q22), aga mustal parempöörajal on „Anna teed“ (+ haikalahambad) | B – ei | Mustal „Anna teed“ -> punasel eesõigus. Ilma märgita kehtiks parema käe reegel (anna teed). |
+| 33 | Punane kõrvalteel „Anna teed“ + ajutised märgid (umbtee 300 m, ümbersõidu suund); peateel sinine ja kollane | C – annan teed sinisele ja kollasele | Ajutine märk tühistab alalise märgi nõuded **ainult vastuolu korral**; siin vastuolu pole -> kehtivad kõik märgid. |
