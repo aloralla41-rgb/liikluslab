@@ -280,3 +280,140 @@ Tähistavad ala (teevõrku), kus kehtivad märgil kujutatud märgid → ei pea i
 | 62 | Märk 389: „ALA 30“ ülal + läbikriipsutatud parkimiskeelu ala all | A: ainult see, et parkimiskeelu ala lõppes | Algas 30 km/h ala – kiirendada alles ala lõpumärgist; ristmik ei lõpeta. |
 
 Keelumärkide küsimused: 62, vigu 3 (nr 38, 50, 52), kõik parandatud. Punaseid palle ei jäänud.
+
+## 3.1.5 Kohustusmärgid (4. rühm, numbrid 4…)
+Ümmargused, sinine taust, valged kirjed. Kohustavad sõitma mingis suunas või näitavad, kellele liikumine lubatud.
+- **Kohustuslik sõidusuund**: üks suund või valik (nt **418** = paremale või vasakule). **Vasakpööret lubav märk lubab ka tagasipööret** (nt **417** = otse, vasakule, tagasi).
+- Noole kuju: täisnurkne/kohe pöörduv nool → märk vahetult selle ristmiku ees, kus pöörata; kaarega nool → märk ristmikust eemal, pööre tuleb hiljem.
+- Kehtivad (nagu „miinus üks“) **ainult selle sõiduteede lõikumisala kohta, mille ette pandud**.
+- **„Kohustuslik sõidusuund otse“ väljaspool ristmikku** → kehtib järgmise ristmikuni; EI keela **parempööret** parklasse, puhkekohta, teega külgnevale alale (vasakpööre sinna keelatud – ületaks vastassuunda).
+- **„Ringliiklus“** – näitab ainult kohustuslikku sõidusuunda ringristmikul, **EI näita teeandmiskohustust**. Kui koos „Anna teed“ → anna teed. Kui „Anna teed“ pole → parema käe reegel (Eestis haruldane).
+- Käsiraamat 41x: **412, 414, 418** → pööre ei ole kohe märgi taga, vaid mõningal kaugusel. **411 „Kohustuslik sõidusuund otse“** mõjualas: vasak- ja tagasipöörde lubamiseks märk **531 „Sõidurajad ja -suunad“**; ainult tagasipöörde lubamiseks (vasak keelatud) märk **551 „Tagasipöörde koht“**.
+- **421–423 Ümberpõike suund** – põika takistusest mööda noole näidatud poolelt (nt ohutussaartel). Sama tähendus: **kollastest lampidest nool** (ajutine, teetööd; võib olla sõidukil/haagisel).
+- **424 Ringliiklus** – sõida ringil noolte suunas; eesõigust ei anna. Eesõigusmärkideta → parema käe reegel; ringi ees 221 „Anna teed“ → eesõigus **ringil olijal**.
+- **431 Jalgrattatee / 441 lõpp** – ainult jalgratas, kergliikurid (kerge sõiduk). Jalakäija võib, kui liiklustihedus lubab, aga ei tohi takistada.
+- **432 Jalgtee / 442 lõpp** – ainult jalakäijad; **kergliikur** võib jalakäijaid takistamata.
+- **433–435 Jalgratta- ja jalgtee / 443–445 lõpp** – jalakäijad + kergliikurisõidukid. 433/434 (eraldatud) näitavad, kummal poolel kumbki; **kergliikur võib mõlemal poolel**; jalakäija võib rattapoolel, kui ei takista. **435 – ühiskasutus**: jalgrattur/kergliikur ei tohi jalakäijat ohtu seada.
+- **436 Ratsatee / 446 lõpp**. **437 Mootorsaanitee / 447 lõpp**.
+- **438 Lumeketid / 448 lõpp** – ketid vähemalt **kahel mootorsõiduki veoratlal**; kehtib lähima ristmikuni, selle puudumisel märgini 448 või lisatahvli 821 „Mõjuala“ kauguseni.
+- **451 Vähim kiirus / 452 lõpp** – sõida näidatud või suurema kiirusega. Kehtib lähima ristmikuni, selle puudumisel asula lõpuni, lisatahvli kauguseni, teise 451 märgini või 452-ni. **452 taastab enne 451 kehtinud piirangu.**
+- **461 Ohtliku veosega sõidu suund** – ohtliku veosega sõiduki kohustuslik suund (kõverdatud nool → pööre hiljem).
+
+### Küsimused 3.1.5 Kohustusmärgid (õiged vastused + selgitus)
+| # | Küsimus | Õige | Selgitus |
+|---|---|---|---|
+| 1 | Kaks lõikumisala – kus kehtib „Kohustuslik sõidusuund“ ristmiku ees? | A: esimesel | Ainult selle lõikumisala kohta, mille ette pandud. |
+| 2 | „Otse“ eraldusribaga ristmiku ees; a=otse, b=vasak 2. lõikumisalal, c=tagasipööre 1. alal | B: a ja b | Kehtib kuni eraldusribani. |
+| 3 | Foto: „otse või paremale“ trammiteega ristmikul; a=vasak kohe, b=otse ja hiljem tagasipööre | B: noole b suunas | Vasak/tagasipööre keelatud vaid a suunas. Trammitee ületamine pole keelatud ega pea ootama, kuni trammid ei sõida (aga ära jää trammiteele seisma). |
+| 4 | Kohustusmärk **oranžide triipudega läbi kriipsutatud** | A: kõigis suundades | **Oranžide triipudega läbikriipsutatud märk või selle osa EI KEHTI.** |
+| 5 | „Otse“ (väljaspool ristmikku) – kas paremale parklasse? | A: jah | 411 ei keela parempööret parklasse, puhkekohta, teega külgnevale alale. |
+| 6 | Sama – kas tagasi pöörata parkla sissesõidul? | B: ei | Väljaspool ristmikku pandud 411 kehtib järgmise ristmikuni (parkla väljasõit ei ole ristmik). Tagasipööre keelatud parkla juures, lubatud eesoleval ristmikul. |
+| 7 | „Vasakule“ ristmiku ees | B: vasakule või tagasi | Kus vasakpööre lubatud, seal ka tagasipööre. |
+| 8 | „Otse või vasakule“ | C: otse, vasakule ja tagasi | (sama reegel) |
+| 9 | Kaardus nool üles-vasakule (414) | B: vasakule ja tagasi | Sama tähendus mis „vasakule“, aga paigaldatakse ristmikust teatud kaugusel. |
+| 10 | „Ümberpõike suund“ takistusel; a vasakult, b paremalt | A: noole a suunas (märgi näidatud pool) | Kohustuslik (mitte soovituslik) ümberpõike suund; otse keelatud. |
+| 11 | Mõjualamärk „ALA“ + jalgrattatee – kas autoga otse? | C: ei | Jalgrattateel tohivad liikuda jalgratturid, kergliikurijuhid (nt elektritõukeratas) **ja mopeedijuhid**. Autoga mitte. |
+| 12 | „ALA“ + jalakäijad (täiskasvanu ja laps) | A: ei | „Jalakäiguala“ – autoga liikumine keelatud. |
+| 13 | Lumekettide märk teel (sõiduauto, veok) | A: kõigil mootorsõidukitel lumeketid | Lumistel teedel, kus talverehvid ei taga haardumist. |
+| 14 | Lumekettide märk | B: vähemalt kahel **vedaval** rattal | Esivedu → esirattad; tagavedu → tagarattad. |
+| 15 | Sinine ring „40“ | A: sõita vähemalt 40 km/h | „Vähim kiirus“; võib olla ühe raja kohal → kehtib sellele rajale. Soovituslik kiirus on teine (ruudukujuline) märk. |
+| 16 | Sinine „30“ (vähim kiirus) – mõjuala? | B: kuni lähima ristmikuni | Puudumisel „Asula lõpp“ või „Vähima kiiruse lõpp“. |
+| 17 | Oranž veok + parempöörde nool | B: ohtlikke aineid vedavale sõidukile | Oranž = ohtlik veos (461 Ohtliku veosega sõidu suund). |
+
+Kohustusmärkide küsimused: 17, kõik õiged esimesel korral.
+
+## 3.1.6 Osutusmärgid (5. rühm, numbrid 5…)
+Erineva kuju ja värviga; kehtestavad liikluskorra ja osutavad objektidele.
+- **Ühesuunaline liiklus**: vastassuunda pole, võib sõita igal rajal. **Vasakpööre vasakpoolselt rajalt**, **tagasipööre keelatud**. Ka kui ühesuunaline tee lõpeb ristmikul – vasakpöördeks vasak rada, tagasi ei tohi. Ühesuunaline võib olla ka ainult sõidutee (eraldusribaga tee = kaks ühesuunalist sõiduteed).
+- **Sissesõit ühesuunalisele teele** (ristuva ühesuunalise tee märgid): nool näitab ainult ühesuunalise liikluse suunda, MITTE kohustuslikku sõidusuunda. Keelatud vaid vastu voolu (nt parempööre), muud suunad (ka tagasipööre) lubatud.
+- **Ühissõidukirada (bussirada)**: 2 märki – uus (buss küljelt) ja vana (buss eest), sama tähendus. Paremal pool teed → parempoolne rada on ühissõidukirada; lisaks lai märgistusjoon + „BUS“. **Ristmik lõpetab** ühissõidukiraja; kui enne ristmikku – vastav lõpumärk + sageli katkendjoon. Tavaautoga reeglina sõita ei tohi.
+- Märk: vastassuunas ainult üks rada ja see on ühissõidukirada → **tagasipööre keelatud** (satuksid bussirajale).
+- Märk enne ristmikku: ristuval teel pärisuunas ainult ühissõidukirada (nool bussi ees näitab raja suunda) → sinna pöörata ei tohi, **v.a elektrisõidukiga**.
+- **„Sõidurajad ja -suunad“** (531 jt):
+  - **Ristmiku/lõikumise ees** (ka nt tankla sissesõidu ees) → **kohustuslik sõidusuund igalt rajalt**; kehtib **kogu ristmikule/lõikumisele** (sõltumata lõikumisalade arvust). Nt parempoolne rada pöörab tanklasse → sellelt otse foorini ei tohi.
+  - Vasakpööret lubav → lubab ka tagasipööret, aga **tagasipööre ainult äärmiselt vasakpoolselt rajalt**.
+  - **Muus kohas** → näitab lihtsalt radade arvu; ei keela pöörete tegemist.
+  - Võivad näidata ringristmiku suundi, raja lõppemist, raja lisandumist.
+  - **Taust**: asulas **valge taust, mustad nooled**; asulaväliselt **sinine taust, valged nooled** (vihje, kas oled asulas!).
+- **„Tagasipöörde koht“** – ainult sinine taust; lubab AINULT tagasipööret (mitte vasakpööret).
+- **Elektrooniline raja märk** (tunnelid, Tallinnas muutsuunaliiklus): roheline allanool = rada avatud; punane rist = ei tohi kasutada.
+- **„Ootekoht“** – koht, kus sõidutee laiem ja saab seisma jääda, et vastutulijale teed anda; **eesõigust ei sätesta**. Lai vastutulija → mõistlik peatuda.
+- **„Asula“** → asula liikluskord: 50 km/h, min pikivahe **2 s**, võib sõita igal pärisuunalisel rajal jne.
+- **„Asula lõpp“/asulaväline liikluskord** → 90 km/h, min pikivahe **3 s**, vasak rada ainult möödumiseks/möödasõiduks jne.
+- **„Õueala“** → eri liikluskord: max **20 km/h**, jalakäijal igal pool eesõigus.
+
+### Käsiraamat: osutusmärgid
+- **511 Kiirtee / 512 Kiirtee lõpp** – kiirtee liikluskorra algus/lõpp.
+- **521 Ühesuunaline tee / 522 lõpp** – ühesuunaline tee või sõidutee; vasakpööre vasakult rajalt, tagasipööre keelatud.
+- **523, 524 Sõit ühesuunalisele teele** – ees lõikumine ühesuunalisega; pööre vastu voolu keelatud.
+- **525a Ühissõidukirada / 526a lõpp** – pärisuunaline; kehtib raja kohal; tee paremal → parempoolsel rajal. Kehtib **lähima ristmikuni või 526a-ni**; lõpetab ka **katkendjoon 923c**.
+- **527a Ühissõidukirajaga tee / 528a lõpp** – (vastassuunas ühissõidukirada).
+- **529a, 529c Sõit ühissõidukirajaga teele** – nooled näitavad bussiraja ja muu voo suunda.
+- **525b Ühissõiduki- ja jalgrattarada / 526b lõpp** – ühissõidukid, **jalgrattad, kergliikurid, pisimopeedid, kaherattalised mopeedid**; kehtib lähima ristmikuni või 526b-ni.
+- **527b / 528b Ühissõiduki- ja jalgrattarajaga tee (lõpp)** – vastassuunas rada ühissõidukitele ja kergetele sõidukitele. **529b, 529d** – sõit sellisele teele.
+- **53 Sõidurajad ja -suunad** (käsiraamat): ajutisel märgil mustad nooled **kollasel** taustal. Nooltele võivad olla kantud teised märgid/sümbolid (nt umbtee).
+- **531** sõidusuunad radade kaupa ristmikul/lõikumisel; **534** sõidusuund raja kohal oleval rajal; **532a/b** – kõrvalt suubuvale voole **on** eraldi rada; **533a/b** – kõrvalt suubuvale voole **ei ole** eraldi rada.
+- **535** – suunad radadel 3+ rajaga teel, kus päri- ja vastassuunas erinev arv radu.
+- **536a/b** – lisaraja või aeglustusraja algus; **536c** – ühest kohast algab kaks lisarada/aeglustusrada.
+- **537a/b** – sõiduraja või kiirendusraja lõpp; paigaldatakse **50 m enne** kitsenemise algust.
+- **538 Sõidurada avatud / 539 Sõidurada suletud** – raja kohal.
+- **551 Tagasipöörde koht** – nt eraldusriba katkestuskohas; ainult tagasipööre, **vasakpööre keelatud**; ainult sinine taust.
+- **541a Bussi-/trollipeatus** (all: peatuse nimi, liinid; A = autobuss – vananenud, **B = buss – uus**, **T = trollibuss**). **541b Trammipeatus**. **542 Taksopeatus**.
+- **543, 544 Ülekäigurada** – tähistab **reguleerimata** ülekäigurada.
+- **545, 546 Käigutunnel**. **547, 548 Käigusild**. **549 Ülekäik** – jalakäijate **raudteeülekäigukoht**.
+- **552a, 553, 554 Umbtee** – läbisõiduvõimaluseta tee. Variant: läbisõit ainult jalgrattal, tasakaaluliikuril, pisimopeedil ja mopeedil. **552b Umbtee ja jalgrattatee** – kergetele sõidukitele jätkub jalgrattatee/läbisõit.
+- **555 Ootekoht** – kitsal teel koht vastutuleva sõiduki läbilaskmiseks.
+- **556 Sobiv kiirus** – suurim **soovitatav** kiirus heade tee- ja ilmaolude korral; kehtib lähima ristmikuni või lisatahvli 821 kauguseni; koos hoiatusmärgiga – kogu ohtliku lõigu kohta.
+- **557 Lõikuv jalgrattatee** – lõikumine jalgratta-/jalgratta- ja jalgtee/jalgrattarajaga.
+- **558 Hädapeatuskoht** – ohutu hädapeatus (tunnel, 2+1 tee).
+- **559a, 559b Automaatkontroll** – kaameraga kiiruskontroll. **559c, 559d Videovalve** (korraldaja nimi/vapp/logo).
+- **561 Muutsuunaliiklus / 562 lõpp** – ühe/mitme raja suund võib muutuda; jälgi suunamuutefoori ning märke 538/539.
+- **563 Sõit muutsuunaliiklusega teele** – pöörates vali **parempoolne rada**; vasakpoolsetele alles siis, kui oled veendunud, et need on pärisuunale avatud.
+- **571 Asula** (50 km/h, pikivahe ≥2 s, sõita igal pärisuunalisel rajal). **572 Asula lõpp** (90 km/h, pikivahe ≥3 s, vasak rada ainult möödasõiduks/möödumiseks). **573 Õueala / 574 Õueala lõpp**.
+- **575/575a Parkla**. **575b „Pargi ja reisi“** – jäta auto, istu ümber ühissõidukile. **575c Teeninduskoha parkla** (sümbol paremas all nurgas, nt rannaparkla). **575d** – ainult **puudega inimese parkimiskaardiga**. **575e** – elektriautode parkimiskoht. **575g** – ainult märgil nimetatud isik/sõiduk. **575h Lühiajalise parkimise piirkond** (märgistus 936, märgil tingimused).
+- **576 Parkimiskord**. **577 Parkimiskestus** – max kestus; **parkimiskell kohustuslik** (algus nähtav).
+- **578a Tasuline parkimine** (ööpäevaringne või teatud ajal) / **578b lõpp**.
+- **579 Sõiduki sundteisaldus** – rikkumisel võidakse auto teisaldada tasulisse parklasse.
+- **581 Tunnel / 582 Tunneli lõpp** – tunneli liikluskord. **583 Tööstuspiirkond. 584a Prügimägi. 584b Ohtlike ainete hoidla.**
+- **585a Parvlaevasadam, 585b Kaubasadam, 585c Jahisadam. 586a Lennujaam, 586b Bussijaam, 586c Raudteejaam.**
+- **591 Stoppjoonemärk** – seismajäämise koht **keelava fooritule või reguleerija märguande korral**; dubleerib märgistust 941 „Stoppjoon“ ja asendab seda, kui märgistus kulunud/lume all.
+- **592a** liiklusreegli/nõude meeldetuletus. **592b Liikluskord** – riigi max kiirused asulas/väljas + tulede kasutamise kohustus ööpäev läbi. **592c Riigipiir. 592d Piirivöönd / 592e lõpp.**
+- **593 Tee haldamisega seotud tähis** – nt 1 km kalibreerimislõigu algus/lõpp. **594 Liikluskorralduse muudatus. 595a/b/c** ajutise liikluskorralduse teave / teostajad / tööliik. **596 Liiklusteave. 597 Parkimisautomaat.**
+- **598 Sõiduradade liitumiskoht** – reastu jätkuvale rajale **kordamööda** (vöökoht), mitte viimasel hetkel. Lõppeval rajal: kui eessõitja reastub, lase üks sõiduk mööda, siis reastu ise.
+
+### Küsimused 3.1.6 Osutusmärgid (õiged vastused + selgitus)
+| # | Küsimus | Õige | Selgitus |
+|---|---|---|---|
+| 1 | Sinine märk, valge üles-nool punase kaldkriipsuga (ristmiku ees) | C: lõpeb ühesuunalise liiklusega tee | „Ühesuunalise tee lõpp“ – jätkata võib, aga tekib vastassuuna liiklus. |
+| 2 | Ristkülikukujuline sinine nool vasakule „Anna teed“ kohal – kohustuslik suund? | B: ei, näitab lõikumist ühesuunalise teega ja selle suunda | Ei kohusta pöörama; võib otse, tagasi jne. Keelatud vaid vastu voolu (antud juhul paremale). |
+| 3 | Ristuv ühesuunaline tee (vasakult paremale); a=paremale, b=otse, c=vasakule, d=tagasi | B: a, b ja d | Keelatud vaid vasakpööre (vastu voolu). |
+| 4 | Oled ühesuunalisel teel (lõpeb ristmikul), parem rada, STOP; ristuv ühesuunaline vasakult paremale | B: a (paremale) ja b (otse) | Vasakule ega tagasi ei tohi (vastu voolu; ühesuunalisel vasakpööre vasakult rajalt). |
+| 5 | Ühissõidukiraja märk tee paremal | A: parempoolne rada on ühissõidukirada | Ristkülikmärk teest paremal → kehtib parempoolsele rajale. Bussi otsevaade = vana standard. |
+| 6 | Bussirada enne ristmikku, pärast ristmikku märke pole – millisel rajal tohib sisepõlemismootoriga auto sõita? | C: mõlemal | Ühissõidukiraja lõpetab ristmik, märgistus ja/või märk. |
+| 7 | Punane auto parempoolsel (pidevjoonega eraldatud) rajal, raja kohal parempöörde nool | A: pärast rohelist ainult paremale | „Sõidurajad ja -suunad“ – raja suund on ainus lubatud. |
+| 8 | „Sõidurajad ja -suunad“: 2 vasakpöörderada + otse + paremale – kust tagasi? | B: äärmiselt vasakpoolselt rajalt | Üldreegel, sõltumata sellest, mitu rada pöörab vasakule. |
+| 9 ❗ | 3-rajaline tee, „Sõidurajad ja -suunad“ – vasak nool **oranžilt läbi kriipsutatud**, ülejäänud otse; ristmik ees (pildil ei paista) | **B: ainult otse** (vastasin A – VALE, parandatud) | Läbikriipsutatud osa ei kehti (vasakpöörderada pole); märk ristmiku ees → kohustuslik suund igalt rajalt = ainult otse. Eelda, et selline märk on ristmiku ees! |
+| 10 | Pärast ristmikku „Sõidurajad ja -suunad“: 2 oma rada + vastassuuna bussirada – kas keelab vasakpöörde? | B: ei | Ristmike vahel näitab raja märk ainult radade arvu/otstarvet, mitte keeldu. |
+| 11 | Sinine raja-märk, maantee moodi tee – kus oled? | B: asulast väljas | Sinine taust = asulaväline, valge = asula, kollane = ajutine. |
+| 12 | Valge raja-märk | A: asulas | Valge taust = asula. |
+| 13 | Sinine raja-märk, buss väljub peatusest | B: sul on eesõigus | Kohustus anda teed peatusest väljuvale bussile kehtib ainult asulas. |
+| 14 | Kaks otse-noolt ristmiku ees | A: mõlemalt rajalt ainult otse | Ristmiku ees kohustuslik suund igalt rajalt. |
+| 15 | „Tagasipöörde koht“; a=tagasi, b=vasakule, c=otse | A: a ja c | Vasakpööre keelatud; otse tohib, kui ei sõida tagasipöördekohta. |
+| 16 | Raja-märk ristmike vahel | B: ei keela vasakpööret | Ristmike vahel vaid info radade kohta. |
+| 17 | Ringristmiku märk: paremale, otse, vasakule nooled (tagasi pole joonistatud) – lubatud suunad? | B: paremale, otse, vasakule ja tagasi | Nool ei näita tagasipööret lihtsuse pärast; kus vasakpööre lubatud, seal ka tagasipööre. |
+| 18 | Ringristmiku ees läbisõiduskeem (2 rada, tagasi-noolt pole) keelab tagasipöörde? | B: väär | Skeem aitab rada valida (otse võib kummaltki rajalt). Vasakpööre lubatud → tagasipööre ka. |
+| 19 | Must taust, roheline allanool (elektrooniline) | A: rada avatud liikluseks | „Sõidurada avatud“ – muutuva teabega märk, lubab sõita rajal, mille kohal on. |
+| 20 | 3-rajaline tee, keskmise raja kohal punane X (muutuva teabega) – milline rada avatud pärisuunas? | A: ainult parempoolne | Keskmine on muutsuunaliiklusega rada (**kahekordne katkendjoon**); punane X = suletud, seda kasutab vastassuund. |
+| 21 | Ühesuunaline 3-rajaline tee, portaal: roheline↓, roheline↓, punane X (X parempoolse raja kohal) | B: ainult keskmine ja vasakpoolne | Iga raja kohal olev muutuva teabega märk näitab, kas just see rada on avatud/suletud. |
+| 22 ❗ | Sinine ruut, valge jäme ↓ ja peenem ↑ (mõlemad valged) | **B: koht, kus kitsal teel saab vastutuleva läbi lasta** (vastasin C – VALE, parandatud) | „Ootekoht“ – teelaiend, kus seisma jääda ja anda teed vastutulijale. Pole eesõigusmärk (A vale). Valge-punase noolega märk = eesõigusmärk; kahe valge noolega sinine ruut = ootekoht. |
+| 23 | Sinine **ruut** „50 km/h“ | C: soovitab heade olude korral kuni 50 | „Sobiv kiirus“. Võrdlus: sinine ring = minimaalkiirus (kohustus), punase äärisega ring = piirkiirus (keeld). |
+| 24 | Valge „Sõidurajad ja -suunad“ + sinine ruut „Sobiv kiirus 30“ – suurim lubatud kiirus? | B: 50, kuid võib olla ohtlik | Valge raja-märk = asula → 50. „Sobiv kiirus“ ei kohusta (soovitus heades oludes). |
+| 25 | „Sobiv kiirus“ (sinine ruut 50) mõjuala? | A: kuni lähima ristmikuni | Koos hoiatusmärgiga kehtib soovitus ohtliku teelõigu lõpuni (nt pärast künnise ületamist kaob). |
+| 26 | „Ohtlik kurv“ hoiatusmärk + „Sobiv kiirus 30“ all – kui kaugele kehtib? | B: ohtliku teelõigu lõpuni | Koos hoiatusmärgiga → kuni ohu lõpuni (pärast kurvi). Üksinda → lähima ristmikuni. |
+| 27 | Sinine märk, tee laiend paremale (tee servas taskuga) | B: koht ohutuks hädapeatuseks | „Hädapeatuskoht“ (nt ratta vahetamiseks). Mitte möödasõiduks, mitte ainult alarmsõidukitele. |
+| 28 | Sinine ruut, valge horisontaalne kahepoolne nool ↔ | B: muutsuunaliiklusega teele sõitmise koht | Märk 563. Raja suund muutub koormuse järgi (hommik/õhtu). Pöörates ära sõida kohe muutsuunarajale – alles kui veendunud, et lubatud. (Erinevus: hoiatusmärk 165 kolmnurgas ↔ = lõikuv kahesuunaline.) |
+| 29 | Märk „Asula“ (linna siluett) | B: hakkab kehtima asula liikluskord | Asulas: igal pärisuunalisel rajal võib sõita, 50 km/h, pikivahe ≥ **2 s**. Asulaväliselt: vasak rada ainult möödasõiduks/möödumiseks, 90 km/h, pikivahe ≥ **3 s**. |
+| 30 | Parkla märk parkimiskella kujutisega + „30 min“ | A: parkida tohib kuni 30 min | Parkimiskell on **kohustuslik** (mitte soovitus). Tasulist parklat näitab parkimisautomaadi kujutis või lisatahvel müntidega. |
+| 31 ❗ | Sinine märk: pistik + auto („Elektrisõiduki parkimiskoht“) – kellele? | **A: ainult täiselektrilisele autole** (vastasin C – VALE, parandatud) | Hübriidid (ka pistikhübriid/plug-in) **ei ole elektrisõidukid**. Eelised (ühissõidukirada, eriparkimiskohad) ainult täiselektrilistel (Tesla, Nissan Leaf). |
+| 32 | Oranž ruut: kallur kallab hunnikusse | B: läheduses ohtlike ainete hoidla | 584b. Oranž värv liiklus-/tunnusmärgil = ohtlik veos/aine. |
+| 33 | 598 „Sõiduradade liitumiskoht“ (valged/mustad autod vaheldumisi) | C: vasak rada lõpeb, soovitatakse reastuda kordamööda | Kasutatakse koos raja lõppemise märgiga. Teed annab **alati** rada vahetav juht (B vale). |
