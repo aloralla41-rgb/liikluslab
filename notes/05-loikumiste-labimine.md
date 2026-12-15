@@ -266,3 +266,61 @@ Teekond ristub teiste liiklejatega: ristmik, ülekäigurada, jalgrattatee, raudt
 | 18 ❗ | Elektriauto ühissõidukirajal, tahan paremale; tavafoor punane, ühissõidukifoor lubav; buss taga signaalitab | C – pööran paremale (ühissõidukifoori järgi) | Esimene vastus B oli vale. Ühissõidukirajal olev juht juhindub ühissõidukifoorist (reegel kehtib alates 9.07.2024 kõigile sellel rajal olijatele, enne ainult ühissõidukitele). Lubava tulega sõida, muidu takistad bussi. |
 
 **Lisasektsiooni kokkuvõte:** lisasektsioon reguleerib ainult oma noole suunda; kui nool ei põle → see suund keelatud (põhifoor reguleerib ülejäänud suundi). Roheline lisanool + keelav põhituli → sõida noole suunas, andes teed KÕIGILE. Roheline lisanool + roheline põhituli → vastutulijatele teed ei pea andma.
+
+## 5.3 Ülekäigurada ja ülekäigukoht
+
+### 5.3.1 Ülekäigurada (üldreeglid)
+- Ülekäigurada = koht, kus anna teed sõiduteed ületavale jalakäijale; tähistatud märgistuse ja/või märkidega. Ülekäiguraja alla kuulub ainult tähistatud sõidutee osa (sebra). **Kõnnitee, teepeenar ja ohutussaar EI kuulu** → jalakäija kõnniteel/ohutussaarel ei ole ülekäigurajal.
+- Foori/reguleerijaga = reguleeritav; muidu reguleerimata.
+- Ülekäigurajale tohib sõita ainult siis, kui oled kindel, et ei jää sellele seisma (ummik → oota, kuni taga on ruumi).
+- Keelatud: peatumine ja parkimine ülekäigurajal **ja 5 m ulatuses selle ees**; **tagasipööre kõigil ülekäiguradadel**.
+
+### 5.3.1.1 Reguleerimata ülekäigurada
+- Anna teed jalakäijale, kes on ülekäigurajal VÕI kavatseb sellele astuda (seisab ees ja selgelt tahab ületada). Kaugemal olevale, kes ei kavatse ületada, ei pea. Kahtluse korral jää seisma ja paku võimalust.
+- Teeandmine = ei ohusta ega takista (teine ei pea järsult muutma kiirust/suunda). Jalakäija teisel pool ohutussaart → ei pea seisma jääma.
+- Eesõigus ülekäigurajal ainult **jalakäijal**. Jalgratturile/kergliikurijuhile ülekäiguraja ees teed andma ei pea — **erand:** kui pöörad teele, mida nad ületavad (üldreegel).
+- Ole valmis ka reegleid eiravatele (nt tõukerattur kihutab rajale) → pidurda.
+- Lähene kiirusega, millega jõuad seisma jääda; piiratud vaate korral (seisev sõiduk) eelda jalakäijat → väga aeglaselt.
+- **Kui pärisuunalisel kõrvalrajal sõiduk pidurdab/jääb ülekäiguraja ees seisma → PEAD seisma jääma** (nagu „Peatu ja anna teed“), siis otsusta. Kui teie vahel on vaba rada → võid ise otsustada, aga kiirus peab lubama teed anda.
+- Seisma jäädes vaata mõlemale poole (piilarid varjavad jalakäijaid).
+- **Möödasõit keelatud reguleerimata ülekäigurajal** (ja kõikjal, kus pead kellelegi teed andma). Reguleeritaval ülekäigurajal möödasõit EI ole keelatud.
+- Rajavahetus reguleerimata ülekäigurajal **ei ole keelatud** (kui ohutu), v.a kui pidevjoon keelab.
+
+### 5.3.1.2 Reguleeritav ülekäigurada
+- Roheline / lubav märguanne → ületa, teed andmata. Keelav → seisa stoppjoone/„Stoppjoon“ märgi ees, nende puudumisel ülekäiguraja ees.
+- Pöörde lõpus (nt õuealalt/parklast väljudes, reguleerimata ristmikult) fooriga ülekäigurajale, kus punane: **stoppjoon ees → seisa ja oota rohelist; stoppjoont pole → anna teed kõigile ülekäigurajal liiklejatele (jalakäijad, rattad, kergliikurid, robotliikurid) ja jätka.**
+- Fooriga ülekäigurada reguleerimata ristmiku juures: foor reguleerib AINULT ülekäigurada, mitte ristmikku. Vasakpööre (ülekäigurajale ei sõida) → punane ei kehti; hea võimalus, vastutulijad seisavad.
+- Pöörded (parem/vasak/tagasi) ülekäiguraja EES punasega ei ole reeglite rikkumine, kuid pole soovitatav (ettearvamatu).
+
+### 5.3.2 Ülekäigukoht
+- Ülekäigukoht: tavaliselt ohutussaarega, tähistatud **väikeste vahedega katkendjoontega**, märke ja sebrat pole (ülekäigurada = märgid + sebra).
+- **Ülekäigukohal jalakäijal EI ole eesõigust** juhtide ees; lihtsalt mugavam ületuskoht (nt maanteel, bussipeatuste juures, kus suurel kiirusel teed anda raske).
+- Erand (üldreegel iga pöörde puhul): pöörad sõiduteele, mida jalakäija ületab → anna alati teed (ülekäigurajal, -kohal või mujal).
+- Ringristmiku juures: **ringile sõites** ületad ülekäigukohta otse → eesõigus **sinul**; **ringilt välja (paremale) sõites** ületad pööret lõpetades → eesõigus **jalakäijal**.
+
+#### 5.3 Küsimused (23)
+| # | Küsimus (lühidalt) | Õige | Selgitus |
+|---|---|---|---|
+| 1 | Mis on ülekäigurada? | A – sõidutee osa, tähistatud sebraga | ✅ Ainult sõidutee osa; kõnnitee/teepeenar, eraldusriba/ohutussaar ei kuulu. |
+| 2 | Jalakäijad räägivad kõnniteel 2 m ülekäigurajast – pean seisma jääma? | B – ei | ✅ Kõnnitee ei kuulu ülekäigurajale; nad selgelt ei kavatse astuda. |
+| 3 | Millal anda teed jalakäijale (kaherajaline tee, reguleerimata)? | A – kui ta on astumas kõnniteelt rajale | ✅ Anna teed, kes on rajal või kavatseb astuda (mitte nt kükitab paelu siduma). |
+| 4 | Sinine auto (pärisuunaline kõrvalrada, kõrval) jäi ülekäiguraja ees seisma | B – jään seisma, vajadusel annan teed, siis jätkan | ✅ Kõrvalrajal seisma jäänud/jäämas sõiduk → PEAD seisma jääma (nagu STOP-märk). ~pool jalakäijaõnnetustest sellest. |
+| 5 ❗ | Sinine auto vähendab kiirust, aga **teie vahel on vaba rada** | B – võin jätkata, kui jalakäijad kaugel, oht välistatud | Esimene vastus A oli vale. Vaba rada vahel → otsusta ise. Kohustus seisma jääda ainult, kui pidurdaja on **vahetult kõrvalrajal**. |
+| 6 | Jalakäija kavatseb astuda teisel pool 4-rajalist teed (ohutussaar vahel) | B – ei pea seisma jääma | ✅ Teeandmine = mitte ohustada/takistada; jalakäija on teisel pool, nõue pole aktuaalne. |
+| 7 | Möödasõit reguleerimata ülekäigurajal? | C – ei | ✅ Keelatud kõikjal, kus pead teed andma (nii pări- kui vastassuunavööndi kaudu). |
+| 8 | Möödasõit reguleeritud ülekäigurajal? | A – jah | ✅ Teeandmiskohustust pole (sulle roheline, jalakäijatele punane). |
+| 9 | Peatumine reguleerimata ülekäigurajal? | B – ei | ✅ Ülekäigurajal keelatud peatumine ja parkimine (takistab, piirab nähtavust). |
+| 10 | Tagasipööre reguleeritaval ülekäigurajal? | B – ei | ✅ Tagasipööre keelatud nii reguleeritaval kui reguleerimata ülekäigurajal. |
+| 11 ❗ | Punane auto (suunatuli) pöörab paremale, ristmiku taga ülekäiguraja ees jalgrattur | A – jah, anna teed | Esimene vastus B oli vale (ei märganud pööret). Pöörad teele, mida jalgrattur ületab → anna teed, olenemata ülekäigurajast. Otse lähenedes oleks eesõigus sinul. |
+| 12 | Paremale pöörates fooriga ülekäigurada (punane sulle), stoppjoont pole, kergliikurijuht ületab | C – pööran, annan teed, jätkan | ✅ Stoppjoont pole → anna teed ülekäigurajal olijatele ja jätka. Kui oleks stoppjoon → punane kehtib ka sulle. |
+| 13 | Reguleerimata ristmik, otse taga fooriga ülekäigurada (punane); vasakpööre? | A – jah | ✅ Foor keelab sõita ülekäigurajale, ei reguleeri ristmikku; pöörad enne ülekäigurada → foor ei kehti. Otse → seisa stoppjoone ees. Teeandekoht: ristmiku ees valged kolmnurgad; raja lõpus „katkendlik stoppjoon“. |
+| 14 | Sama tüüp: parempööre ristmikult, otse ees fooriga ülekäigurada | B – võin ka keelava tulega | ✅ Pööre enne reguleeritud ülekäigurada pole keelatud (ebaloogiline, aga seadus ei keela; ei soovitata, ei kohusta). |
+| 15 | Sama: vasakpööre punase fooriga ülekäiguraja ees | B – võin ka keelava tulega | ✅ Foor ei reguleeri ristmikku. NB! teistele ootamatu — nad eeldavad, et ristuv liiklus seisab. |
+| 16 | „Anna teed“ all vasakpööre; peateel sinine pöörab samuti (tal punane ülekäiguraja foor); pöörde lõpus fooriga ülekäigurada, stoppjoont pole | B – annan sinisele teed (kui pöörab), siis pööran, andes teed jalakäijatele | ✅ „Anna teed“ → sinisele teed. Foor keelab sinisel ainult ülekäigurajale sõita, mitte pööret ristmikul. Stoppjoont pole → jätka, andes jalakäijale teed. |
+| 17 | Parempööre reguleerimata ristmikul, otse taga fooriga ülekäigurada; pöörde lõpus teine ülekäigurada jalakäijaga | B – foor ei kehti, pööran, annan jalakäijale teed | ✅ Foor reguleerib ainult ülekäigurada; stoppjoone puudumine pole siin tähtis. |
+| 18 ❗ | Sama, aga auto valge joone (stoppjoone) taga | B – foor ei kehti, pööran, annan jalakäijale teed | Esimene vastus A oli vale. Ristmik on ikkagi reguleerimata, foor kehtib ainult ülekäigurajale sõitmisele → parempööre lubatud. |
+| 19 | Maanteel ülekäigukoht (katkendjooned, ohutussaar), auto otse | A – autojuhil | ✅ Ülekäigukohal jalakäijal eesõigust pole. |
+| 20 | Pöörad kõrvalteele, mida ületab jalakäija ülekäigukohal | B – jalakäijal | ✅ Pöörad teele, mida jalakäija ületab → anna teed (üldreegel, ka ülekäigukohal). |
+| 21 | Ringristmikult lahkumine (parempööre), väljasõidul ülekäigukoht jalakäijaga | B – jalakäijal | ✅ Ringilt lahkumine = parempööre teele, mida jalakäija ületab → anna teed. |
+| 22 | Ringile sisenemine, ülekäigukoht enne ringi | A – autojuhil | ✅ Ülekäigukohal jalakäijal eesõigust pole (sõidad otse). |
+| 23 | Kus on lubatud tagasipööre (ülekäigukoha juures)? | C – enne, pärast ja ka ülekäigukohal | ✅ Reeglid ei keela tagasipööret ülekäigukohal (erinevalt ülekäigurajast), kui ohutus tagatud. |
