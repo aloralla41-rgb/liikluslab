@@ -268,3 +268,24 @@
 | 22 | Sõitjate + veose mass ei tohi ületada kandevõimet? | Jah | |
 | 23 | Tegelik mass ei tohi ületada täismassi? | Jah | |
 | 24 | Täismass = ? | Tühimass + kandevõime | |
+
+## 1.5 Keskkonnakaitse
+
+- Teed ja nende ümbrust ei tohi prügistada.
+- Sõidukit ei tohi pesta veekogus ega kaldal lähemal kui 10 m veepiirist.
+- Väldi tolmu, müra ja heitgaase.
+- Õuealal ja elamu lähemal kui 10 m ei tohi mootor töötada kauem kui 2 minutit.
+- Kütuse/määrdeainega reostamine keelatud; lekke korral sõitmine keelatud.
+- Täiselektrilised sõidukid võivad sõita ühissõidukirajal; Tallinnas osaliselt parkimistasust vabad; riik annab aeg-ajalt ostutoetust.
+
+### Küsimused 1.5 (õiged vastused + selgitus)
+
+| # | Küsimus | Õige vastus | Selgitus |
+|---|---|---|---|
+| 1 | Keskkonnasõbralike sõidukite eelised Eestis? | A: täiselektrilised võivad kasutada ühissõidukirada | Hübriididel kindlustus ikka kohustuslik; tasuta parkimine vaid nt Tallinna munitsipaalparklates elektrisõidukitele ja vajab linnavalitsuse e-parkimisluba. |
+| 2 | Auto pargitud elumajast paari m kaugusel, miinuskraadid – kaua tohib mootorit soojendada? | B: mitte kauem kui 2 min | Õuealal ja <10 m elamust ei tohi töötava mootoriga seista >2 min (heitgaasid elanikele). |
+| 3 | Parkida 5–10 min elumaja kõrvale, palav, autosse jääb väikelaps – kuidas käitud? | B: leian teise koha, kus lähedal pole elumaju | <10 m elamust max 2 min töötava mootoriga; konditsioneer vajab mootorit → parki kaugemale. |
+| 4 | Kui kaugel veekogust tohib mootorsõidukit pesta? | B: 10 m või rohkem | Keelatud pesta veekogus ja <10 m sellest – mustus ja pesuvahendid reostavad veekogu. |
+| 5 | Pildil auto "põletab rehve"/driftib – lubatud avalikel teedel? | B: Ei | Tekitab müra, suitsu, kahjustab teekatet; keelatud kahjustada keskkonda liigse müra, tolmu, suitsu, heitgaasiga, kui on võimalik vältida. |
+| 6 | Pargitud, istud autos, mitte õuealal ega elamu lähedal – võib mootor töötada ilma otsese vajaduseta? | B: Ei | Ei tohi kahjustada keskkonda liigsete heitgaasidega, kui saab vältida; vajaduseta (nt kütmine) mootor välja. |
+| 7 | Juhil ja sõitjatel keelatud visata prügi autost välja? | A: Jah, alati | Keelatud kahjustada, risustada, saastata teed ja teega külgnevat ala – igasugune prügi, ka biolagunev. |
