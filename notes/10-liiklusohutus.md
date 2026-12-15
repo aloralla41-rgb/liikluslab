@@ -333,3 +333,35 @@ Märkus: ❗ = esimene vastus oli vale, parandatud. Kõik selgitused salvestatud
 
 All 20/20 green (first try).
 
+## 10.6 Sõidu planeerimine riski vältimise eesmärgil
+
+### 10.6.1 Kuidas sõitu planeerida
+- Planeeri nii pikk kui lühike sõit. Vali aeg, mil liikluskoormus väiksem. Suurlinnas tipptunnid: argipäeviti hommikul kesklinna poole, õhtul äärelinna poole. Väljaspool tipptundi säästad aega, närve ja kütust (ummikus tarbib auto kõige rohkem).
+- Optimaalne marsruut: teeremont, õnnetus, mittetöötav foor. Internetiga navigaatorid (Waze, Google Maps, Apple Maps) arvestavad ummikuid reaalajas, aga **ei ennusta ilma** (oluline pikal sõidul).
+- Transpordiameti rakendus **Tark Tee**: sademed, jäätumisoht, teetööd, piirangud (eesti, vene, inglise keeles).
+
+### 10.6.2 Sõidu kestuse arvutamine
+- Näide Tallinn–Tartu ~180 km, 90 km/h → "2 h", tegelikult kauem: linnadevaheline kaugus mõõdetakse tee algusest lõpuni; maanteele ja sihtpunkti sõit võtab aega; 70/50 km/h lõigud, foorid, aeglasemad veoautod; peatused (tankla, kohv, WC).
+- Algaja juht max 90 km/h (suvel mõnel lõigul teistele 100 või 110–120 km/h).
+- Planeeri sõiduaeg alati **varuga**; abiks navigaatorid.
+
+### 10.6.3 Kuidas sõiduks valmistuda
+- Kõik ei lähe plaani järgi (ummik, õnnetus, rike) → ole valmis pikemaks ajaks autos/tee ääres.
+- Lisaks kohustuslikule varustusele (tulekustuti jne): vesi, telefonilaadija, ilmale sobivad riided.
+- Näide: dets 2010 lumetorm Monika, Tallinn–Narva mnt, ~600 autot kinni, ööbiti autodes, evakueeriti järgmisel hommikul.
+- Enne sõitu kontrolli rehvirõhku ja tehnilist seisukorda; tangi varakult, ära oota tühja paagini. Pardaarvuti näitab järelejäänud sõiduulatust (**Range**).
+
+### 10.6.4 Mida teha, kui hilinete
+- Ära närveeri ega vaata pidevalt kella; lepi hilinemisega. Kiiruseületamine ja ohtlikud möödasõidud ei too soovitud tulemust.
+- Näide: 90 km/h asemel veoki taga 80 km/h 10 km lõigul → kaotad vaid **~50 sekundit** (mitte 5–10 min).
+- Sõidu ajal tajutakse aega teisiti; väike viivitus tundub igavikuna. Ära sea ennast/teisi ohtu minuti võitmiseks.
+
+### Küsimused 10.6 (3)
+| # | Küsimus | Õige | Selgitus |
+|---|---|---|---|
+| 10.6.1 | 90 km sõit kaherajalisel maanteel → mõistlik varuda täpselt 1 tund? | **B** ei | Kogu aeg 90 ei saa: 70/50 km/h lõigud, aeglasemad sõidukid, millest ei saa kohe mööda. |
+| 10.6.2 | Soovite jõuda sihtkohta minimaalse ajaga – kuidas? | **C** internetiga navigaator, mis arvestab tegelikku liiklusolukorda | Kiire pole vabandus reeglite eiramiseks (A kiiruseületamine, B kollase eiramine vale). Nt Waze näitab kiireima teekonna. |
+| 10.6.3 | Soovite 90, voog 80 km/h, 10 km – kui palju aega kaotate? | **A** alla 1 minuti (~50 s) | Liikluses tajutakse aega teisiti. Veoki taga rivi: kaotad vaid 50 s; ära tee möödasõitu iga hinna eest. |
+
+All 3/3 green (first try).
+
