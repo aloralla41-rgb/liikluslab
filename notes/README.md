@@ -12,3 +12,4 @@ Own summaries of the theory course + correct answers to the in-section practice 
 | [06-peatumine-ja-parkimine.md](06-peatumine-ja-parkimine.md) | 6. Peatumine ja parkimine | done (Kontrolltöö skipped) |
 | [07-moodasoit-moodumine-umberpoige.md](07-moodasoit-moodumine-umberpoige.md) | 7. Möödasõit, möödumine ja ümberpõige | done (Kontrolltöö skipped) |
 | [08-eri-liikluskord.md](08-eri-liikluskord.md) | 8. Eri liikluskord | done (Kontrolltöö skipped) |
+| [09-erilised-olukorrad.md](09-erilised-olukorrad.md) | 9. Erilised olukorrad ja teised liiklejad | done (Kontrolltöö skipped) |
