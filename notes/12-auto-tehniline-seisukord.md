@@ -202,3 +202,53 @@
 
 All 39/39 green (first try).
 
+## 12.2 Ohutussüsteemid
+- Kaks tüüpi: **aktiivsed** (aitavad vältida kokkupõrkeid) ja **passiivsed** (leevendavad kokkupõrke tagajärgi).
+
+### 12.2.1 Aktiivsed ohutussüsteemid
+- Aitavad õnnetusi ära hoida. Näited:
+  - **ABS** – blokeerumisvastane pidurisüsteem (juhitavus pidurdusel);
+  - **ESP** – stabiilsuskontroll (juhitavuse kaotus kurvis);
+  - **EBA** – hädapidurdusassistent (tuvastab hädapidurduse, tekitab automaatselt maksimaalse pidurdusjõu);
+  - **AEB** – automaatne hädapidurdus (tunneb ära takistuse, sh jalakäija, pidurdab juhi eest);
+  - **ACC** – adaptiivne püsikiirushoidja (hoiab ohutut pikivahet, vähendab vajadusel kiirust);
+  - **LKA** – sõiduraja hoidmise abisüsteem.
+- EL-is **kõik autod kohustuslikult ABS ja ESP**. **2022** lisandusid uutele autodele kohustuslikud: kiirusevaliku assistent (hoiatab kiiruseületamise eest), unisuse hoiatus, teelt kõrvale vaatamise hoiatus, **must kast**.
+- Eesmärk: minimeerida **inimfaktorit** (peamine õnnetuste põhjus).
+
+### 12.2.2 Passiivsed ohutussüsteemid
+- Kaitsevad, kui kokkupõrget ei saanud vältida: **kere jäikuselemendid** (neelavad löögienergiat, kaitsevad salongi); **turvavööd ja turvapadjad** (hoiavad paigal, väldivad löömist vastu salongiosi); **peatoed** (kaela vigastused); **eCall** (raske õnnetuse korral automaatne ühendus häirekeskusega + auto asukoht).
+- Peab oskama kasutada, muidu ei kaitse ja võivad põhjustada lisavigastusi.
+
+#### 12.2.2.1 Peatugi
+- Kaitseb pead ja kaela **tagant otsasõidu** korral. **Ülaserv vähemalt pealaeni** (joonis a).
+- Valesti reguleeritud → pea paiskub järsult taha ja ette → tõsine kaelavigastus, halvimal juhul kaelalüli murd.
+
+#### 12.2.2.2 Turvavöö
+- Peab minema üle **kõvade kehaosade – rinnakorvi ja puusade**; üle kõhu → siseorganite kahjustus, ribide murd.
+- Tihedalt vastu keha (pinguta pärast kinnitamist); lõtv → paiskud vööle kogu kehaga (verevalumid, raskemad vigastused). Vöö ja keha vahel **mitte paksu riietust (jakk) ega esemeid (rahakott)**.
+- Rihma kinnituskõrgus reguleeritav; kinnitus peab olema **õlast kõrgemal** (muidu õlg libiseb välja, lööd vastu rooli). Vöö kulgeb **õla ja kaela vahelt**.
+
+#### 12.2.2.3 Turvapadi
+- Kaitseb **ainult koos kinnitatud turvavööga**: padi täitub hetkega ja hakkab kohe tühjenema; vööga juhi pea puudutab poolühja (pehmet) patja. Vööta paiskud täis padja sisse → lisavigastused.
+- Esimesed turvapadjad **1970ndatel** (pidid vööd asendama – ei toiminud); padi on vöö **lisaks**, mitte asemel.
+- Juhi turvapadi roolis: **rinnast roolini vähemalt 25 cm**.
+- Lapse turvatool esiistmel **seljaga sõidusuunas** → turvapadi tuleb **välja lülitada** (muidu purustab tooli ja vigastab last); autol hoiatuskleebised; desaktiveerimisviis autoti erinev (nt võtmega lüliti).
+- **Turvakardinad** (külgmised turvapadjad) kaitsevad pead külgklaasi eest.
+
+
+### Küsimused 12.2 Ohutussüsteemid (9)
+
+| # | Küsimus | Õige | Selgitus |
+|---|---|---|---|
+| 12.2.1 ❗(vastasin A) | Kas turvavöö on kinnitatud õigesti? (pilt: mees paksus vestis/jakis, vöö üle vesti) | **B Ei** | Vöö peab olema tihedalt keha vastas, mitte rippuma; pärast kinnitamist pinguta. Vöö ja keha vahel ei tohi olla paksu riietust (jakk) ega esemeid (rahakott). Paksu talvejope korral kinnita vöö selle alt. |
+| 12.2.2 ❗(vastasin A) | Kas turvavöö on kinnitatud õigesti? (pilt: helesinine T-särk, vöö näib korras) | **B Ei** | Vöö oli **keerdus**. Keerdunud vöö tõmbetugevus on väiksem ja see võib kokkupõrkel rebeneda. |
+| 12.2.3 | Kas turvavöö on kinnitatud õigesti? (pilt: vöö jookseb üle õlavarre, mitte õla keskelt) | **B Ei** | Ülemine kinnitus reguleeritud liiga alla → vöö võib õlalt libiseda, ülakeha paiskub ette (rool/turvapadi). Reguleeri: vajuta kinnituse nuppu ja vii kinnitus üles. |
+| 12.2.4 | Väikseim vahemaa juhi ja rooli vahel, kui autol on turvapadi? | **B 25 cm** | Avanev turvapadi võib liiga lähedal istujale tekitada raske trauma. 25 cm on vähim; keskmise kehaehitusega juht istub tavaliselt kaugemal. |
+| 12.2.5 | Mida tähendab sümbol (läbikriipsutatud: lapse turvatool seljaga sõidusuunas + turvapadi)? | **B** Kui esiistme turvapadi on rakendusvalmis, on sellel istmel keelatud sõidutada last seljaga sõidusuunas paigaldatud turvatoolis | Tuletab meelde: seljaga sõidusuunas turvatooli paigaldamisel turvapadjaga istmele tuleb turvapadi välja lülitada (viis autoti erinev). (Vale: A „keelatud kõikidel istmekohtadel“.) |
+| 12.2.6 | Turvapadja lüliti (PASSENGER AIR BAG) asendis **OFF** → lapse sõidutamine esiistmel turvatoolis seljaga sõidusuunas on … | **A lubatud** | Seljaga sõidusuunas tool on turvapadjale lähedal; padi purustaks tooli ja vigastaks last → padi peab olema väljas. OFF = välja lülitatud → lubatud. (Kui ON → keelatud.) |
+| 12.2.7 | Turvapadjad pakuvad kaitset inimestele, kes ei kasuta turvavööd? | **B Ei** | Turvapadjad kaitsevad ainult õigesti kinnitatud turvavööga inimest. Turvavööta võivad padja tekitatud traumad olla raskemad kui kokkupõrke omad. |
+| 12.2.8 | Mis on sõiduauto turvakardinad? | **A** külgmised turvapadjad, mis kaitsevad autos viibijaid külgkokkupõrke korral | (Mitte päikese- ega vargusevastased ribakardinad.) |
+| 12.2.9 | Mis eesmärgil kasutatakse autoistme peatuge? | **A** kaela kaitseks tagant otsasõidu korral | Tagant otsasõidul paiskuvad pead inertsist järsult taha; kaelalihased ei pea vastu. Õigesti reguleeritud peatugi hoiab pead; vale reguleering võib viia kaelalülide murruni. (Mitte „ainult mugavuseks“.) |
+
+Kõik 9 roheliseks (12.2.1 ja 12.2.2 parandatud). **Õppetund:** „Kas turvavöö on kinnitatud õigesti?“ pildiküsimustes otsi viga: paks riietus vöö all, keerdus vöö, vöö üle õlavarre (kinnitus liiga madal) – vastus on enamasti **Ei**.
