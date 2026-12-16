@@ -274,3 +274,51 @@ Kõik 9 roheliseks (12.2.1 ja 12.2.2 parandatud). **Õppetund:** „Kas turvavö
 ### 12.3.4 Tahavaatekaamera
 - Auto taga pimeala (pagasiruumist allpool). Kaamera aktiveerub **tagurpidikäigu sisselülitamisel** automaatselt, pilt ekraanile.
 - Abijooned näitavad rooli keerates trajektoori. **Punane joon = takistuseni alla 0,5 m.**
+
+### Küsimused 12.3 Juhiabisüsteemid (3)
+
+| # | Küsimus | Õige | Selgitus |
+|---|---|---|---|
+| 12.3.1 | Kuidas toimib sõiduauto vihmaandur? | **B** vesi klaasil → puhastid automaatselt tööle, kuid juht võib soovi korral nende kiirust reguleerida | Automaatika ei saa alati paremini hakkama kui juht → saad alati sekkuda. (Vale: A „juht kaotab kontrolli“.) |
+| 12.3.2 | Millega arvestada, kui esiklaasil on tolmukiht? | **A** puhastite sisselülitamisel võib tolm ajutiselt halvendada nähtavust | Vihmaga muutub tolm poriks, puhastid ajavad laiali; nähtavus taastub mõne sekundi pärast. |
+| 12.3.3 | Parkimisandurid tuvastavad kõik takistused, võib alati kindel olla? | **B Ei** | Signaal ei peegeldu peenikeselt (üksik post), madalalt (äärekivi) ega kaldpinnaga takistuselt → auto „ei näe“ seda. |
+
+Kõik 3 roheliseks esimesel katsel.
+
+## 12.4 Märgutuled ja nupud
+### 12.4.1 Armatuurlaua märgutuled
+- **Lähituled** (roheline): valgusvoog suunatud **alla** teele.
+- **Kaugtuled**: lamp **sinine**, valgusvoog **paralleelne** teega (kaugusesse).
+- **Eesmised udutuled**: nagu lähituli + valgusvoogu läbiv **laineline joon** (udu).
+- **Tagumine udutuli**: laineline joon, märgutuli pööratud **paremale (taha)**, valgusvoog paralleelne teega.
+- **Uks/pagasiruum lahti** → sõidu alustamine keelatud.
+- **Rool lukus** → rooli keeramiseks sisesta võti.
+- **Turvavöö kinnitamata** (juht või sõitja) → sõidu alustamine keelatud.
+- **Turvapadja probleem** → padi ei pruugi avaneda; esimesel võimalusel remonditöökotta.
+- **Diislikütus soojeneb** (hõõgküünlad, spiraal) → käivita mootor pärast tule kustumist.
+- **ESP** (stabiilsuskontroll) on käivitunud.
+
+### 12.4.2 Autosalongi nupud
+- **a** – õhuvool **esiklaasile** (klaas udune/jääs).
+- **b** – **tagaklaasi ja küljepeeglite soojendus** (ristkülik lainjate nooltega; udu/jää).
+- **c** – **siseringlus**: ventilatsioon lõpetab välisõhu võtmise (ummik, halb välisõhk).
+- **d** – **konditsioneer** (A/C; palav või aknad udused).
+- **e** – **kliimaseade** (hoiab kindlat temperatuuri).
+
+### Küsimused 12.4 Märgutuled ja nupud (11)
+
+| # | Küsimus | Õige | Selgitus |
+|---|---|---|---|
+| 12.4.1 | Kas auto konditsioneer on sisse lülitatud? (pilt: kliimapaneel, A/C nupu all **ei põle** kollast tulukest; tagaklaasi soojenduse all põleb) | **B Ei** | Sees on tagaklaasi ja külgpeeglite soojendus. Konditsioneer = nupp kirjaga **A/C** (air conditioning); sees, kui selle indikaator põleb. |
+| 12.4.2 | Kui küljepeeglite soojendusel pole eraldi nuppu, lülitatakse see sisse … (pildil a, b, c) | **B nupust B** | A = õhk esiklaasile; **B = tagaklaasi ja külgpeeglite soojendus**; C = blokeerib välisõhu (siseringlus, nt ummikus heitgaaside vastu). |
+| 12.4.3 ❗(vastasin B) | Kas õhuvool on suunatud esiklaasile? (pilt: vasaku ketta MAX-esiklaasi nupu juures **kollane** tuli põleb, A/C ka sees) | **A Jah** | Esiklaasi-nupul on **ettepoole ulatuv (kumer) klaas**; tagaklaasi soojenduse nupul **ristkülikukujuline** klaas (pildil esiklaasi nupu all). Vaata kollaseid indikaatoreid hoolega! |
+| 12.4.4 | Millele viitab ESP märgutule (auto + looklevad jäljed) **vilkumine**? | **A ESP rakendumisele** | ESP hoiab ära külglibisemise, stabiliseerib autot; rakendumisel tuli vilgub, lõpetab kui auto stabiliseerub. C (must jää) vale: must jää = õhuke jääkiht asfaldil, näeb välja nagu märg asfalt; auto ei oska seda hinnata. |
+| 12.4.5 | Kui sõidu ajal süttib **ABS** märgutuli (kollane), on sõidu jätkamine keelatud? | **B Ei** | ABS rikkis → rattad võivad pidurdusel blokeeruda, juhitavus kaduda. Sõitu **võib jätkata**, kuid väldi järsku pidurdamist ja libedaid teid. |
+| 12.4.6 | Kui põleb see märgutuli (punane ring „!“ sulgudes), ei tohi liikumist alustada? | **A Tõene** | Seisupidur on sees **või** pidurivedeliku tase liiga madal. |
+| 12.4.7 | Süttis punane märgutuli (termomeeter lainete kohal). Mida tähendab? | **B** mootor on üle kuumenenud | Jahutusvedeliku ülekuumenemine → seiska mootor ja lase jahtuda. |
+| 12.4.8 | Punane märgutuli (õlikann tilgaga) teatab, et … | **A** mootori õlitussüsteemis on tehniline probleem | Õli vähendab hõõrdumist, kulumist, ülekuumenemist; edasi sõites võib mootor kokku joosta. |
+| 12.4.9 | Mida tähistab **sinine** märgutuli (lamp, horisontaalsed kiired)? | **A** kaugtuled | Kaugtuli sinine, valgusvoog teega paralleelne. Lähituli: voog alla. Udutuli: voog alla + laineline joon risti. |
+| 12.4.10 | **Roheline** märgutuli (lamp paremal, kiired vasakul allapoole + laineline joon) | **C** eesmised udutuled | Meenutab lähitulede märgutuld + udu laineline joon. Tagumise udutule tuli on vastassuunas (paremale). |
+| 12.4.11 | **Kollane** märgutuli (lamp vasakul, kiired **paremale** paralleelselt + laineline joon) | **A** tagumine udutuli | Vaatab tahapoole (paremale), voog paralleelne teega (kaugusesse, mitte alla). |
+
+Kõik 11 roheliseks (12.4.3 parandatud). **Märgutulede kokkuvõte:** roheline+laineline joon vasakule = eesmised udutuled; kollane/oranž paremale + laineline = tagumine udutuli; sinine = kaugtuli; roheline alla = lähituli.
