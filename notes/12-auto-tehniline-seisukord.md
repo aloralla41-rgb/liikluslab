@@ -322,3 +322,91 @@ Kõik 3 roheliseks esimesel katsel.
 | 12.4.11 | **Kollane** märgutuli (lamp vasakul, kiired **paremale** paralleelselt + laineline joon) | **A** tagumine udutuli | Vaatab tahapoole (paremale), voog paralleelne teega (kaugusesse, mitte alla). |
 
 Kõik 11 roheliseks (12.4.3 parandatud). **Märgutulede kokkuvõte:** roheline+laineline joon vasakule = eesmised udutuled; kollane/oranž paremale + laineline = tagumine udutuli; sinine = kaugtuli; roheline alla = lähituli.
+
+## 12.5 Omaniku ja vastutava kasutaja kohustused
+- Igal sõidukil omanik, kes vastutab. Kui omanik on **pank (liising) või ettevõte** → vastutab **vastutav kasutaja** (nimi registreerimistunnistusel).
+- Omanik/vastutav kasutaja tagab sõiduki õige kasutamise, tehnilise korrasoleku ja **läbisõidumõõdiku õige näidu**.
+- Vastutad, kelle kätte sõiduki usaldad. Teisele kasutada andes pead teadma: **ees- ja perekonnanimi, aadress, sünnikuupäev või isikukood, juhiloa number**. Säilita **6 kuud**, esita politsei või kohtu nõudmisel.
+- Ei tohi anda juhtimist isikule, kellel pole juhiluba, kes on ebakaine või kelle tervis ei võimalda juhtida.
+
+## 12.6 Nõuded sõiduautole
+- Auto = suurenenud ohu allikas: peab olema tehniliselt korras, õigesti varustatud, **kehtiva liikluskindlustusega** ja läbima **tehnoülevaatuse** õigeaegselt. (Sõidueksami alguses küsitakse tehnilisi küsimusi.)
+
+### 12.6.1 Tehniline seisukord
+- **Enne iga sõitu** kontrolli: tiir ümber auto – rattad, tuled, klaasid, numbrimärgid.
+- Laternad ja klaasid puhtad, vigastusteta. **Numbrimärk loetav: valgel ajal ≥ 40 m, pimedal ≥ 25 m.**
+- Auto komplektne (peeglid, stangid paigas), turvavööd kahjustamata. Rattad/rehvid vigastusteta, rehvirõhk normis.
+- Madalat rehvirõhku näeb silmaga alles siis, kui rehv muudab kuju (rõhk märkimisväärselt alla normi). Mõõda **vähemalt kord nädalas** (nt tankimisel) ja enne iga pikka sõitu, eriti suurel kiirusel.
+- Mootori käivitamisel enesediagnostika; **punane märgutuli = sõita ohtlik**. Enne sõitu veendu, et ei põle: mootori ülekuumenemine, madal õlirõhk/-tase, aku tühjenemas/elektrisüsteemi rike, seisupidur/madal pidurivedelik, mootorisüsteemi rike (→ töökotta), ABS rike, madal rehvirõhk.
+- Lisaseadmed ei tohi kedagi ohustada ega varalist kahju tekitada.
+
+### 12.6.2 Rike sõidu ajal
+- **Ohtlik rike** (ohustab otseselt elu/tervist) → **katkesta sõit**; võimalusel äärmise ettevaatusega lühimat teed parkimis- või remondikohta. Näited: kivi purustanud esiklaasi, nähtavus väga halb; **heitgaasid salongis**; **ükski pidurituli ei põle**.
+- **Oluline, mitte ohtlik** → võib jätkata, paranda esimesel võimalusel. Näited: **suunatuled**, **helisignaal**, **numbrimärgi tuli** ei tööta.
+
+### 12.6.3 Regulaarne tehnoülevaatus
+- Kõik mootorsõidukid, **v.a 2- ja 3-rattalised mopeedid**.
+- Sõiduauto: **esimene 4 aasta jooksul**; **2–10 a vanune iga 2 aasta tagant**; **üle 10 a kord aastas**.
+- B-kat **kaubaveoks** (kaubik/väikebuss): esimene hiljemalt **2 a** pärast esmaregistreerimist, edasi **kord aastas**.
+- Järgmise ülevaatuse aeg registreerimistunnistusel **kuu täpsusega** (nt juuni → hiljemalt **30. juuniks**). Hiljem tohib sõita ainult lähimasse ülevaatuspunkti või remondikohta.
+- Esita: **auto, registreerimistunnistus, isikut tõendav dokument**.
+- **Oluline rike** → uus ülevaatus, aeg parandamiseks; **selle aja jooksul tohib liigelda**. Kordusülevaatus **samas punktis**. Näited: numbrimärk kinnitamata/puudub, seisupidur ei tööta, helisignaal ei tööta või muutuva tonaalsusega, akuleke, heitgaasid üle normi.
+- **Ohtlik rike** → kasutamine keelatud kuni kõrvaldamiseni (erand: äärmise ettevaatusega lähimasse remondi-/parkimiskohta). Näited: pidurisüsteemi leke, roolivõimendi ei tööta, kütuseleke, turvavöö lukud rikkis, kõik stopptuled defektsed, heitgaasid salongis, esiklaasi nähtavus puhasti alas väga halb.
+- Gaasiseadmed (bensiin + gaas, kulude vähendamiseks). 2022 reeglid: **CNG (surumaagaas) kontroll iga 48 kuu (4 a)**; **LPG (veeldatud) iga 120 kuu (10 a)**. Õnnetus + kere kandvate elementide deformatsioon gaasipaagi piirkonnas → **erakorraline kontroll**.
+
+### 12.6.4 Sõiduauto hooldus
+- Regulaarne tehniline hooldus (osade õigeaegne vahetus). Sagedus sõltub margist/mudelist, keskmiselt **kord aastas või iga 15 000 km**.
+- Registreeritakse **hooldusraamatus** (paber või elektrooniline); puudumine vähendab auto väärtust. Täpsemalt kasutusjuhendis.
+
+### 12.6.5 Sõiduauto varustus (kohustuslik)
+- **2 tõkiskinga**, **1 esmaabikomplekt** (kohustuslik **ainult töökohaks oleval autol**), **1 tulekustuti**, **1 ohukolmnurk**.
+
+#### 12.6.5.1 Tõkiskingad
+- Vähemalt kaks; pannakse **ühe ratta alla**, et auto ei veereks.
+- Ratta vahetamisel pane **diagonaalselt** vahetatavast rattast (nt parem esiratas → **vasaku tagaratta** alla).
+
+#### 12.6.5.2 Ohukolmnurk
+- Punane helkuräär + tugi teele asetamiseks; tavaliselt kokkupandav.
+
+#### 12.6.5.3 Tulekustuti
+- Kustutusaine mass **vähemalt 1 kg**; hõlpsasti ligipääsetav, kinnitatud nii, et saab **ilma abivahenditeta** eemaldada.
+- Töökorras, kui manomeetri nool **rohelises sektoris**. Lisaks **kord aastas** kontroll teenusepakkujas (varuosapoed, ülevaatuspunktid); järgmise kontrolli kuupäev kleebisel.
+
+#### 12.6.5.4 Esmaabikomplekt
+- Kohustuslik, kui auto kuulub **juriidilisele isikule ja on sinu töökoht**; kergesti ligipääsetavas kohas. Muidu soovitatav.
+
+#### 12.6.5.5 Soovitused (mittekohustuslik)
+- Helkurvest, varuratas või rehviparanduskomplekt, tungraud, rattavõti, pukseerimistross.
+- **Radaridetektor (radaripüüdja) on Eestis keelatud/ebaseaduslik** (hoiatab kiiruse mõõtmisest, blokeerib radarit).
+
+### Küsimused 12.6 Nõuded sõiduautole (25)
+
+| # | Küsimus | Õige | Selgitus |
+|---|---|---|---|
+| 12.6.1 | Numbrimärk peab **pimedal** ajal olema loetav vähemalt … | **C 25 m** | Valgel ajal ≥ 40 m, pimedal ≥ 25 m. |
+| 12.6.2 | Numbrimärk peab **valgel** ajal olema loetav vähemalt … | **B 40 m** | Valgel ≥ 40 m, pimedal ≥ 25 m. |
+| 12.6.3 | Auto all on imelik loik (pilt: parkla). Kas võite sõitu alustada? | **A** jah, kui olen veendunud, et see on konditsioneeri kondensaat, mitte tehnilise vedeliku leke | Lekkiv kütus, mootoriõli, piduri- või jahutusvedelik → sõit ohtlik/tõsine rike. Palava ilmaga intensiivne konditsioneer tekitab vett, mis tilgub põhja alt (normaalne). Kui pole kindel, et see on vesi → ära alusta sõitu, kutsu abi / küsi asjatundjalt. |
+| 12.6.4 | Millise tehnilise probleemi korral on sõidu jätkamine keelatud? | **C** rool kiilub kinni | Rool kiilub → juhitavus kaob, õnnetus. A: mõra, mis ei raskenda liikluse jälgimist → võib jätkata (keelatud vaid, kui halvendab oluliselt nähtavust). B: seisupiduri rike ebameeldiv, aga auto saab fikseerida 1. käiguga (manuaal) või P-asendiga (automaat). |
+| 12.6.5 | Sõit autoga, millel ei tööta klaasipuhastid, tugeva vihmasaju korral on … | **A keelatud** | Kui puhasti rikke tõttu ei näe teed, on sõit ohtlik ka väikesel kiirusel → jää seisma. |
+| 12.6.6 | Kui ükski pidurituli ei põle, igapäevaselt sõita on … | **A keelatud** | Tagasõitjad ei märka aeglustamist → õnnetus. Ohtlik rike, kasutamine keelatud kuni kõrvaldamiseni. |
+| 12.6.7 | Kui suunatuled ei tööta, sõita on … | **C** lubatud tingimusel, et annate suunamärguande käega | Liiklusreeglid nõuavad siis käemärguannet; sõidukit kasutada pole keelatud. |
+| 12.6.8 | Kui sõiduautol ei põle numbrimärgi kahest tulest üks, sõita on … | **B** lubatud, kuid asenda lamp esimesel võimalusel | Pimedal raskem identifitseerida, aga pole seotud liiklusohutusega. |
+| 12.6.9 | Kui ei tööta helisignaal, sõita on … | **B** lubatud, kuid kõrvalda rike esimesel võimalusel | Helisignaali rike ei ole ohtlik rike (erinevalt nt pidurivedeliku lekkest). |
+| 12.6.10 | Pärast käivitamist jäi põlema **turvapadja** märgutuli (punane istuja + pall). Kas sõidu alustamine on keelatud? | **B Ei** | Turvapadja probleem → padi ei pruugi avaneda; pöördu esimesel võimalusel töökotta, aga kasutamine pole keelatud. (Vale: A „turvavööd ei toimi“.) |
+| 12.6.11 | Sõiduautol puudub üks küljepeegel. Kas läbib tehnoülevaatuse? | **B Ei** | Tehnonõuete järgi **mõlemad küljepeeglid** kohustuslikud (juht kontrollib mõlemat poolt). Erand: väga vanad klassikalised sõidukid, mis toodeti ühe peegliga. |
+| 12.6.12 | Kas see turvavöö (narmendav, kahjustatud serv) on ohutu ja vastab nõuetele? | **B Ei** | Vöö ei tohi olla halvenenud ega kahjustatud – võib rebeneda. Ohtlik ka keerdus vöö. |
+| 12.6.13 | Tulekustuti olemasolu sõiduautos on … | **A kohustuslik** | Kohustuslik varustus: 2 tõkiskinga, 1 ohukolmnurk, 1 tulekustuti, 1 autoapteek (ainult töökohaks oleval sõidukil). |
+| 12.6.14 | Kas tulekustuti töökorras olekut tuleb kontrollida? | **B** jah, **kord aastas** teenust pakkuvas ettevõttes | Teenust pakuvad nt autovaruosade kauplused, tehnoülevaatuse punktid. (Vale: A „juht visuaalselt kord 2 a“.) |
+| 12.6.15 | Ostsite kasutatud auto tulekustutiga. Kuidas teada, millal kontrollida? | **B** tulekustutil on kleeps järgmise kontrolli ajaga | — |
+| 12.6.16 | Autos on üks tõkisking. Vastab komplekteerimisnõuetele? | **B Ei** | Vähemalt **kaks**. Pannakse ühe ratta alla; rattavahetusel diagonaalselt (tungraud parema esiratta juures → tõkiskingad vasaku tagaratta alla). |
+| 12.6.17 | Tõkiskingad peavad … | **B** sobima ratta suurusega | Kolmnurkse kujuga, vastavad ratta läbimõõdule (sõiduauto omad ei sobi traktorile). C: külgpinna helkur mõttetu – sellele ei lange teiste esitulede valgus. |
+| 12.6.18 | Haakisite lahti kerghaagise. Kuidas paigal fikseerida? | **A** tõkiskingade abil | Enne lahkumist tuleb vältida iseeneslikku liikumist. Kerghaagisel pole seisupidurit → tõkiskingad või kett liikumatu objekti (posti) külge. |
+| 12.6.19 | Varustuses ohukolmnurk, tulekustuti ja esmaabikomplekt. Vastab nõuetele? | **B Ei** | Puuduvad **2 tõkiskinga**. Kohustuslik: 2 tõkiskinga, ohukolmnurk, tulekustuti, (autoapteek ainult töökohaks oleval autol). |
+| 12.6.20 | Kas esmaabikomplekt peab olema, kui auto pole teie töökoht? | **B** ei, soovituslik | Terve mõistus: autoapteek võiks olla igas autos. |
+| 12.6.21 | Uuel autol pole signalisatsiooni. Kohustatud paigaldama? | **B Ei** | Signalisatsioon (vargusvastane) ei kuulu kohustusliku varustuse alla. |
+| 12.6.22 | Surumaagaasi (**CNG**) seade – kui tihti tehnonõuetele vastavuse kontroll? | **B** iga 4 aasta tagant | CNG iga 48 kuud (4 a); LPG iga 120 kuud (10 a) (2022 reeglid). Õnnetus + kere kandvate elementide deformatsioon gaasipaagi piirkonnas → erakorraline kontroll. |
+| 12.6.23 | Veeldatud maagaasi (**LPG**) seade – kui tihti kontroll? | **B** iga 10 aasta tagant | LPG iga 120 kuud (10 a); CNG iga 48 kuud (4 a). |
+| 12.6.24 | Kas mootorsõidukis võib olla radaripüüdja? | **C Ei** | Nagu ebaseaduslik relv: pole oluline, kas see on sisse lülitatud või pagasiruumis – juba kaasas olemine on keelatud. |
+| 12.6.25 | Sõiduki helisignaal peab olema … | **A** ühtlase tonaalsusega | Ainult ühtlane heli, **erandeid pole** (vahelduv tonaalsus = rike ülevaatusel). |
+
+Kõik 25 roheliseks esimesel katsel.
