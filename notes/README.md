@@ -19,3 +19,4 @@ Own summaries of the theory course + correct answers to the in-section practice 
 | [13-keskkonnasobralik-soidustiil.md](13-keskkonnasobralik-soidustiil.md) | 13. Keskkonnasõbralik sõidustiil | done (Kontrolltöö skipped) |
 | [14-liikluskindlustus.md](14-liikluskindlustus.md) | 14. Liikluskindlustus | done (Kontrolltöö skipped) |
 | [15-peatumisteekond.md](15-peatumisteekond.md) | 15. Peatumisteekonna pikkust mõjutavad tegurid | done (Kontrolltöö skipped) |
+| [16-pimeda-ajal.md](16-pimeda-ajal.md) | 16. Pimeda ajal sõiduki juhtimine | done (Kontrolltöö skipped) |
