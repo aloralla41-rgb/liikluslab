@@ -92,3 +92,24 @@
   - Kontroll: CNG iga 4 a, LPG (tekstis „LNG“) iga 10 a; õnnetus + kere deformatsioon paagi piirkonnas → erakorraline kontroll.
 - **Hübriid:** sisepõlemismootor + elektrimootor(id). Paigalt ja madalal kiirusel ainult elektrivedu → linnas ja maanteel kulu vahe väike (tavaautol linnas palju suurem). Akud laetakse **pidurdamisel**, laadimisjaama pole vaja. Erand **pistikhübriid (plug-in)** – suurem aku, laetakse võrgust; hea linnasõitudeks kuni paarkümmend km. Hübriid = üleminek elektriautole; kulu tunduvalt väiksem.
 - **Elektriauto:** ainult elekter; läbisõit **300–600 km** (aku maht). Laadimisjaam või pistik garaažis; Eestis jaamu palju, mujal vähe (välismaasõit keeruline). Laadimine **80%-ni ~40 min**. Ei tekita heitgaase, peetakse keskkonnasõbralikumaks (skeptikud: elektri tootmine ja akude utiliseerimine saastavad). Sõita odavam, auto kallim. **EL: alates 2035 ei tohi müüa uusi sisepõlemismootoriga sõiduautosid.**
+
+## Küsimused 13 (14)
+
+| # | Küsimus | Õige | Selgitus |
+|---|---|---|---|
+| 13.1 | Kütusekulu maanteel on reeglina madalam kui linnas? | **A Jah** | Püsikiirus mootorile lihtsam kui kiirendus; pidurdusele järgneb alati kiirendus. Maanteel kiirused ühtlasemad (fooride praktiliselt pole). |
+| 13.2 | Kas sõidustiil mõjutab keskkonna saastamist? | **A Jah** | Järsk start ja intensiivne kiirendus = suurim kulu; sujuvalt kiirendades kulu ja saaste väheneb. |
+| 13.3 | Milline sõidustiil saastab keskkonda rohkem? | **A** kiire ja agressiivne | Järsud kiirendused ja pidurdused → suurem kulu. Ökonoomseim on sujuv stiil. |
+| 13.4 | Millises sõidufaasis kulutab mootor kõige rohkem kütust? | **A** kiirendades | Pidurdusfaasis kulu väga madal, mootoriga pidurdades null. |
+| 13.5 | Mis kaasneb järsu kiirendusega? | **A** rehvide suurenenud kulumine | Koormus ratastele kasvab, rehvid kuluvad kiiremini. (Mitte kulu vähenemine.) |
+| 13.6 | Millise käiguga on säästlikum sõita 20 km/h? | **B** teise käiguga | Kulu sõltub pööretest; 1. käigul pöörded kõrgemad → kulu suurem. |
+| 13.7 | Kas enne seismajäämist tasub kiirust sujuvalt vähendada ja mootoriga pidurdada? | **A** jah, vähendab saastet ja kulu | Mootoriga pidurdades kulu 0 l/100 km; mida pikem pidurdusfaas, seda kauem null-kuluga. |
+| 13.8 | Mis on start-stop süsteem? | **A** lülitab seismajäämisel mootori välja, vähendab kulu ja heitgaase | Taaskäivitub siduri vajutusel või automaadil gaasipedaali vajutusel / piduripedaali vabastamisel. (Vale: B kaugkäivitus/soojendus.) |
+| 13.9 | Keskkonna säästmiseks soovitatakse enne sõitu kaasaegse auto mootorit soojendada? | **B Väär** | Tänapäeva mootor ei vaja soojendamist ka külmaga – soojeneb kiiremini sõites; paigal töötamine saastab asjatult. |
+| 13.10 | Kas sõidukiirus mõjutab keskkonna saastamist? | **A Jah** | Suurem kiirus → suurem õhutakistus → rohkem kütust (70 km/h kulu väiksem kui 110 km/h). |
+| 13.11 | Jalgratas auto katusel → kütusekulu suureneb? | **A Jah** | Katuseveos halvendab aerodünaamikat, õhutakistus ja kulu kasvavad. |
+| 13.12 | Kas saastamine sõltub kütuse liigist ja kvaliteedist? | **A Jah** | Arvatakse, et diisliauto saastab rohkem kui bensiiniauto (eelkõige vanad autod); oluline ka kütuse kvaliteet ja ökonormidele vastavus. |
+| 13.13 | Kas rehvide kulumine saastab keskkonda? | **A Jah** | Rehvi pealmine kiht satub keskkonda; kumm laguneb looduses väga aeglaselt. |
+| 13.14 | Kiirendusrajalt intensiivse liiklusega maanteele – kas sobib keskkonnasäästlik stiil? | **B Ei** | Kiirendusrajal kiirenda võimalikult kiiresti, et ohutult liituda; kütuse kokkuhoid teisejärguline. |
+
+Kõik 14 roheliseks esimesel katsel.

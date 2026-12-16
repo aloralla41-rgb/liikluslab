@@ -16,4 +16,4 @@ Own summaries of the theory course + correct answers to the in-section practice 
 | [10-liiklusohutus.md](10-liiklusohutus.md) | 10. Liiklusohutus | done (Kontrolltöö skipped) |
 | [11-inimene-soidukijuhina.md](11-inimene-soidukijuhina.md) | 11. Inimene sõidukijuhina | done (Kontrolltöö skipped) |
 | [12-auto-tehniline-seisukord.md](12-auto-tehniline-seisukord.md) | 12. Auto tehniline seisukord ja käitamine | done (Kontrolltöö skipped) |
-| [13-keskkonnasobralik-soidustiil.md](13-keskkonnasobralik-soidustiil.md) | 13. Keskkonnasõbralik sõidustiil | in progress |
+| [13-keskkonnasobralik-soidustiil.md](13-keskkonnasobralik-soidustiil.md) | 13. Keskkonnasõbralik sõidustiil | done (Kontrolltöö skipped) |
