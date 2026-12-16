@@ -338,6 +338,7 @@ Erineva kuju ja värviga; kehtestavad liikluskorra ja osutavad objektidele.
 - **„Tagasipöörde koht“** – ainult sinine taust; lubab AINULT tagasipööret (mitte vasakpööret).
 - **Elektrooniline raja märk** (tunnelid, Tallinnas muutsuunaliiklus): roheline allanool = rada avatud; punane rist = ei tohi kasutada.
 - **„Ootekoht“** – koht, kus sõidutee laiem ja saab seisma jääda, et vastutulijale teed anda; **eesõigust ei sätesta**. Lai vastutulija → mõistlik peatuda.
+  - ❗ **Välimus: sinine ruut, suur valge nool ALLA + väike valge nool ÜLES** (mõlemad valged). Ära aja segi „Sõidurajad ja -suunad“ ega „Pärisuuna eesõigusega“ (seal lühike nool **punane**). Proovieksamil vastasin „sõiduradade arv“ – VALE; õige: „koht, kus kitsal teel saab vastutuleva sõiduki läbi lasta“.
 - **„Asula“** → asula liikluskord: 50 km/h, min pikivahe **2 s**, võib sõita igal pärisuunalisel rajal jne.
 - **„Asula lõpp“/asulaväline liikluskord** → 90 km/h, min pikivahe **3 s**, vasak rada ainult möödumiseks/möödasõiduks jne.
 - **„Õueala“** → eri liikluskord: max **20 km/h**, jalakäijal igal pool eesõigus.

@@ -21,3 +21,4 @@ Own summaries of the theory course + correct answers to the in-section practice 
 | [15-peatumisteekond.md](15-peatumisteekond.md) | 15. Peatumisteekonna pikkust mõjutavad tegurid | done (Kontrolltöö skipped) |
 | [16-pimeda-ajal.md](16-pimeda-ajal.md) | 16. Pimeda ajal sõiduki juhtimine | done (Kontrolltöö skipped) |
 | [17-eksamid.md](17-eksamid.md) | 17. Eksamid Transpordiametis ja juhiluba | done (no questions) |
+| [proovieksamid.md](proovieksamid.md) | Proovieksamite tulemused ja vead | 1 eksam: 59/60 |
